@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#7FA7D4" stroke-width="0.35" opacity="0.45"/>
+    </pattern>
+    <pattern id="grid100" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#7FA7D4" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+    <marker id="dimArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#1F4E8C" stroke-width="1.1"/>
+    </marker>
+    <marker id="accArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#D35400" stroke-width="1.4"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#F4F7FB"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <rect width="1280" height="720" fill="url(#grid100)"/>
+
+  <!-- sheet frame -->
+  <rect x="18" y="18" width="1244" height="684" fill="none" stroke="#1F4E8C" stroke-width="1.6"/>
+  <rect x="24" y="24" width="1232" height="672" fill="none" stroke="#1F4E8C" stroke-width="0.5"/>
+
+  <!-- title -->
+  <text x="44" y="60" font-size="22" letter-spacing="2.2" fill="#14263F" font-weight="bold">BENEFIT 1: ALL VENDORS &amp; MSPS SUPPORT THE CYBERSECURITY STANDARDS</text>
+  <line x1="44" y1="74" x2="1236" y2="74" stroke="#1F4E8C" stroke-width="1.2"/>
+
+  <!-- drawing: exploded four-tier stack, section view -->
+  <!-- TIER 4 -->
+  <g>
+    <rect x="180" y="120" width="440" height="96" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="2"/>
+    <rect x="180" y="120" width="440" height="24" fill="none" stroke="#1F4E8C" stroke-width="0.8"/>
+    <text x="192" y="137" font-size="12" letter-spacing="1.6" font-weight="bold" fill="#14263F">TIER 4 — AUTOMATED WORKFLOW AND HUNTS</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#1F4E8C">
+      <rect x="196" y="158" width="176" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="284" y="175" text-anchor="middle">OPEN CYBERSEC ALLIANCE</text>
+      <rect x="384" y="158" width="104" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="436" y="175" text-anchor="middle">OASIS TC</text>
+      <rect x="500" y="158" width="92" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="546" y="175" text-anchor="middle">OPENC2</text>
+    </g>
+    <text x="196" y="204" font-family="Consolas, monospace" font-size="9.5" fill="#1F4E8C">REF: T4</text>
+  </g>
+
+  <!-- TIER 3 -->
+  <g>
+    <rect x="160" y="256" width="480" height="96" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="2"/>
+    <rect x="160" y="256" width="480" height="24" fill="none" stroke="#1F4E8C" stroke-width="0.8"/>
+    <text x="172" y="273" font-size="12" letter-spacing="1.6" font-weight="bold" fill="#14263F">TIER 3 — CISA AUTOMATED VULNERABILITY STANDARDS</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#1F4E8C">
+      <rect x="176" y="294" width="80" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="216" y="311" text-anchor="middle">CSAF</text>
+      <rect x="268" y="294" width="80" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="308" y="311" text-anchor="middle">VEX</text>
+      <rect x="360" y="294" width="80" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="400" y="311" text-anchor="middle">SPDX</text>
+      <rect x="452" y="294" width="120" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="512" y="311" text-anchor="middle">CYCLONEDX</text>
+    </g>
+    <text x="172" y="340" font-family="Consolas, monospace" font-size="9.5" fill="#1F4E8C">REF: T3</text>
+  </g>
+
+  <!-- TIER 2 -->
+  <g>
+    <rect x="140" y="392" width="520" height="96" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="2"/>
+    <rect x="140" y="392" width="520" height="24" fill="none" stroke="#1F4E8C" stroke-width="0.8"/>
+    <text x="152" y="409" font-size="12" letter-spacing="1.6" font-weight="bold" fill="#14263F">TIER 2 — GLOBAL VULNERABILITY STANDARDS</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#1F4E8C">
+      <rect x="156" y="430" width="72" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="192" y="447" text-anchor="middle">NVD</text>
+      <rect x="240" y="430" width="72" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="276" y="447" text-anchor="middle">CVE</text>
+      <rect x="324" y="430" width="104" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="376" y="447" text-anchor="middle">OPENSSF</text>
+      <rect x="440" y="430" width="132" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="506" y="447" text-anchor="middle">FIRST EPSS</text>
+    </g>
+    <text x="152" y="476" font-family="Consolas, monospace" font-size="9.5" fill="#1F4E8C">REF: T2</text>
+  </g>
+
+  <!-- TIER 1 (foundation, accent) -->
+  <g>
+    <rect x="120" y="528" width="560" height="96" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="2.4"/>
+    <rect x="120" y="528" width="560" height="24" fill="none" stroke="#1F4E8C" stroke-width="0.8"/>
+    <text x="132" y="545" font-size="12" letter-spacing="1.6" font-weight="bold" fill="#14263F">TIER 1 — THREAT INTEL, CAPABILITY &amp; INCIDENT MANAGEMENT</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#1F4E8C">
+      <rect x="136" y="566" width="128" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="200" y="583" text-anchor="middle">STIX/TAXII</text>
+      <rect x="276" y="566" width="148" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="350" y="583" text-anchor="middle">MITRE ATT&amp;CK</text>
+      <rect x="436" y="566" width="92" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="482" y="583" text-anchor="middle">OSCAL</text>
+      <rect x="540" y="566" width="92" height="26" fill="none" stroke="#1F4E8C" stroke-width="1"/><text x="586" y="583" text-anchor="middle">VERIS</text>
+    </g>
+    <text x="132" y="612" font-family="Consolas, monospace" font-size="9.5" fill="#1F4E8C">REF: T1 — FOUNDATION</text>
+  </g>
+
+  <!-- exploded-view connectors -->
+  <g stroke="#1F4E8C" stroke-width="0.8" stroke-dasharray="4 3" fill="none">
+    <line x1="400" y1="216" x2="400" y2="256"/>
+    <line x1="400" y1="352" x2="400" y2="392"/>
+    <line x1="400" y1="488" x2="400" y2="528"/>
+  </g>
+
+  <!-- build-order accent arrow -->
+  <path d="M 700 600 L 700 160" fill="none" stroke="#D35400" stroke-width="1.8" marker-end="url(#accArrow)"/>
+  <text x="712" y="390" font-family="Consolas, monospace" font-size="10.5" letter-spacing="1" fill="#D35400" transform="rotate(-90 712 390)">ASSEMBLY ORDER: T1 UP</text>
+
+  <!-- dimension: stack width -->
+  <g stroke="#1F4E8C" stroke-width="0.8" fill="none">
+    <line x1="120" y1="640" x2="120" y2="662"/>
+    <line x1="680" y1="640" x2="680" y2="662"/>
+    <line x1="120" y1="654" x2="680" y2="654" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  </g>
+  <rect x="272" y="644" width="256" height="18" fill="#F4F7FB"/>
+  <text x="400" y="658" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#1F4E8C">FULL LIFECYCLE — 15 OPEN STANDARDS</text>
+
+  <!-- commentary column: NOTES block -->
+  <g>
+    <rect x="782" y="96" width="454" height="470" fill="none" stroke="#1F4E8C" stroke-width="1.2"/>
+    <rect x="782" y="96" width="454" height="34" fill="none" stroke="#1F4E8C" stroke-width="1.2"/>
+    <text x="800" y="119" font-size="14" letter-spacing="3" font-weight="bold" fill="#14263F">NOTES — WHAT ARE THE BENEFITS?</text>
+    <g font-size="14" fill="#14263F">
+      <text x="800" y="160" font-family="Consolas, monospace" fill="#1F4E8C" font-weight="bold">N1.</text>
+      <text x="840" y="160">THE STANDARDS COVER THE ENTIRE LIFECYCLE:</text>
+      <text x="840" y="179">THREAT INTEL, CAPABILITY AND INCIDENT</text>
+      <text x="840" y="198">MANAGEMENT; GLOBAL VULNERABILITY STANDARDS;</text>
+      <text x="840" y="217">CISA AUTOMATION; WORKFLOWS AND HUNTS.</text>
+
+      <text x="800" y="255" font-family="Consolas, monospace" fill="#1F4E8C" font-weight="bold">N2.</text>
+      <text x="840" y="255">ALL VENDORS WILL SAY THEY SUPPORT ALL OF</text>
+      <text x="840" y="274">THE STANDARDS — AND SIT ON THE COMMITTEES.</text>
+
+      <text x="800" y="312" font-family="Consolas, monospace" fill="#1F4E8C" font-weight="bold">N3.</text>
+      <text x="840" y="312">BUT THEY ARE CURRENTLY MOTIVATED TO BUILD</text>
+      <text x="840" y="331">CASTLES RATHER THAN BRIDGES, AND MAY</text>
+      <text x="840" y="350">CHARGE FOR GATEWAYS TO STANDARDS.</text>
+
+      <text x="800" y="388" font-family="Consolas, monospace" fill="#D35400" font-weight="bold">N4.</text>
+      <text x="840" y="388">BY MANDATING THE STANDARDS, YOU ENCOURAGE</text>
+      <text x="840" y="407">VENDORS AND MSPS TO PROVIDE BRIDGES AND</text>
+      <text x="840" y="426">SHARE RESOURCES AT NO COST.</text>
+    </g>
+    <line x1="800" y1="458" x2="1218" y2="458" stroke="#1F4E8C" stroke-width="0.6"/>
+    <text x="800" y="488" font-size="12" letter-spacing="1" fill="#1F4E8C">THE STANDARD MARKS ARE THE EVIDENCE: EVERY</text>
+    <text x="800" y="506" font-size="12" letter-spacing="1" fill="#1F4E8C">TIER IS ALREADY STANDARDISED, TODAY.</text>
+  </g>
+
+  <!-- title block -->
+  <g font-size="10" fill="#14263F">
+    <rect x="782" y="580" width="454" height="106" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="1.6"/>
+    <line x1="782" y1="606" x2="1236" y2="606" stroke="#1F4E8C" stroke-width="0.9"/>
+    <line x1="782" y1="632" x2="1236" y2="632" stroke="#1F4E8C" stroke-width="0.9"/>
+    <line x1="782" y1="658" x2="1236" y2="658" stroke="#1F4E8C" stroke-width="0.9"/>
+    <line x1="1010" y1="580" x2="1010" y2="686" stroke="#1F4E8C" stroke-width="0.9"/>
+    <text x="792" y="598" letter-spacing="1.5" font-weight="bold" fill="#1F4E8C">DRAWN BY</text><text x="1004" y="598" text-anchor="end" font-family="Consolas, monospace">OS-THREAT PTY LTD</text>
+    <text x="792" y="624" letter-spacing="1.5" font-weight="bold" fill="#1F4E8C">SOURCE</text><text x="1004" y="624" text-anchor="end" font-family="Consolas, monospace">HERD DEFENCE V6 · MAY 2024</text>
+    <text x="792" y="650" letter-spacing="1.5" font-weight="bold" fill="#1F4E8C">SHEET</text><text x="1004" y="650" text-anchor="end" font-family="Consolas, monospace">12 OF 35 — SAMPLE</text>
+    <text x="792" y="676" letter-spacing="1.5" font-weight="bold" fill="#1F4E8C">SCALE</text><text x="1004" y="676" text-anchor="end" font-family="Consolas, monospace">N.T.S.</text>
+    <text x="1123" y="628" text-anchor="middle" font-size="13" letter-spacing="2" font-weight="bold" fill="#1F4E8C">STYLE</text>
+    <text x="1123" y="650" text-anchor="middle" font-family="Consolas, monospace" font-size="11">blueprint-drafting</text>
+    <text x="1123" y="668" text-anchor="middle" font-family="Consolas, monospace" font-size="9">LIGHT-PAPER VARIANT</text>
+  </g>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="openArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+    </marker>
+    <marker id="openArrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#2C6E9F" stroke-width="1.1"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- kicker + headline + standfirst -->
+  <text x="44" y="44" font-size="12.5" letter-spacing="3" fill="#C8102E" font-weight="bold">WHAT DOES IT DO?</text>
+  <line x1="44" y1="52" x2="150" y2="52" stroke="#C8102E" stroke-width="2"/>
+  <text x="44" y="84" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#1A1A1A">New-Gen Herd Defence: Driving Step-Change in Cyber Threat Readiness</text>
+  <text x="44" y="112" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#5A5F66">One cycle, seven verbs — every hop between government and companies runs on open standards.</text>
+  <line x1="44" y1="128" x2="1236" y2="128" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <!-- graphic: seven-step cycle -->
+  <g transform="translate(0,20)">
+    <!-- flow arcs, blue = structural flow (meaning-coded) -->
+    <g fill="none" stroke="#2C6E9F" stroke-width="1.2" marker-end="url(#openArrowBlue)">
+      <path d="M 428 194 A 205 205 0 0 1 545 250"/>
+      <path d="M 578 285 A 205 205 0 0 1 601 409"/>
+      <path d="M 590 459 A 205 205 0 0 1 515 558"/>
+      <path d="M 462 585 A 205 205 0 0 1 340 586"/>
+      <path d="M 287 560 A 205 205 0 0 1 212 461"/>
+      <path d="M 198 410 A 205 205 0 0 1 220 287"/>
+      <path d="M 253 251 A 205 205 0 0 1 371 194"/>
+    </g>
+
+    <!-- hub -->
+    <ellipse cx="400" cy="392" rx="128" ry="64" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.6"/>
+    <text x="400" y="378" text-anchor="middle" font-size="12.5" letter-spacing="1.8" fill="#1A1A1A" font-weight="bold">ALL AUSTRALIAN COMPANIES</text>
+    <text x="400" y="397" text-anchor="middle" font-size="11" letter-spacing="1" fill="#5A5F66">USING VENDORS, MSPS,</text>
+    <text x="400" y="413" text-anchor="middle" font-size="11" letter-spacing="1" fill="#5A5F66">OR OPEN-SOURCE CLIENTS</text>
+
+    <!-- step nodes: thin circles, varied line weight for hierarchy -->
+    <g>
+      <g><circle cx="400" cy="187" r="25" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.6"/><text x="400" y="194" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1A1A1A">1</text><text x="400" y="150" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#1A1A1A">AUTHENTICATE</text></g>
+      <g><circle cx="560" cy="259" r="25" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.6"/><text x="560" y="266" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1A1A1A">2</text><text x="622" y="240" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#1A1A1A">GATHER</text></g>
+      <g><circle cx="600" cy="434" r="25" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.6"/><text x="600" y="441" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1A1A1A">3</text><text x="600" y="478" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#1A1A1A">DISSEMINATE</text></g>
+      <g><circle cx="489" cy="574" r="25" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.6"/><text x="489" y="581" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1A1A1A">4</text><text x="541" y="612" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#1A1A1A">SHARE</text></g>
+      <g><circle cx="311" cy="574" r="25" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.6"/><text x="311" y="581" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1A1A1A">5</text><text x="259" y="612" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#1A1A1A">COLLECT</text></g>
+      <g><circle cx="200" cy="434" r="25" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.6"/><text x="200" y="441" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1A1A1A">6</text><text x="200" y="478" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#1A1A1A">COLLABORATE</text></g>
+      <g><rect x="176" y="232" width="128" height="54" fill="#FFFFFF" stroke="#E8A33D" stroke-width="2"/><text x="240" y="256" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#1A1A1A">7</text><text x="240" y="272" text-anchor="middle" font-size="8.5" letter-spacing="1" fill="#1A1A1A">FREE OPEN-SOURCE UI</text><text x="240" y="219" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#1A1A1A">FREE UI</text></g>
+    </g>
+
+    <!-- standards ticks on hops (amber = standards, meaning-coded) -->
+    <g>
+      <g font-size="9" letter-spacing="1.2" fill="#1A1A1A">
+        <g><rect x="459" y="203" width="60" height="14" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1"/><text x="489" y="213.5" text-anchor="middle">STANDARDS</text></g>
+        <g><rect x="568" y="340" width="60" height="14" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1"/><text x="598" y="350.5" text-anchor="middle">STANDARDS</text></g>
+        <g><rect x="528" y="512" width="60" height="14" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1"/><text x="558" y="522.5" text-anchor="middle">STANDARDS</text></g>
+        <g><rect x="370" y="592" width="60" height="14" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1"/><text x="400" y="602.5" text-anchor="middle">STANDARDS</text></g>
+        <g><rect x="213" y="512" width="60" height="14" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1"/><text x="243" y="522.5" text-anchor="middle">STANDARDS</text></g>
+        <g><rect x="173" y="340" width="60" height="14" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1"/><text x="203" y="350.5" text-anchor="middle">STANDARDS</text></g>
+        <g><rect x="281" y="173" width="60" height="14" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1"/><text x="311" y="183.5" text-anchor="middle">STANDARDS</text></g>
+      </g>
+    </g>
+
+    <!-- numbered callouts (red), leader lines never cross -->
+    <g font-family="Georgia, serif">
+      <g><line x1="480" y1="370" x2="580" y2="330" stroke="#C8102E" stroke-width="0.9"/><circle cx="592" cy="325" r="11" fill="#C8102E"/><text x="592" y="330" text-anchor="middle" font-size="13" fill="#FFFFFF">1</text></g>
+      <g><line x1="632" y1="415" x2="680" y2="390" stroke="#C8102E" stroke-width="0.9"/><circle cx="692" cy="385" r="11" fill="#C8102E"/><text x="692" y="390" text-anchor="middle" font-size="13" fill="#FFFFFF">2</text></g>
+      <g><line x1="432" y1="598" x2="480" y2="640" stroke="#C8102E" stroke-width="0.9"/><circle cx="492" cy="646" r="11" fill="#C8102E"/><text x="492" y="651" text-anchor="middle" font-size="13" fill="#FFFFFF">3</text></g>
+      <g><line x1="236" y1="230" x2="176" y2="180" stroke="#C8102E" stroke-width="0.9"/><circle cx="164" cy="174" r="11" fill="#C8102E"/><text x="164" y="179" text-anchor="middle" font-size="13" fill="#FFFFFF">4</text></g>
+    </g>
+  </g>
+
+  <!-- editorial body column with numbered notes -->
+  <line x1="766" y1="150" x2="766" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g fill="#1A1A1A" font-size="14.5">
+    <g><circle cx="800" cy="186" r="11" fill="#C8102E"/><text x="800" y="191" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#FFFFFF">1</text>
+      <text x="824" y="182">The hub is every Australian company —</text>
+      <text x="824" y="202">whether they use a vendor, an MSP, or the</text>
+      <text x="824" y="222">free open-source client.</text></g>
+    <g><circle cx="800" cy="266" r="11" fill="#C8102E"/><text x="800" y="271" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#FFFFFF">2</text>
+      <text x="824" y="262">Steps 1–6 form the loop: authenticate,</text>
+      <text x="824" y="282">gather, disseminate, share, collect,</text>
+      <text x="824" y="302">collaborate.</text></g>
+    <g><circle cx="800" cy="346" r="11" fill="#C8102E"/><text x="800" y="351" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#FFFFFF">3</text>
+      <text x="824" y="342">"Standards" badges on every hop mean any</text>
+      <text x="824" y="362">compliant tool can join the exchange.</text></g>
+    <g><circle cx="800" cy="426" r="11" fill="#C8102E"/><text x="800" y="431" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#FFFFFF">4</text>
+      <text x="824" y="422">Step 7 — a free, open-source user interface —</text>
+      <text x="824" y="442">ensures no company is priced out of the herd.</text></g>
+  </g>
+
+  <!-- pull quote -->
+  <line x1="790" y1="490" x2="1220" y2="490" stroke="#C8102E" stroke-width="1.4"/>
+  <text x="790" y="524" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#1A1A1A">"Hold the seven verbs: the next pages</text>
+  <text x="790" y="548" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#1A1A1A">expand each one."</text>
+
+  <!-- colour key (colour = meaning) -->
+  <g font-size="10.5" letter-spacing="1" fill="#5A5F66">
+    <line x1="790" y1="600" x2="812" y2="600" stroke="#2C6E9F" stroke-width="2"/><text x="820" y="604">FLOW OF THE CYCLE</text>
+    <rect x="960" y="594" width="12" height="12" fill="none" stroke="#E8A33D" stroke-width="1.6"/><text x="980" y="604">OPEN-STANDARDS HOP</text>
+  </g>
+
+  <!-- source line -->
+  <line x1="44" y1="676" x2="1236" y2="676" stroke="#8A8F98" stroke-width="0.6"/>
+  <text x="44" y="697" font-size="10.5" fill="#8A8F98">SOURCE: OS-THREAT, "HERD DEFENCE FOR COUNTRIES" V6, MAY 2024 · SLIDE 9 SAMPLE · GRAPHIC REDRAWN FOR THIS STYLE STUDY</text>
+  <text x="1236" y="697" text-anchor="end" font-size="10.5" letter-spacing="1" fill="#8A8F98">STYLE: SCIENCE-EDITORIAL</text>
+</svg>

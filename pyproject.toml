@@ -1,0 +1,19 @@
+# Local Poetry environment only.
+# Official install path remains: pip install -r requirements.txt
+[tool.poetry]
+name = "ppt-master"
+version = "0.0.0"
+description = "Local Python environment for PPT Master scripts"
+authors = ["local"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+
+[[tool.poetry.source]]
+name = "PyPI"
+priority = "primary"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

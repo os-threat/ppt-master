@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="openArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- kicker + headline + standfirst -->
+  <text x="44" y="44" font-size="12.5" letter-spacing="3" fill="#C8102E" font-weight="bold">WHAT ARE THE BENEFITS?</text>
+  <line x1="44" y1="52" x2="182" y2="52" stroke="#C8102E" stroke-width="2"/>
+  <text x="44" y="84" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#1A1A1A">Benefit 1: All Vendors &amp; MSPs Support the Cybersecurity Standards</text>
+  <text x="44" y="112" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#5A5F66">Mandate the standards, and vendors must ship bridges — not paid castles.</text>
+  <line x1="44" y1="128" x2="1236" y2="128" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <!-- graphic: the four-tier standards stack -->
+  <!-- TIER 4 -->
+  <g>
+    <rect x="170" y="152" width="460" height="102" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <text x="186" y="176" font-size="12" letter-spacing="2" fill="#1A1A1A" font-weight="bold">TIER 4 · AUTOMATED WORKFLOW AND HUNTS</text>
+    <line x1="186" y1="186" x2="614" y2="186" stroke="#8A8F98" stroke-width="0.5"/>
+    <g font-size="11" letter-spacing="0.6" fill="#1A1A1A">
+      <rect x="186" y="200" width="172" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="272" y="217" text-anchor="middle">OPEN CYBERSEC ALLIANCE</text>
+      <rect x="370" y="200" width="100" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="420" y="217" text-anchor="middle">OASIS TC</text>
+      <rect x="482" y="200" width="88" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="526" y="217" text-anchor="middle">OPENC2</text>
+    </g>
+  </g>
+  <!-- TIER 3 -->
+  <g>
+    <rect x="150" y="284" width="480" height="102" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <text x="166" y="308" font-size="12" letter-spacing="2" fill="#1A1A1A" font-weight="bold">TIER 3 · CISA AUTOMATED VULNERABILITY STANDARDS</text>
+    <line x1="166" y1="318" x2="614" y2="318" stroke="#8A8F98" stroke-width="0.5"/>
+    <g font-size="11" letter-spacing="0.6" fill="#1A1A1A">
+      <rect x="166" y="332" width="76" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="204" y="349" text-anchor="middle">CSAF</text>
+      <rect x="254" y="332" width="76" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="292" y="349" text-anchor="middle">VEX</text>
+      <rect x="342" y="332" width="76" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="380" y="349" text-anchor="middle">SPDX</text>
+      <rect x="430" y="332" width="112" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="486" y="349" text-anchor="middle">CYCLONEDX</text>
+    </g>
+  </g>
+  <!-- TIER 2 -->
+  <g>
+    <rect x="130" y="416" width="500" height="102" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <text x="146" y="440" font-size="12" letter-spacing="2" fill="#1A1A1A" font-weight="bold">TIER 2 · GLOBAL VULNERABILITY STANDARDS</text>
+    <line x1="146" y1="450" x2="614" y2="450" stroke="#8A8F98" stroke-width="0.5"/>
+    <g font-size="11" letter-spacing="0.6" fill="#1A1A1A">
+      <rect x="146" y="464" width="70" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="181" y="481" text-anchor="middle">NVD</text>
+      <rect x="228" y="464" width="70" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="263" y="481" text-anchor="middle">CVE</text>
+      <rect x="310" y="464" width="96" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="358" y="481" text-anchor="middle">OPENSSF</text>
+      <rect x="418" y="464" width="120" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="478" y="481" text-anchor="middle">FIRST EPSS</text>
+    </g>
+  </g>
+  <!-- TIER 1 -->
+  <g>
+    <rect x="110" y="548" width="520" height="102" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+    <text x="126" y="572" font-size="12" letter-spacing="2" fill="#1A1A1A" font-weight="bold">TIER 1 · THREAT INTEL, CAPABILITY &amp; INCIDENT MANAGEMENT</text>
+    <line x1="126" y1="582" x2="614" y2="582" stroke="#8A8F98" stroke-width="0.5"/>
+    <g font-size="11" letter-spacing="0.6" fill="#1A1A1A">
+      <rect x="126" y="596" width="112" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="182" y="613" text-anchor="middle">STIX/TAXII</text>
+      <rect x="250" y="596" width="128" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="314" y="613" text-anchor="middle">MITRE ATT&amp;CK</text>
+      <rect x="390" y="596" width="82" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="431" y="613" text-anchor="middle">OSCAL</text>
+      <rect x="484" y="596" width="82" height="26" fill="none" stroke="#2C6E9F" stroke-width="1"/><text x="525" y="613" text-anchor="middle">VERIS</text>
+    </g>
+  </g>
+
+  <!-- build-order arrow (amber = build sequence) -->
+  <path d="M 668 620 L 668 200" fill="none" stroke="#E8A33D" stroke-width="1.6" marker-end="url(#openArrow)"/>
+  <text x="682" y="420" font-size="10.5" letter-spacing="2" fill="#5A5F66" transform="rotate(-90 682 420)">BUILT FROM THE FOUNDATION UP</text>
+
+  <!-- numbered callouts -->
+  <g font-family="Georgia, serif">
+    <g><line x1="170" y1="180" x2="116" y2="170" stroke="#C8102E" stroke-width="0.9"/><circle cx="104" cy="168" r="11" fill="#C8102E"/><text x="104" y="173" text-anchor="middle" font-size="13" fill="#FFFFFF">1</text></g>
+    <g><line x1="630" y1="235" x2="700" y2="255" stroke="#C8102E" stroke-width="0.9"/><circle cx="712" cy="259" r="11" fill="#C8102E"/><text x="712" y="264" text-anchor="middle" font-size="13" fill="#FFFFFF">2</text></g>
+    <g><line x1="630" y1="500" x2="700" y2="520" stroke="#C8102E" stroke-width="0.9"/><circle cx="712" cy="524" r="11" fill="#C8102E"/><text x="712" y="529" text-anchor="middle" font-size="13" fill="#FFFFFF">3</text></g>
+    <g><line x1="110" y1="630" x2="82" y2="646" stroke="#C8102E" stroke-width="0.9"/><circle cx="72" cy="650" r="11" fill="#C8102E"/><text x="72" y="655" text-anchor="middle" font-size="13" fill="#FFFFFF">4</text></g>
+  </g>
+
+  <!-- editorial body column -->
+  <line x1="766" y1="150" x2="766" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g fill="#1A1A1A" font-size="14.5">
+    <g><circle cx="800" cy="186" r="11" fill="#C8102E"/><text x="800" y="191" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#FFFFFF">1</text>
+      <text x="824" y="182">The standards cover the entire lifecycle:</text>
+      <text x="824" y="202">threat intel, capability and incident</text>
+      <text x="824" y="222">management; global vulnerability standards;</text>
+      <text x="824" y="242">CISA automation; workflows and hunts.</text></g>
+    <g><circle cx="800" cy="286" r="11" fill="#C8102E"/><text x="800" y="291" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#FFFFFF">2</text>
+      <text x="824" y="282">All vendors will say they support all of the</text>
+      <text x="824" y="302">standards — and sit on the committees.</text></g>
+    <g><circle cx="800" cy="366" r="11" fill="#C8102E"/><text x="800" y="371" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#FFFFFF">3</text>
+      <text x="824" y="362">But they are currently motivated to build</text>
+      <text x="824" y="382">castles rather than bridges, and may charge</text>
+      <text x="824" y="402">for gateways to standards.</text></g>
+    <g><circle cx="800" cy="446" r="11" fill="#C8102E"/><text x="800" y="451" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#FFFFFF">4</text>
+      <text x="824" y="442">By mandating the standards, you encourage</text>
+      <text x="824" y="462">vendors and MSPs to provide bridges and</text>
+      <text x="824" y="482">share resources at no cost.</text></g>
+  </g>
+
+  <!-- pull quote -->
+  <line x1="790" y1="520" x2="1220" y2="520" stroke="#C8102E" stroke-width="1.4"/>
+  <text x="790" y="554" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#1A1A1A">"The standard marks are the evidence: every</text>
+  <text x="790" y="578" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#1A1A1A">tier is already standardised, today."</text>
+
+  <!-- colour key -->
+  <g font-size="10.5" letter-spacing="1" fill="#5A5F66">
+    <rect x="790" y="614" width="12" height="12" fill="none" stroke="#2C6E9F" stroke-width="1.6"/><text x="810" y="624">OPEN STANDARD (15 SHOWN)</text>
+    <line x1="1010" y1="620" x2="1032" y2="620" stroke="#E8A33D" stroke-width="2"/><text x="1040" y="624">BUILD ORDER</text>
+  </g>
+
+  <!-- source line -->
+  <line x1="44" y1="676" x2="1236" y2="676" stroke="#8A8F98" stroke-width="0.6"/>
+  <text x="44" y="697" font-size="10.5" fill="#8A8F98">SOURCE: OS-THREAT, "HERD DEFENCE FOR COUNTRIES" V6, MAY 2024 · SLIDE 12 SAMPLE · STANDARD NAMES LINK TO OASIS, MITRE, NIST, FIRST, CISA, OPENSSF</text>
+  <text x="1236" y="697" text-anchor="end" font-size="10.5" letter-spacing="1" fill="#8A8F98">STYLE: SCIENCE-EDITORIAL</text>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="44" y="30" font-size="12" letter-spacing="3" fill="#C8102E" font-weight="bold">IMPLICATION</text>
+  <line x1="44" y1="38" x2="176" y2="38" stroke="#C8102E" stroke-width="2"/>
+  <text x="44" y="64" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1A1A1A">More than two-thirds of cybersecurity professionals want standards, integration, and platforms</text>
+  <text x="44" y="88" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#5A5F66">Businesses purchase primarily for integration. Cybersecurity professionals say complexity, hype, and weak standards are holding the stack back.</text>
+  <line x1="44" y1="100" x2="1236" y2="100" stroke="#8A8F98" stroke-width="0.6"/>
+  <text x="1236" y="710" text-anchor="end" font-size="9.5" letter-spacing="1" fill="#8A8F98">STYLE: SCIENCE-EDITORIAL</text>
+  <line x1="636" y1="108" x2="636" y2="652" stroke="#8A8F98" stroke-width="0.6"/>
+  <text x="44" y="132" font-size="13.5" letter-spacing="1.2" font-weight="bold" fill="#1A1A1A">HOW BUSINESSES SEEK TO INTEGRATE THE STACK</text>
+  <rect x="105.0" y="210" width="30" height="92" fill="#8FB8D4"/>
+  <circle cx="120" cy="210" r="30" fill="#8FB8D4"/>
+  <g transform="translate(120,210.0)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle r="2.6" fill="#FFFFFF" stroke="none"/><line x1="3" y1="3" x2="8" y2="8"/><circle cx="10" cy="10" r="2.2" fill="#FFFFFF" stroke="none"/><line x1="3" y1="-3" x2="8" y2="-8"/><circle cx="10" cy="-10" r="2.2" fill="#FFFFFF" stroke="none"/><line x1="-3" y1="3" x2="-8" y2="8"/><circle cx="-10" cy="10" r="2.2" fill="#FFFFFF" stroke="none"/><line x1="-3" y1="-3" x2="-8" y2="-8"/><circle cx="-10" cy="-10" r="2.2" fill="#FFFFFF" stroke="none"/></g>
+  <text x="120" y="170" text-anchor="middle" font-size="16" font-weight="bold" fill="#1A1A1A">46%</text>
+  <text x="120" y="324" text-anchor="middle" font-size="15" fill="#1A1A1A">Integrate through</text>
+  <text x="120" y="342" text-anchor="middle" font-size="15" fill="#1A1A1A">the SIEM platform</text>
+  <rect x="237.0" y="210" width="30" height="92" fill="#5B96BB"/>
+  <circle cx="252" cy="210" r="30" fill="#5B96BB"/>
+  <g transform="translate(252,210.0)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-10,-9 H10 L3,0 V8 L-3,10 V0 Z" fill="#FFFFFF" stroke="none"/></g>
+  <text x="252" y="170" text-anchor="middle" font-size="16" font-weight="bold" fill="#1A1A1A">46%</text>
+  <text x="252" y="324" text-anchor="middle" font-size="15" fill="#1A1A1A">Considering</text>
+  <text x="252" y="342" text-anchor="middle" font-size="15" fill="#1A1A1A">consolidating</text>
+  <text x="252" y="360" text-anchor="middle" font-size="15" fill="#1A1A1A">vendors</text>
+  <rect x="369.0" y="196" width="30" height="106" fill="#3A7399"/>
+  <circle cx="384" cy="196" r="30" fill="#3A7399"/>
+  <g transform="translate(384,196.0)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="-3.5" r="6.5"/><circle cx="3.5" r="6.5"/></g>
+  <text x="384" y="156" text-anchor="middle" font-size="16" font-weight="bold" fill="#1A1A1A">53%</text>
+  <text x="384" y="324" text-anchor="middle" font-size="15" fill="#1A1A1A">Buy for</text>
+  <text x="384" y="342" text-anchor="middle" font-size="15" fill="#1A1A1A">integration with</text>
+  <text x="384" y="360" text-anchor="middle" font-size="15" fill="#1A1A1A">other systems</text>
+  <rect x="501.0" y="196" width="30" height="106" fill="#1E5474"/>
+  <circle cx="516" cy="196" r="30" fill="#1E5474"/>
+  <g transform="translate(516,196.0)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle r="6"/><line x1="6.50" y1="0.00" x2="10.00" y2="0.00"/><line x1="4.60" y1="4.60" x2="7.07" y2="7.07"/><line x1="0.00" y1="6.50" x2="0.00" y2="10.00"/><line x1="-4.60" y1="4.60" x2="-7.07" y2="7.07"/><line x1="-6.50" y1="0.00" x2="-10.00" y2="0.00"/><line x1="-4.60" y1="-4.60" x2="-7.07" y2="-7.07"/><line x1="-0.00" y1="-6.50" x2="-0.00" y2="-10.00"/><line x1="4.60" y1="-4.60" x2="7.07" y2="-7.07"/><circle r="1.8" fill="#FFFFFF" stroke="none"/></g>
+  <text x="516" y="156" text-anchor="middle" font-size="16" font-weight="bold" fill="#1A1A1A">53%</text>
+  <text x="516" y="324" text-anchor="middle" font-size="15" fill="#1A1A1A">Buy platforms to</text>
+  <text x="516" y="342" text-anchor="middle" font-size="15" fill="#1A1A1A">integrate</text>
+  <text x="516" y="360" text-anchor="middle" font-size="15" fill="#1A1A1A">security tech</text>
+  <text x="44" y="404" font-size="13.5" letter-spacing="1.2" font-weight="bold" fill="#1A1A1A">PURCHASE CONSIDERATIONS (RANKED)</text>
+  <text x="44" y="422" font-size="12" fill="#5A5F66">Cost still #1; product integration is #2 — the tension behind the NEED.</text>
+  <rect x="85.0" y="500" width="30" height="108" fill="#E2C17A"/>
+  <circle cx="100" cy="500" r="30" fill="#E2C17A"/>
+  <g transform="translate(100,499.9)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><text y="7" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFFFFF" stroke="none" font-family="Segoe UI, Arial, sans-serif">$</text></g>
+  <text x="100" y="460" text-anchor="middle" font-size="16" font-weight="bold" fill="#1A1A1A">46%</text>
+  <text x="100" y="630" text-anchor="middle" font-size="15" fill="#1A1A1A">Cost</text>
+  <rect x="190.0" y="521" width="30" height="87" fill="#D0A24A"/>
+  <circle cx="205" cy="521" r="30" fill="#D0A24A"/>
+  <g transform="translate(205,521.05)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="-7" y="-3" width="14" height="10" fill="#FFFFFF" stroke="none"/><circle cy="-5.5" r="3.5" fill="#FFFFFF" stroke="none"/></g>
+  <text x="205" y="481" text-anchor="middle" font-size="16" font-weight="bold" fill="#1A1A1A">37%</text>
+  <text x="205" y="630" text-anchor="middle" font-size="15" fill="#1A1A1A">Product</text>
+  <text x="205" y="648" text-anchor="middle" font-size="15" fill="#1A1A1A">integration</text>
+  <rect x="295.0" y="533" width="30" height="75" fill="#B8842E"/>
+  <circle cx="310" cy="533" r="30" fill="#B8842E"/>
+  <g transform="translate(310,532.8)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-5,-10 L7,1 L1,2 L4,9 L1,10.5 L-2,4 L-5,7 Z" fill="#FFFFFF" stroke="none"/></g>
+  <text x="310" y="493" text-anchor="middle" font-size="16" font-weight="bold" fill="#1A1A1A">32%</text>
+  <text x="310" y="630" text-anchor="middle" font-size="15" fill="#1A1A1A">Ease of use</text>
+  <rect x="400.0" y="538" width="30" height="70" fill="#9A6618"/>
+  <circle cx="415" cy="538" r="30" fill="#9A6618"/>
+  <g transform="translate(415,537.5)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="0,-11 3.2,-3.4 11,-3.4 4.9,1.3 7.6,9 0,4.2 -7.6,9 -4.9,1.3 -11,-3.4 -3.2,-3.4" fill="#FFFFFF" stroke="none"/></g>
+  <text x="415" y="498" text-anchor="middle" font-size="16" font-weight="bold" fill="#1A1A1A">30%</text>
+  <text x="415" y="630" text-anchor="middle" font-size="15" fill="#1A1A1A">3rd-party</text>
+  <text x="415" y="648" text-anchor="middle" font-size="15" fill="#1A1A1A">ratings</text>
+  <rect x="505.0" y="545" width="30" height="63" fill="#7A4C0C"/>
+  <circle cx="520" cy="545" r="30" fill="#7A4C0C"/>
+  <g transform="translate(520,544.55)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="-9" y1="-4" x2="9" y2="-4"/><circle cx="3" cy="-4" r="3" fill="#FFFFFF" stroke="none"/><line x1="-9" y1="4" x2="9" y2="4"/><circle cx="-3" cy="4" r="3" fill="#FFFFFF" stroke="none"/></g>
+  <text x="520" y="505" text-anchor="middle" font-size="16" font-weight="bold" fill="#1A1A1A">27%</text>
+  <text x="520" y="630" text-anchor="middle" font-size="15" fill="#1A1A1A">Ability to</text>
+  <text x="520" y="648" text-anchor="middle" font-size="15" fill="#1A1A1A">customize</text>
+  <circle cx="52" cy="470" r="7" fill="none" stroke="#5A5F66" stroke-width="1"/>
+  <text x="52" y="474" text-anchor="middle" font-size="9" font-weight="bold" fill="#5A5F66">A</text>
+  <text x="656" y="128" font-size="13.5" letter-spacing="1.2" font-weight="bold" fill="#1A1A1A">PROFESSIONALS ON STANDARDS, INTEGRATION, PLATFORMS</text>
+  <circle cx="1248" cy="124" r="7" fill="none" stroke="#5A5F66" stroke-width="1"/>
+  <text x="1248" y="128" text-anchor="middle" font-size="9" font-weight="bold" fill="#5A5F66">A</text>
+  <rect x="672" y="174.0" width="330" height="22" fill="#7DB8AE"/>
+  <circle cx="1002" cy="185" r="22" fill="#7DB8AE"/>
+  <g transform="translate(1002.0,185)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="-9,6 -4.5,-6 0,6 4.5,-6 9,6" stroke-width="2.2"/></g>
+  <text x="1034" y="191" font-size="16" font-weight="bold" fill="#1A1A1A">66%</text>
+  <text x="672" y="231" font-size="15" fill="#1A1A1A">Many security products are too complex to use to their full potential</text>
+  <rect x="672" y="267.0" width="365" height="22" fill="#4F9A8F"/>
+  <circle cx="1037" cy="278" r="22" fill="#4F9A8F"/>
+  <g transform="translate(1037.0,278)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-9,-3 L4,-9 L4,9 L-9,3 Z" fill="#FFFFFF" stroke="none"/><line x1="6.5" y1="-4" x2="6.5" y2="4"/></g>
+  <text x="1069" y="284" font-size="16" font-weight="bold" fill="#1A1A1A">73%</text>
+  <text x="672" y="324" font-size="15" fill="#1A1A1A">Vendors engage in hype over substance</text>
+  <rect x="672" y="360.0" width="385" height="22" fill="#2F7D73"/>
+  <circle cx="1057" cy="371" r="22" fill="#2F7D73"/>
+  <g transform="translate(1057.0,371)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="-6.5" y="-1" width="13" height="10" rx="1.5" fill="#FFFFFF" stroke="none"/><path d="M-3.5,-1 V-5.5 A4.5,4.5 0 0 1 5.5,-5.5" fill="none"/></g>
+  <text x="1089" y="377" font-size="16" font-weight="bold" fill="#1A1A1A">77%</text>
+  <text x="672" y="417" font-size="15" fill="#1A1A1A">Want more support for open standards</text>
+  <rect x="672" y="453.0" width="415" height="22" fill="#1A6159"/>
+  <circle cx="1087" cy="464" r="22" fill="#1A6159"/>
+  <g transform="translate(1087.0,464)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="-3" y1="-10" x2="-3" y2="-4"/><line x1="3" y1="-10" x2="3" y2="-4"/><rect x="-6" y="-4" width="12" height="7" rx="1.5" fill="#FFFFFF" stroke="none"/><line x1="0" y1="3" x2="0" y2="10"/></g>
+  <text x="1119" y="470" font-size="16" font-weight="bold" fill="#1A1A1A">83%</text>
+  <text x="672" y="510" font-size="15" fill="#1A1A1A">Future interoperability depends upon established standards</text>
+  <rect x="672" y="546.0" width="420" height="22" fill="#0D4842"/>
+  <circle cx="1092" cy="557" r="22" fill="#0D4842"/>
+  <g transform="translate(1092.0,557)" stroke="#FFFFFF" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="-11" y="-4" width="10" height="8" rx="4"/><rect x="1" y="-4" width="10" height="8" rx="4"/><line x1="-2" y1="0" x2="2" y2="0"/></g>
+  <text x="1124" y="563" font-size="16" font-weight="bold" fill="#1A1A1A">84%</text>
+  <text x="672" y="603" font-size="15" fill="#1A1A1A">A product’s integration capabilities are important</text>
+  <line x1="44" y1="656" x2="1236" y2="656" stroke="#8A8F98" stroke-width="0.6"/>
+  <text x="44" y="678" font-size="9.5" font-weight="bold" fill="#5A5F66">Sources:</text>
+  <circle cx="112" cy="674" r="7" fill="none" stroke="#5A5F66" stroke-width="1"/>
+  <text x="112" y="678" text-anchor="middle" font-size="9" font-weight="bold" fill="#5A5F66">A</text>
+  <text x="126" y="678" font-size="9.5" fill="#8A8F98">ESG/ISSA Research Report — Security Process and Technology Trends (Jul 2022)</text>
+</svg>

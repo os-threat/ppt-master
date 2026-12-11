@@ -1,0 +1,1247 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "C:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "d295edcbe6ffbb9e5ef2fd7f0b8d7df80487831cb71d466812198f94a6dd9cb5",
+    "file_count": 17,
+    "files": [
+      {
+        "file": "01_title.svg",
+        "sha256": "0fef3a6ad9106ea89b648759da150b619cc06291021361b4a6f6503c8751382d"
+      },
+      {
+        "file": "02_toc.svg",
+        "sha256": "6759ff2782618e7baa3cdfbb0db833c7f32395b10d02945dcafc15bde244aede"
+      },
+      {
+        "file": "03_section_why.svg",
+        "sha256": "1ad8a3223f489a8cfd1320d204734dbbe09bc1cf2cdb1dff3f9a42b1fda13b8b"
+      },
+      {
+        "file": "04_situation.svg",
+        "sha256": "5aa23d4f33f1068363c49a2b8e871f844e1f6279110a0421978d0c8b8bc4d97b"
+      },
+      {
+        "file": "05_problem.svg",
+        "sha256": "55c8b5909ed5ae4015eb091ca40c397ebad74d8a1fa60cfcfd0cac39891745ef"
+      },
+      {
+        "file": "06_implications.svg",
+        "sha256": "9842caf3afd1987a9b5110f23f0cdb34031c0f13a3dbedd52e6dead1456b8048"
+      },
+      {
+        "file": "07_need.svg",
+        "sha256": "ef235dec79404aafeeeaffe6c3c3501ca395737a3f91fef559f44639be15a47a"
+      },
+      {
+        "file": "08_section_disrupt.svg",
+        "sha256": "206c893924e2cc12c15020484c82b931c3fb1d287183bb5e40d13108ea05c9aa"
+      },
+      {
+        "file": "09_strategy.svg",
+        "sha256": "a6361d76db78f20f9db98b87db14a5c54d9db4b46adf020a09b1f7bbd9a4f489"
+      },
+      {
+        "file": "10_section_platform.svg",
+        "sha256": "0560f4a89b6424e4ed911c119e2396cb91124c92324da6d9ce8aad73e2f16b42"
+      },
+      {
+        "file": "11_platform.svg",
+        "sha256": "21ccb00b36c4c370813be367e66f26241e84e5262544bae0a01e586488b456d8"
+      },
+      {
+        "file": "12_stix.svg",
+        "sha256": "276c565af24cccb11f3d7eb401da899e80ba6d58113d9d59daee8058c6769cb7"
+      },
+      {
+        "file": "13_osint.svg",
+        "sha256": "2b541d422dcb686672655e16d0075e6304b6c59311de73ce46eb4acd6c49fde3"
+      },
+      {
+        "file": "14_section_plan.svg",
+        "sha256": "b35ab7e609b5378f82c3f34af187f76edf944c415cf86033bc26f4ad617aca3d"
+      },
+      {
+        "file": "15_seed.svg",
+        "sha256": "7a4ed86af294241b5dc04fc2234267f9b95dd288ebaee232081ef1a86bd60570"
+      },
+      {
+        "file": "16_round1.svg",
+        "sha256": "1ff6a69ff2c6308ec6e887c384a6976dc9aa4685a9c35b62f2e7dac8126dc67e"
+      },
+      {
+        "file": "17_round2.svg",
+        "sha256": "bc4e731c35afc4c18b1985d89829395571257af360d5f9bdd16b922d08eeea8c"
+      }
+    ]
+  },
+  "summary": {
+    "total": 17,
+    "passed": 1,
+    "warnings": 16,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 29,
+      "issues": [
+        {
+          "file": "01_title.svg",
+          "message": "6 ungrouped top-level Slide-local element(s) in svg_output (<image> #2, <text> #3, <line> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "02_toc.svg",
+          "message": "23 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "03_section_why.svg",
+          "message": "5 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <line> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: fill='#65a30d' is converter-compatible in 1 location(s) (<text> attribute); generated SVG should prefer fill=\"#65A30D\". No change is required for export."
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: fill='#7c3aed' is converter-compatible in 2 location(s) (<text> attribute); generated SVG should prefer fill=\"#7C3AED\". No change is required for export."
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: fill='#ca8a04' is converter-compatible in 1 location(s) (<text> attribute); generated SVG should prefer fill=\"#CA8A04\". No change is required for export."
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: fill='#dbeafe' is converter-compatible in 4 location(s) (<rect> attribute); generated SVG should prefer fill=\"#DBEAFE\". No change is required for export."
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: fill='#dcfce7' is converter-compatible in 2 location(s) (<rect> attribute); generated SVG should prefer fill=\"#DCFCE7\". No change is required for export."
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: fill='#ea580c' is converter-compatible in 1 location(s) (<text> attribute); generated SVG should prefer fill=\"#EA580C\". No change is required for export."
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: fill='#ede9fe' is converter-compatible in 4 location(s) (<rect> attribute); generated SVG should prefer fill=\"#EDE9FE\". No change is required for export."
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: fill='#fef9c3' is converter-compatible in 2 location(s) (<rect> attribute); generated SVG should prefer fill=\"#FEF9C3\". No change is required for export."
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: fill='#ffedd5' is converter-compatible in 2 location(s) (<rect> attribute); generated SVG should prefer fill=\"#FFEDD5\". No change is required for export."
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: stroke='#64748b' is converter-compatible in 4 location(s) (<rect> attribute); generated SVG should prefer stroke=\"#64748B\". No change is required for export."
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: stroke='#65a30d' is converter-compatible in 2 location(s) (<rect> attribute); generated SVG should prefer stroke=\"#65A30D\". No change is required for export."
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: stroke='#7c3aed' is converter-compatible in 6 location(s) (<path> attribute, <rect> attribute); generated SVG should prefer stroke=\"#7C3AED\". No change is required for export."
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: stroke='#ca8a04' is converter-compatible in 2 location(s) (<rect> attribute); generated SVG should prefer stroke=\"#CA8A04\". No change is required for export."
+        },
+        {
+          "file": "04_situation.svg",
+          "message": "Recommendation: stroke='#ea580c' is converter-compatible in 2 location(s) (<rect> attribute); generated SVG should prefer stroke=\"#EA580C\". No change is required for export."
+        },
+        {
+          "file": "05_problem.svg",
+          "message": "111 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "07_need.svg",
+          "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "08_section_disrupt.svg",
+          "message": "6 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <line> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "09_strategy.svg",
+          "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "10_section_platform.svg",
+          "message": "6 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <line> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "11_platform.svg",
+          "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "12_stix.svg",
+          "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "13_osint.svg",
+          "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "14_section_plan.svg",
+          "message": "6 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <line> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "15_seed.svg",
+          "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "16_round1.svg",
+          "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "17_round2.svg",
+          "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 17,
+    "totals": {
+      "text_elements": 266,
+      "image_placements": 1,
+      "icons": 0,
+      "svg_geometry_elements": 235,
+      "preset_shapes": 0,
+      "page_frame_elements": 0,
+      "marker_uses": 1
+    },
+    "pages_with": {
+      "images": 1,
+      "icons": 0,
+      "presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0
+    },
+    "geometry_elements": {
+      "circle": 41,
+      "ellipse": 0,
+      "line": 74,
+      "path": 9,
+      "polygon": 1,
+      "polyline": 1,
+      "rect": 109
+    },
+    "preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_page_max_frame_share_range": [
+      0.0306,
+      0.0306
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "01_title.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\01_title.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "6 ungrouped top-level Slide-local element(s) in svg_output (<image> #2, <text> #3, <line> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 1,
+            "files": [
+              "os_threat_logo.png"
+            ],
+            "max_frame_share": 0.0306
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "0fef3a6ad9106ea89b648759da150b619cc06291021361b4a6f6503c8751382d"
+    },
+    {
+      "file": "02_toc.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\02_toc.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "23 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 6,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "6759ff2782618e7baa3cdfbb0db833c7f32395b10d02945dcafc15bde244aede"
+    },
+    {
+      "file": "03_section_why.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\03_section_why.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "5 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <line> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 3,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 3,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "1ad8a3223f489a8cfd1320d204734dbbe09bc1cf2cdb1dff3f9a42b1fda13b8b"
+    },
+    {
+      "file": "04_situation.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\04_situation.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Recommendation: fill='#65a30d' is converter-compatible in 1 location(s) (<text> attribute); generated SVG should prefer fill=\"#65A30D\". No change is required for export.",
+        "Recommendation: fill='#7c3aed' is converter-compatible in 2 location(s) (<text> attribute); generated SVG should prefer fill=\"#7C3AED\". No change is required for export.",
+        "Recommendation: fill='#ca8a04' is converter-compatible in 1 location(s) (<text> attribute); generated SVG should prefer fill=\"#CA8A04\". No change is required for export.",
+        "Recommendation: fill='#dbeafe' is converter-compatible in 4 location(s) (<rect> attribute); generated SVG should prefer fill=\"#DBEAFE\". No change is required for export.",
+        "Recommendation: fill='#dcfce7' is converter-compatible in 2 location(s) (<rect> attribute); generated SVG should prefer fill=\"#DCFCE7\". No change is required for export.",
+        "Recommendation: fill='#ea580c' is converter-compatible in 1 location(s) (<text> attribute); generated SVG should prefer fill=\"#EA580C\". No change is required for export.",
+        "Recommendation: fill='#ede9fe' is converter-compatible in 4 location(s) (<rect> attribute); generated SVG should prefer fill=\"#EDE9FE\". No change is required for export.",
+        "Recommendation: fill='#fef9c3' is converter-compatible in 2 location(s) (<rect> attribute); generated SVG should prefer fill=\"#FEF9C3\". No change is required for export.",
+        "Recommendation: fill='#ffedd5' is converter-compatible in 2 location(s) (<rect> attribute); generated SVG should prefer fill=\"#FFEDD5\". No change is required for export.",
+        "Recommendation: stroke='#64748b' is converter-compatible in 4 location(s) (<rect> attribute); generated SVG should prefer stroke=\"#64748B\". No change is required for export.",
+        "Recommendation: stroke='#65a30d' is converter-compatible in 2 location(s) (<rect> attribute); generated SVG should prefer stroke=\"#65A30D\". No change is required for export.",
+        "Recommendation: stroke='#7c3aed' is converter-compatible in 6 location(s) (<path> attribute, <rect> attribute); generated SVG should prefer stroke=\"#7C3AED\". No change is required for export.",
+        "Recommendation: stroke='#ca8a04' is converter-compatible in 2 location(s) (<rect> attribute); generated SVG should prefer stroke=\"#CA8A04\". No change is required for export.",
+        "Recommendation: stroke='#ea580c' is converter-compatible in 2 location(s) (<rect> attribute); generated SVG should prefer stroke=\"#EA580C\". No change is required for export."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 68,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 44,
+              "circle": 8,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 5
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 1
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 68,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "5aa23d4f33f1068363c49a2b8e871f844e1f6279110a0421978d0c8b8bc4d97b"
+    },
+    {
+      "file": "05_problem.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\05_problem.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "111 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 70,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 31,
+              "circle": 4,
+              "ellipse": 0,
+              "line": 7,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 70,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "55c8b5909ed5ae4015eb091ca40c397ebad74d8a1fa60cfcfd0cac39891745ef"
+    },
+    {
+      "file": "06_implications.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\06_implications.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 52,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 20,
+              "circle": 29,
+              "ellipse": 0,
+              "line": 23,
+              "polyline": 1,
+              "polygon": 1,
+              "path": 4
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif",
+          "Segoe UI, Arial, sans-serif"
+        ],
+        "text_elements": 52,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "9842caf3afd1987a9b5110f23f0cdb34031c0f13a3dbedd52e6dead1456b8048"
+    },
+    {
+      "file": "07_need.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\07_need.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 5,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 5,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "ef235dec79404aafeeeaffe6c3c3501ca395737a3f91fef559f44639be15a47a"
+    },
+    {
+      "file": "08_section_disrupt.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\08_section_disrupt.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "6 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <line> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "206c893924e2cc12c15020484c82b931c3fb1d287183bb5e40d13108ea05c9aa"
+    },
+    {
+      "file": "09_strategy.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\09_strategy.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 5,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 5,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "a6361d76db78f20f9db98b87db14a5c54d9db4b46adf020a09b1f7bbd9a4f489"
+    },
+    {
+      "file": "10_section_platform.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\10_section_platform.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "6 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <line> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "0560f4a89b6424e4ed911c119e2396cb91124c92324da6d9ce8aad73e2f16b42"
+    },
+    {
+      "file": "11_platform.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\11_platform.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 5,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 5,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "21ccb00b36c4c370813be367e66f26241e84e5262544bae0a01e586488b456d8"
+    },
+    {
+      "file": "12_stix.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\12_stix.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 5,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 5,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "276c565af24cccb11f3d7eb401da899e80ba6d58113d9d59daee8058c6769cb7"
+    },
+    {
+      "file": "13_osint.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\13_osint.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 5,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 5,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "2b541d422dcb686672655e16d0075e6304b6c59311de73ce46eb4acd6c49fde3"
+    },
+    {
+      "file": "14_section_plan.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\14_section_plan.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "6 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <line> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "b35ab7e609b5378f82c3f34af187f76edf944c415cf86033bc26f4ad617aca3d"
+    },
+    {
+      "file": "15_seed.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\15_seed.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 5,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 5,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "7a4ed86af294241b5dc04fc2234267f9b95dd288ebaee232081ef1a86bd60570"
+    },
+    {
+      "file": "16_round1.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\16_round1.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 5,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 5,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "1ff6a69ff2c6308ec6e887c384a6976dc9aa4685a9c35b62f2e7dac8126dc67e"
+    },
+    {
+      "file": "17_round2.svg",
+      "path": "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\svg_output\\17_round2.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 5,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, 'Times New Roman', serif",
+          "Georgia, serif",
+          "Segoe UI, Arial, Helvetica, sans-serif"
+        ],
+        "text_elements": 5,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "bc4e731c35afc4c18b1985d89829395571257af360d5f9bdd16b922d08eeea8c"
+    }
+  ]
+}

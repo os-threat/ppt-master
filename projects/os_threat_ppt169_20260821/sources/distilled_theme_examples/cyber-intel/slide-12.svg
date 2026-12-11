@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="hex" width="56" height="97" patternUnits="userSpaceOnUse">
+      <path d="M28 0 L56 16.2 L56 48.5 L28 64.7 L0 48.5 L0 16.2 Z M28 64.7 L28 97 M0 48.5 L-28 64.7 M56 48.5 L84 64.7" fill="none" stroke="#E4E9EF" stroke-width="1"/>
+    </pattern>
+    <marker id="greenArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#1F9D66" stroke-width="1.4"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#FAFBFC"/>
+
+  <!-- kicker + claim headline -->
+  <text x="44" y="42" font-size="12" letter-spacing="3" fill="#0B6CF0" font-weight="bold">WHAT ARE THE BENEFITS?</text>
+  <text x="44" y="78" font-size="27" font-weight="600" fill="#16212B">Benefit 1: All Vendors &amp; MSPs Support the Cybersecurity Standards</text>
+  <text x="44" y="104" font-size="15" fill="#5B6672">Mandate the standards, and vendors must ship bridges — not paid castles.</text>
+  <line x1="44" y1="122" x2="1236" y2="122" stroke="#E4E9EF" stroke-width="1.4"/>
+
+  <!-- diagram zone -->
+  <rect x="44" y="140" width="716" height="520" fill="url(#hex)" opacity="0.5"/>
+
+  <!-- four-tier layered perimeter: standards as defence-in-depth stack -->
+  <!-- TIER 4 -->
+  <g>
+    <rect x="180" y="156" width="440" height="100" rx="3" fill="#FFFFFF" stroke="#0B6CF0" stroke-width="1.6"/>
+    <text x="196" y="180" font-size="11.5" letter-spacing="1.6" fill="#16212B" font-weight="600">TIER 4 · AUTOMATED WORKFLOW AND HUNTS</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#0B6CF0">
+      <rect x="196" y="196" width="180" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="286" y="213" text-anchor="middle">open-cybersec-alliance</text>
+      <rect x="388" y="196" width="100" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="438" y="213" text-anchor="middle">oasis-tc</text>
+      <rect x="500" y="196" width="92" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="546" y="213" text-anchor="middle">openc2</text>
+    </g>
+    <text x="196" y="244" font-family="Consolas, monospace" font-size="9" fill="#5B6672">layer:4 — respond &amp; hunt at machine speed</text>
+  </g>
+  <!-- TIER 3 -->
+  <g>
+    <rect x="160" y="286" width="480" height="100" rx="3" fill="#FFFFFF" stroke="#0B6CF0" stroke-width="1.6"/>
+    <text x="176" y="310" font-size="11.5" letter-spacing="1.6" fill="#16212B" font-weight="600">TIER 3 · CISA AUTOMATED VULNERABILITY STANDARDS</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#0B6CF0">
+      <rect x="176" y="326" width="76" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="214" y="343" text-anchor="middle">csaf</text>
+      <rect x="264" y="326" width="76" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="302" y="343" text-anchor="middle">vex</text>
+      <rect x="352" y="326" width="76" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="390" y="343" text-anchor="middle">spdx</text>
+      <rect x="440" y="326" width="110" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="495" y="343" text-anchor="middle">cyclonedx</text>
+    </g>
+    <text x="176" y="374" font-family="Consolas, monospace" font-size="9" fill="#5B6672">layer:3 — automate the vulnerability pipeline</text>
+  </g>
+  <!-- TIER 2 -->
+  <g>
+    <rect x="140" y="416" width="520" height="100" rx="3" fill="#FFFFFF" stroke="#0B6CF0" stroke-width="1.6"/>
+    <text x="156" y="440" font-size="11.5" letter-spacing="1.6" fill="#16212B" font-weight="600">TIER 2 · GLOBAL VULNERABILITY STANDARDS</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#0B6CF0">
+      <rect x="156" y="456" width="70" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="191" y="473" text-anchor="middle">nvd</text>
+      <rect x="238" y="456" width="70" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="273" y="473" text-anchor="middle">cve</text>
+      <rect x="320" y="456" width="100" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="370" y="473" text-anchor="middle">openssf</text>
+      <rect x="432" y="456" width="120" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="492" y="473" text-anchor="middle">first-epss</text>
+    </g>
+    <text x="156" y="504" font-family="Consolas, monospace" font-size="9" fill="#5B6672">layer:2 — one consolidated view of weakness</text>
+  </g>
+  <!-- TIER 1 -->
+  <g>
+    <rect x="120" y="546" width="560" height="100" rx="3" fill="#FFFFFF" stroke="#0B6CF0" stroke-width="2.4"/>
+    <text x="136" y="570" font-size="11.5" letter-spacing="1.6" fill="#16212B" font-weight="600">TIER 1 · THREAT INTEL, CAPABILITY &amp; INCIDENT MANAGEMENT</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#0B6CF0">
+      <rect x="136" y="586" width="120" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="196" y="603" text-anchor="middle">stix/taxii</text>
+      <rect x="268" y="586" width="140" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="338" y="603" text-anchor="middle">mitre-att&amp;ck</text>
+      <rect x="420" y="586" width="86" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="463" y="603" text-anchor="middle">oscal</text>
+      <rect x="518" y="586" width="86" height="26" rx="2" fill="#FAFBFC" stroke="#0B6CF0" stroke-width="1"/><text x="561" y="603" text-anchor="middle">veris</text>
+    </g>
+    <text x="136" y="634" font-family="Consolas, monospace" font-size="9" fill="#5B6672">layer:1 — foundation: shared threat truth</text>
+  </g>
+
+  <!-- mandate arrow: green = the defended outcome -->
+  <path d="M 700 600 L 700 200" fill="none" stroke="#1F9D66" stroke-width="1.8" marker-end="url(#greenArrow)"/>
+  <text x="713" y="400" font-family="Consolas, monospace" font-size="10" letter-spacing="1" fill="#1F9D66" transform="rotate(-90 713 400)">mandate =&gt; bridges, all four layers</text>
+
+  <!-- castle warning: amber = risk state -->
+  <g>
+    <rect x="56" y="156" width="104" height="70" rx="3" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.6"/>
+    <text x="108" y="180" text-anchor="middle" font-size="10.5" font-weight="600" fill="#E8A33D">TODAY</text>
+    <text x="108" y="198" text-anchor="middle" font-size="10" fill="#16212B">castles +</text>
+    <text x="108" y="214" text-anchor="middle" font-size="10" fill="#16212B">paid gateways</text>
+  </g>
+  <line x1="108" y1="226" x2="108" y2="546" stroke="#E8A33D" stroke-width="1" stroke-dasharray="5 4"/>
+
+  <!-- commentary rail -->
+  <line x1="782" y1="140" x2="782" y2="660" stroke="#E4E9EF" stroke-width="1.4"/>
+  <g fill="#16212B" font-size="14.5">
+    <g><rect x="806" y="168" width="22" height="22" rx="3" fill="#0B6CF0"/><text x="817" y="184" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#FFFFFF">1</text>
+      <text x="844" y="176">The standards cover the entire lifecycle:</text>
+      <text x="844" y="196">threat intel, capability and incident</text>
+      <text x="844" y="216">management; global vulnerability standards;</text>
+      <text x="844" y="236">CISA automation; workflows and hunts.</text></g>
+    <g><rect x="806" y="268" width="22" height="22" rx="3" fill="#0B6CF0"/><text x="817" y="284" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#FFFFFF">2</text>
+      <text x="844" y="276">All vendors will say they support all of the</text>
+      <text x="844" y="296">standards — and sit on the committees.</text></g>
+    <g><rect x="806" y="348" width="22" height="22" rx="3" fill="#E8A33D"/><text x="817" y="364" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#FFFFFF">3</text>
+      <text x="844" y="356">But they are currently motivated to build</text>
+      <text x="844" y="376">castles rather than bridges, and may charge</text>
+      <text x="844" y="396">for gateways to standards.</text></g>
+    <g><rect x="806" y="428" width="22" height="22" rx="3" fill="#1F9D66"/><text x="817" y="444" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#FFFFFF">4</text>
+      <text x="844" y="436">By mandating the standards, you encourage</text>
+      <text x="844" y="456">vendors and MSPs to provide bridges and</text>
+      <text x="844" y="476">share resources at no cost.</text></g>
+  </g>
+
+  <!-- takeaway strip -->
+  <rect x="806" y="510" width="414" height="66" rx="3" fill="#FFFFFF" stroke="#0B6CF0" stroke-width="1.2"/>
+  <text x="824" y="536" font-size="13.5" font-weight="600" fill="#16212B">15 open standards already exist —</text>
+  <text x="824" y="556" font-size="13.5" font-weight="600" fill="#16212B">the mandate is the missing piece.</text>
+
+  <!-- colour law key -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#5B6672">
+    <rect x="806" y="606" width="10" height="10" fill="#0B6CF0"/><text x="824" y="615">standards infrastructure</text>
+    <rect x="1010" y="606" width="10" height="10" fill="#E8A33D"/><text x="1028" y="615">at-risk status quo</text>
+    <rect x="806" y="626" width="10" height="10" fill="#1F9D66"/><text x="824" y="635">mandated / defended outcome</text>
+  </g>
+
+  <!-- footer -->
+  <line x1="44" y1="676" x2="1236" y2="676" stroke="#E4E9EF" stroke-width="1.4"/>
+  <text x="44" y="697" font-family="Consolas, monospace" font-size="10" fill="#5B6672">src: OS-Threat "Herd Defence for Countries" v6 · 2024-05 · slide-12 sample</text>
+  <text x="1236" y="697" text-anchor="end" font-family="Consolas, monospace" font-size="10" fill="#5B6672">style: cyber-intel</text>
+</svg>

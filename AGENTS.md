@@ -4,6 +4,8 @@ This file is the project entry point for general AI agents.
 
 **You MUST read [`skills/ppt-master/SKILL.md`](skills/ppt-master/SKILL.md) before any PPT generation task or repo modification.** It owns global execution discipline and points to the route selector; after routing, the selected runtime authority owns its steps, gates, and commands.
 
+**Cursor host**: Cursor auto-discovers [`.cursor/skills/ppt-master/SKILL.md`](.cursor/skills/ppt-master/SKILL.md) and always-on rules in [`.cursor/rules/`](.cursor/rules/). That skill is a discovery wrapper only. `SKILL_DIR` remains the absolute `skills/ppt-master` directory. Put personal preferences in [`.cursor/rules/local.mdc`](.cursor/rules/local.mdc); do not fork the package skill. Claude Code still enters through [`CLAUDE.md`](CLAUDE.md), which imports this file.
+
 **Repository execution anchor**: resolve the absolute repository root from this
 file's supplied path and retain the absolute `skills/ppt-master` root before the
 first command. Paths in this file are repository-relative notation only; invoke
@@ -118,6 +120,8 @@ For serial post-processing and export, follow [`generate-pptx.md`](skills/ppt-ma
 - `skills/ppt-master/templates/` — layout templates, chart templates, icon library, brand presets.
 - `skills/ppt-master/workflows/` — top-level route authorities plus supporting child workflows, profiles, stages, and governance runbooks.
 - `docs/` — user-facing documentation (FAQ, installation, technical design, templates guide, audio narration).
-- `docs/rules/` — repo-wide style rules.
+- `docs/rules/` — repo-wide style rules (contributor/agent prose and Python).
+- `.cursor/skills/ppt-master/` — Cursor discovery wrapper for the package skill; not `SKILL_DIR`.
+- `.cursor/rules/` — Cursor project rules; `local.mdc` is the personal overlay.
 - `examples/` — example projects.
 - `projects/` — user project workspace.

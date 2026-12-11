@@ -1,0 +1,22 @@
+---
+description: Keep this checkout focused on refining the OS Threat presentation project.
+alwaysApply: true
+---
+
+# OS Threat project scope
+
+This workspace conversation is for refining `projects/os_threat_ppt169_20260821`.
+
+- Stay inside that project for content, distillation, and presentation work.
+- Treat `sources/background/` as the refinement corpus: Herd Defence PPTX, Incident Management PPTX, and the ESG/ISSA PDF.
+- Do not modify `skills/ppt-master/` or other package files unless the user explicitly asks.
+- Do not start Generate / Beautify / Fill / Enhance, or convert the other two background sources, until the user asks.
+- Converted markdown is machine intake. Conceptual summaries must also capture left schematic, right commentary, click-build sequence, and URLs.
+
+```text
+# ❌ BAD
+Edit skills/ppt-master/scripts/source_to_md/ppt_to_md.py while distilling Herd Defence.
+
+# ✅ GOOD
+Write sample cards under projects/os_threat_ppt169_20260821/ and wait for approval.
+```

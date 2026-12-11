@@ -1,0 +1,26 @@
+# OS Threat slide doctrine
+
+Applies to every OS Threat presentation designed, generated, or refined in this workspace, in any visual style.
+
+## The doctrine
+
+1. **High conceptual density, easy to read.** Every slide carries substantial conceptual content, made legible through visual hierarchy — one dominant element, graded supporting detail — never through dilution to a bullet list or a decorative stock visual.
+2. **Content slides: schematic left, commentary right.** The left/leading area holds a schematic, diagram, or visualisation *prepared by us* that conveys the slide's concept in depth. The right/supporting area holds text that adds detail around that concept. The diagram is the primary statement; the text deepens it rather than repeating its labels.
+3. **One idea per slide.** Each slide has a single idea, named in its title. If a slide needs two diagrams of equal weight, it is two slides.
+4. **Slides sequence into sections.** The ordered ideas add up to the argument; sections group them into stages with explicit thresholds, so a section's slides assemble into one larger point.
+
+## Application notes
+
+- The four OS Threat house styles (`schematic-watercolor`, `blueprint-drafting`, `science-editorial`, `cyber-intel` in `skills/ppt-master/templates/styles/`) already encode this doctrine; when generating with one of them, follow its design spec.
+- Delivery reality: investor and executive settings, often lit rooms on laptops. Verify legibility at laptop scale.
+- Self-made means self-made: never substitute a stock image or generic clip-art where the doctrine calls for an authored schematic.
+
+```text
+# ❌ BAD
+A content slide with a title, six bullets, and a stock photo of a padlock.
+
+# ✅ GOOD
+A content slide whose left schematic teaches the seven-step cycle in depth,
+with a right commentary column adding evidence and implications, titled by
+the slide's one idea.
+```

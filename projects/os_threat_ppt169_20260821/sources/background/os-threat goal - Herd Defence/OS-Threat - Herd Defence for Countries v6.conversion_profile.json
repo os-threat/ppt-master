@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "ppt_to_md.py",
+  "conversion_type": "pptx",
+  "source": {
+    "path": "OS-Threat - Herd Defence for Countries v6.pptx",
+    "name": "OS-Threat - Herd Defence for Countries v6.pptx",
+    "suffix": ".pptx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 8047325
+  },
+  "outputs": {
+    "markdown": "OS-Threat - Herd Defence for Countries v6.md",
+    "asset_dir": "OS-Threat - Herd Defence for Countries v6_files",
+    "image_manifest": "OS-Threat - Herd Defence for Countries v6_files/image_manifest.json",
+    "image_count": 63
+  },
+  "markdown": {
+    "line_count": 1468,
+    "char_count": 45036,
+    "heading_count": 58,
+    "table_count": 3,
+    "image_ref_count": 142,
+    "link_count": 60
+  },
+  "warnings": []
+}

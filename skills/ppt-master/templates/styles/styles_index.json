@@ -9,6 +9,16 @@
       "peer-review"
     ]
   },
+  "blueprint-drafting": {
+    "summary": "Drawing-sheet method with orthographic discipline, dimension lines, and spec tables that gives each page's single concept the measured authority of a certified engineering drawing.",
+    "keywords": [
+      "blueprint",
+      "drafting",
+      "orthographic",
+      "dimensions",
+      "titleblock"
+    ]
+  },
   "consulting-decision": {
     "summary": "Answer-first, evidence-led decision-document method with restrained analytical design defaults.",
     "keywords": [
@@ -27,6 +37,16 @@
       "branding",
       "campaign",
       "concept"
+    ]
+  },
+  "cyber-intel": {
+    "summary": "Light threat-intelligence briefing method — precision network linework on a bright canvas with a strict semantic colour law, built for executive and investor decisions in lit rooms.",
+    "keywords": [
+      "cybersecurity",
+      "threat-intel",
+      "network",
+      "semantic-color",
+      "executive"
     ]
   },
   "incident-postmortem": {
@@ -77,6 +97,26 @@
       "positioning",
       "demo",
       "capability"
+    ]
+  },
+  "schematic-watercolor": {
+    "summary": "Drafting-schematic teaching method where one watercolour hero cutaway carries each page's single concept amid dense ink annotation, kept legible by a strict colour-says-look-here discipline.",
+    "keywords": [
+      "schematic",
+      "drafting",
+      "watercolor",
+      "cutaway",
+      "annotated"
+    ]
+  },
+  "science-editorial": {
+    "summary": "Magazine-grade explanatory-graphic method in the Scientific American tradition — thin varied linework, open arrowheads, numbered callouts, and colour only where it carries meaning.",
+    "keywords": [
+      "editorial",
+      "explainer",
+      "infographic",
+      "callout",
+      "magazine"
     ]
   },
   "science-explainer": {

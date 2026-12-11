@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, Arial, Helvetica, sans-serif" data-pptx-page-role="cover">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/os_threat_logo.png" x="556" y="96" width="168" height="168" preserveAspectRatio="xMidYMid meet"/>
+  <text x="640" y="300" text-anchor="middle" font-size="12" letter-spacing="3.2" fill="#C8102E" font-weight="bold">OS THREAT</text>
+  <line x1="592" y1="312" x2="688" y2="312" stroke="#C8102E" stroke-width="2"/>
+  <text x="640" y="362" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#1A1A1A">OS Threat - Game changing Open Source</text>
+  <text x="640" y="400" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#1A1A1A">Cybersecurity Platform</text>
+  <text x="640" y="454" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#5A5F66">Driving disruption in a country's defences by engaging "Herd Defence"</text>
+</svg>

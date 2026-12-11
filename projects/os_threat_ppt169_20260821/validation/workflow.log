@@ -1,0 +1,170 @@
+
+=== 2026-08-21T09:41:53.978Z NOTE id=c96024464a50 ===
+Project initialized: profile=default; canvas=ppt169; path=c:\projects\ppt-master\projects\os_threat_ppt169_20260821
+
+=== 2026-08-23T10:56:20.826Z PYTHON run=c0e6602b70f0 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\source_to_md.py", "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\sources\\background\\os-threat goal - Herd Defence\\OS-Threat - Herd Defence for Countries v6.pptx"]
+stderr:
+  [>>] ppt_to_md.py c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\os-threat goal - Herd Defence\OS-Threat - Herd Defence for Countries v6.pptx -o c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\os-threat goal - Herd Defence\OS-Threat - Herd Defence for Countries v6.md
+
+=== 2026-08-23T10:56:21.550Z PYTHON run=00f7a64c2638 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\source_to_md\\ppt_to_md.py", "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\sources\\background\\os-threat goal - Herd Defence\\OS-Threat - Herd Defence for Countries v6.pptx", "-o", "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\sources\\background\\os-threat goal - Herd Defence\\OS-Threat - Herd Defence for Countries v6.md"]
+stdout:
+  [OK] Saved Markdown to: c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\os-threat goal - Herd Defence\OS-Threat - Herd Defence for Countries v6.md
+=== 2026-08-23T10:56:26.723Z END run=00f7a64c2638 elapsed_ms=5187 output_lines=6 retained=1 omitted=5 ===
+  [INFO] Converting PowerPoint Presentation: OS-Threat - Herd Defence for Countries v6.pptx
+  [OK] Saved Markdown to: c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\os-threat goal - Herd Defence\OS-Threat - Herd Defence for Countries v6.md
+     Wrote conversion profile -> c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\os-threat goal - Herd Defence\OS-Threat - Herd Defence for Countries v6.conversion_profile.json
+     Extracted 63 image file(s) -> c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\os-threat goal - Herd Defence\OS-Threat - Herd Defence for Countries v6_files
+     Deduplicated 142 image reference(s) into 63 asset file(s)
+     Wrote image manifest -> c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\os-threat goal - Herd Defence\OS-Threat - Herd Defence for Countries v6_files\image_manifest.json
+=== 2026-08-23T10:56:26.956Z END run=c0e6602b70f0 elapsed_ms=6125 output_lines=8 retained=7 omitted=1 ===
+
+=== 2026-08-23T11:25:45.093Z PYTHON run=f52233b3225a ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\source_to_md.py", "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\sources\\background\\seed-round launch-product\\Why OS-Threat Incident Management is Next Level v8.pptx"]
+stderr:
+  [>>] ppt_to_md.py c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\seed-round launch-product\Why OS-Threat Incident Management is Next Level v8.pptx -o c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\seed-round launch-product\Why OS-Threat Incident Management is Next Level v8.md
+
+=== 2026-08-23T11:25:45.417Z PYTHON run=5802009a05f7 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\source_to_md\\ppt_to_md.py", "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\sources\\background\\seed-round launch-product\\Why OS-Threat Incident Management is Next Level v8.pptx", "-o", "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821\\sources\\background\\seed-round launch-product\\Why OS-Threat Incident Management is Next Level v8.md"]
+stdout:
+  [OK] Saved Markdown to: c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\seed-round launch-product\Why OS-Threat Incident Management is Next Level v8.md
+=== 2026-08-23T11:25:46.289Z END run=5802009a05f7 elapsed_ms=875 output_lines=6 retained=1 omitted=5 ===
+  [INFO] Converting PowerPoint Presentation: Why OS-Threat Incident Management is Next Level v8.pptx
+  [OK] Saved Markdown to: c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\seed-round launch-product\Why OS-Threat Incident Management is Next Level v8.md
+     Wrote conversion profile -> c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\seed-round launch-product\Why OS-Threat Incident Management is Next Level v8.conversion_profile.json
+     Extracted 17 image file(s) -> c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\seed-round launch-product\Why OS-Threat Incident Management is Next Level v8_files
+     Deduplicated 79 image reference(s) into 17 asset file(s)
+     Wrote image manifest -> c:\projects\ppt-master\projects\os_threat_ppt169_20260821\sources\background\seed-round launch-product\Why OS-Threat Incident Management is Next Level v8_files\image_manifest.json
+=== 2026-08-23T11:25:46.337Z END run=f52233b3225a elapsed_ms=1250 output_lines=8 retained=7 omitted=1 ===
+
+=== 2026-09-16T07:52:52.313Z PYTHON run=bf42b2ad4d52 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\Python311\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821", "--quick-generate", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] 6 ungrouped top-level Slide-local element(s) in svg_output (<image> #2, <text> #3, <line> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [ERROR] 02_toc.svg - Failed
+     [ERROR] Failed to read file: 'utf-8' codec can't decode byte 0xb7 in position 1084: invalid start byte
+  [WARN] 03_section_why.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+     [WARN] 5 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <line> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [ERROR] 04_situation.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] Invalid inline geometry property: <div> does not support inline geometry property 'width'; use the element's XML geometry attribute instead
+     [ERROR] Detected forbidden <foreignObject> element (use <tspan> for manual line breaks)
+     [ERROR] <div> uses unsupported inline style property 'align-items'; native PPTX export would ignore it
+     [ERROR] <div> uses unsupported inline style property 'color'; native PPTX export would ignore it
+     [ERROR] <div> uses unsupported inline style property 'column-gap'; native PPTX export would ignore it
+     [ERROR] <div> uses unsupported inline style property 'display'; native PPTX export would ignore it
+     [ERROR] <div> uses unsupported inline style property 'grid-template-columns'; native PPTX export would ignore it
+     [ERROR] <div> uses unsupported inline style property 'line-height'; native PPTX export would ignore it
+     [ERROR] <div> uses unsupported inline style property 'margin'; native PPTX export would ignore it
+     [ERROR] <div> uses unsupported inline style property 'padding'; native PPTX export would ignore it
+     [ERROR] <div> uses unsupported inline style property 'padding-top'; native PPTX export would ignore it
+     [ERROR] <span> uses unsupported inline style property 'border'; native PPTX export would ignore it
+     [ERROR] <span> uses unsupported inline style property 'border-radius'; native PPTX export would ignore it
+     [ERROR] <span> uses unsupported inline style property 'color'; native PPTX export would ignore it
+     [ERROR] <span> uses unsupported inline style property 'display'; native PPTX export would ignore it
+     [ERROR] <span> uses unsupported inline style property 'line-height'; native PPTX export would ignore it
+     [ERROR] <span> uses unsupported inline style property 'margin'; native PPTX export would ignore it
+     [ERROR] <span> uses unsupported inline style property 'text-align'; native PPTX export would ignore it
+     [ERROR] <span> uses unsupported inline style property 'vertical-align'; native PPTX export would ignore it
+     [ERROR] <div> cannot carry text property 'font-family'; place it on <svg>, <g>, <text>, or <tspan>
+     [ERROR] <div> cannot carry text property 'font-size'; place it on <svg>, <g>, <text>, or <tspan>
+     [ERROR] <div> cannot carry text property 'font-weight'; place it on <svg>, <g>, <text>, or <tspan>
+     [ERROR] <div> uses unsupported text property 'line-height'; it has no registered DrawingML mapping
+     [ERROR] <span> cannot carry text property 'font-size'; place it on <svg>, <g>, <text>, or <tspan>
+     [ERROR] <span> cannot carry text property 'font-weight'; place it on <svg>, <g>, <text>, or <tspan>
+     [ERROR] <span> uses unregistered inherited text property 'text-align'; native PPTX export would ignore it
+     [ERROR] <span> uses unsupported text property 'line-height'; it has no registered DrawingML mapping
+     [ERROR] <span> uses unsupported text property 'vertical-align'; it has no registered DrawingML mapping
+     [ERROR] <clipPath id="bar14Clip"> must contain exactly one direct supported shape
+     [ERROR] <g> clip-path is allowed only on <image> or an imported data-pptx-crop="1" wrapper
+     [ERROR] Detected 12 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>; <g>; +9 more); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [ERROR] Unsupported visual SVG element(s) for native PPTX export: /svg[91]/foreignObject; /svg[91]/foreignObject[1]/{http://www.w3.org/1999/xhtml}div; /svg[91]/foreignObject[1]/{http://www.w3.org/1999/xhtml}div[1]/{http://www.w3.org/1999/xhtml}div; /svg[91]/foreignObject[1]/{http://www.w3.org/1999/xhtml}div[2]/{http://www.w3.org/1999/xhtml}div; /svg[91]/foreignObject[1]/{http://www.w3.org/1999/xhtml}div[2]/{http://www.w3.org/1999/xhtml}div[1]/{http://www.w3.org/1999/xhtml}div; /svg[91]/foreignObject[1]/{http://www.w3.org/1999/xhtml}div[2]/{http://www.w3.org/1999/xhtml}div[1]/{http://www.w3.org/1999/xhtml}div[1]/{http://www.w3.org/1999/xhtml}span; /svg[91]/foreignObject[1]/{http://www.w3.org/1999/xhtml}div[2]/{http://www.w3.org/1999/xhtml}div[1]/{http://www.w3.org/1999/xhtml}div[2]/{http://www.w3.org/1999/xhtml}span; /svg[91]/foreignObject[1]/{http://www.w3.org/1999/xhtml}div[2]/{http://www.w3.org/1999/xhtml}div[2]/{http://www.w3.org/1999/xhtml}div; +2 more
+     [WARN] Recommendation: fill='#65a30d' is converter-compatible in 1 location(s) (<text> attribute); generated SVG should prefer fill="#65A30D". No change is required for export.
+     [WARN] Recommendation: fill='#7c3aed' is converter-compatible in 2 location(s) (<text> attribute); generated SVG should prefer fill="#7C3AED". No change is required for export.
+     [WARN] Recommendation: fill='#ca8a04' is converter-compatible in 1 location(s) (<text> attribute); generated SVG should prefer fill="#CA8A04". No change is required for export.
+     [WARN] Recommendation: fill='#dbeafe' is converter-compatible in 4 location(s) (<rect> attribute); generated SVG should prefer fill="#DBEAFE". No change is required for export.
+     [WARN] Recommendation: fill='#dcfce7' is converter-compatible in 2 location(s) (<rect> attribute); generated SVG should prefer fill="#DCFCE7". No change is required for export.
+     [WARN] Recommendation: fill='#ea580c' is converter-compatible in 1 location(s) (<text> attribute); generated SVG should prefer fill="#EA580C". No change is required for export.
+  [ERROR] 06_implications.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] Detected 14 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>; <g>; +11 more); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #11 has no id; object-level animation config cannot reference it
+     [WARN] Top-level visible <g> #17 has no id; object-level animation config cannot reference it
+     [WARN] Top-level visible <g> #24 has no id; object-level animation config cannot reference it
+     [WARN] Top-level visible <g> #31 has no id; object-level animation config cannot reference it
+  [SUMMARY] Check Summary
+  Total files: 17
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 14 (82%)
+    [ERROR] With errors: 3 (17%)
+  Provenance categories:
+    blocking: 34         hard findings; gate also requires exit 0
+    introduced: 57       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 240 | images: 1 | icons: 0
+    Geometry: SVG elements 223 | native presets 0 | page-frame elements 0 | marker uses 1
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_ppt169_20260821\validation\svg_quality_report.json
+=== 2026-09-16T07:52:54.845Z END run=bf42b2ad4d52 elapsed_ms=2531 output_lines=154 retained=68 omitted=86 ===
+
+=== 2026-09-16T07:54:24.124Z PYTHON run=b42fc19801cb ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\Python311\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821", "--quick-generate", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] 6 ungrouped top-level Slide-local element(s) in svg_output (<image> #2, <text> #3, <line> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [WARN] 02_toc.svg - Passed (with warnings)
+     [WARN] 23 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [OK] 06_implications.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 17
+    [OK] Fully passed: 1 (5%)
+    [WARN] With warnings: 16 (94%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 29       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 17 | text: 266 | images: 1 | icons: 0
+    Geometry: SVG elements 235 | native presets 0 | page-frame elements 0 | marker uses 1
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_ppt169_20260821\validation\svg_quality_report.json
+=== 2026-09-16T07:54:26.178Z END run=b42fc19801cb elapsed_ms=2047 output_lines=89 retained=19 omitted=70 ===
+
+=== 2026-09-16T07:54:39.935Z PYTHON run=fd1122fb83fd ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\Python311\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821", "--quick-generate", "--no-notes"]
+stderr:
+  Traceback (most recent call last):
+    File "c:\projects\ppt-master\skills\ppt-master\scripts\svg_to_pptx.py", line 17, in <module>
+      from svg_to_pptx import main
+    File "C:\projects\ppt-master\skills\ppt-master\scripts\svg_to_pptx\__init__.py", line 23, in __getattr__
+      from .pptx_package.cli import main
+    File "C:\projects\ppt-master\skills\ppt-master\scripts\svg_to_pptx\pptx_package\cli.py", line 54, in <module>
+      from .builder import create_pptx_with_native_svg
+    File "C:\projects\ppt-master\skills\ppt-master\scripts\svg_to_pptx\pptx_package\builder.py", line 27, in <module>
+stderr-tail:
+      from pptx import Presentation
+  ModuleNotFoundError: No module named 'pptx'
+=== 2026-09-16T07:54:40.390Z END run=fd1122fb83fd elapsed_ms=453 output_lines=10 retained=10 omitted=0 ===
+
+=== 2026-09-16T07:54:49.565Z PYTHON run=55c1c26821a2 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "c:\\projects\\ppt-master\\projects\\os_threat_ppt169_20260821", "--quick-generate", "--no-notes"]
+stdout:
+  [Done] Saved: c:\projects\ppt-master\projects\os_threat_ppt169_20260821\exports\os_threat_20260916_175453.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=17 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=29
+    [PPTX] c:\projects\ppt-master\projects\os_threat_ppt169_20260821\exports\os_threat_20260916_175453.pptx
+    [REPORT] c:\projects\ppt-master\projects\os_threat_ppt169_20260821\validation\os_threat_20260916_175453.report.json
+=== 2026-09-16T07:54:55.642Z END run=55c1c26821a2 elapsed_ms=6078 output_lines=57 retained=5 omitted=52 ===

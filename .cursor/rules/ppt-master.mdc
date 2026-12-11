@@ -1,0 +1,29 @@
+---
+description: Always load the PPT Master skill for this repository. Do not wait to be asked.
+alwaysApply: true
+---
+
+# PPT Master is the default skill
+
+This checkout is a PPT Master workspace. Treat [`skills/ppt-master/SKILL.md`](skills/ppt-master/SKILL.md) as the runtime authority.
+
+## Required on every relevant turn
+
+When the user mentions presentations, slides, PPT, PPTX, decks, courseware, templates, beautify, fill, enhance, narration, animation, `os_threat`, Generate, or ppt-master:
+
+1. Read `.cursor/skills/ppt-master/SKILL.md` if it is not already in context.
+2. Immediately read `skills/ppt-master/SKILL.md` and follow its load order.
+3. Set `SKILL_DIR` to `<repo>/skills/ppt-master`. Never use `.cursor/skills/ppt-master` as `SKILL_DIR`.
+
+Do not ask whether to use the skill. Do not substitute a generic slide-making approach.
+
+## Do not
+
+- Invent a fifth route or load both Default and Quick Generate.
+- Skip blocking confirmation gates.
+- `cd` into `skills/ppt-master` or `projects/`.
+- Create `.worktrees/`, a test harness, or extra app scaffolding unless the user asks.
+
+## Cursor vs Claude
+
+`CLAUDE.md` only imports `AGENTS.md`. Cursor uses `AGENTS.md`, this rule, and `.cursor/skills/ppt-master/`. Add personal preferences in `local.mdc`, not by editing the package skill.

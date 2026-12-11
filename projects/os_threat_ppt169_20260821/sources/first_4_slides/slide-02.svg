@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="44" y="30" font-size="12" letter-spacing="3" fill="#C8102E" font-weight="bold">PROBLEM</text>
+  <line x1="44" y1="38" x2="128" y2="38" stroke="#C8102E" stroke-width="2"/>
+  <text x="44" y="64" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#1A1A1A">Last year cybercrime reports rose 16% and cost per report rose 50%</text>
+  <text x="44" y="88" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#5A5F66">Cybercrime reports, the business losses caused by each crime, and the number of vulnerabilities discovered all moved the wrong way in 2024–25.</text>
+  <line x1="44" y1="100" x2="1236" y2="100" stroke="#8A8F98" stroke-width="0.6"/>
+  <text x="1236" y="710" text-anchor="end" font-size="9.5" letter-spacing="1" fill="#8A8F98">STYLE: SCIENCE-EDITORIAL</text>
+  <line x1="636" y1="108" x2="636" y2="652" stroke="#8A8F98" stroke-width="0.6"/>
+  <line x1="44" y1="380" x2="624" y2="380" stroke="#8A8F98" stroke-width="0.6"/>
+  <line x1="648" y1="400" x2="1236" y2="400" stroke="#8A8F98" stroke-width="0.6"/>
+  <text x="44" y="140" font-size="12" letter-spacing="1" font-weight="bold" fill="#1A1A1A">THE NUMBER OF HACKS AND VULNERABILITIES ARE INCREASING,</text>
+  <text x="44" y="158" font-size="12" letter-spacing="1" font-weight="bold" fill="#1A1A1A">AS IS THE COST OF EACH CYBERCRIME</text>
+  <circle cx="52" cy="500" r="7" fill="none" stroke="#5A5F66" stroke-width="1"/>
+  <text x="52" y="504" text-anchor="middle" font-size="9" font-weight="bold" fill="#5A5F66">A</text>
+  <rect x="44" y="188" width="280" height="140" fill="none" stroke="#8A8F98" stroke-width="0.7"/>
+  <text x="56" y="218" font-size="10" letter-spacing="1.5" fill="#5A5F66">AUSTRALIAN CYBER SECURITY HOTLINE</text>
+  <text x="56" y="264" font-family="Georgia, serif" font-size="32" fill="#1A1A1A">+16% YoY</text>
+  <text x="56" y="300" font-size="14" fill="#C8102E" font-weight="bold">42,500 calls answered 2024/25</text>
+  <rect x="336" y="188" width="280" height="140" fill="none" stroke="#8A8F98" stroke-width="0.7"/>
+  <text x="348" y="218" font-size="10" letter-spacing="1.5" fill="#5A5F66">AVG. COST PER CYBERCRIME REPORT</text>
+  <text x="348" y="264" font-family="Georgia, serif" font-size="32" fill="#1A1A1A">+50% YoY</text>
+  <text x="348" y="300" font-size="14" fill="#C8102E" font-weight="bold">$80,850 average 2024/25</text>
+  <text x="44" y="404" font-size="12" letter-spacing="1" font-weight="bold" fill="#1A1A1A">COST PER REPORT BY BUSINESS SIZE</text>
+  <text x="44" y="424" font-size="11" fill="#5A5F66">Average self-reported cost — overall $80,850 (+50%). Medium/large dipped mid-period; large then jumped ~3×.</text>
+  <text x="110" y="468" text-anchor="end" font-size="12" letter-spacing="0.6" fill="#1A1A1A">Small</text>
+  <rect x="118" y="440" width="87" height="13" fill="#BFDBFE" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="211" y="451" font-size="10" fill="#1A1A1A">$45,965</text>
+  <rect x="118" y="458" width="94" height="13" fill="#6BA3D0" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="218" y="469" font-size="10" fill="#1A1A1A">$49,615</text>
+  <rect x="118" y="476" width="108" height="13" fill="#2C6E9F" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="232" y="487" font-size="10" fill="#1A1A1A">$56,571</text>
+  <text x="110" y="534" text-anchor="end" font-size="12" letter-spacing="0.6" fill="#1A1A1A">Medium</text>
+  <rect x="118" y="506" width="185" height="13" fill="#BFDBFE" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="309" y="517" font-size="10" fill="#1A1A1A">$97,203</text>
+  <rect x="118" y="524" width="120" height="13" fill="#6BA3D0" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="244" y="535" font-size="10" fill="#1A1A1A">$62,870</text>
+  <rect x="118" y="542" width="185" height="13" fill="#2C6E9F" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="309" y="553" font-size="10" fill="#1A1A1A">$97,166</text>
+  <text x="110" y="600" text-anchor="end" font-size="12" letter-spacing="0.6" fill="#1A1A1A">Large</text>
+  <rect x="118" y="572" width="136" height="13" fill="#BFDBFE" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="260" y="583" font-size="10" fill="#1A1A1A">$71,598</text>
+  <rect x="118" y="590" width="120" height="13" fill="#6BA3D0" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="244" y="601" font-size="10" fill="#1A1A1A">$63,202</text>
+  <rect x="118" y="608" width="387" height="13" fill="#2C6E9F" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="511" y="619" font-size="10" fill="#1A1A1A">$202,691</text>
+  <rect x="118" y="628" width="10" height="10" fill="#BFDBFE" stroke="#1A1A1A" stroke-width="0.5"/>
+  <text x="132" y="637" font-size="10" fill="#5A5F66">2022-23</text>
+  <rect x="228" y="628" width="10" height="10" fill="#6BA3D0" stroke="#1A1A1A" stroke-width="0.5"/>
+  <text x="242" y="637" font-size="10" fill="#5A5F66">2023-24</text>
+  <rect x="338" y="628" width="10" height="10" fill="#2C6E9F" stroke="#1A1A1A" stroke-width="0.5"/>
+  <text x="352" y="637" font-size="10" fill="#5A5F66">2024-25</text>
+  <text x="672" y="122" font-size="12" letter-spacing="1" font-weight="bold" fill="#1A1A1A">VULNERABILITIES DISCLOSED EACH YEAR</text>
+  <circle cx="1248" cy="118" r="7" fill="none" stroke="#5A5F66" stroke-width="1"/>
+  <text x="1248" y="122" text-anchor="middle" font-size="9" font-weight="bold" fill="#5A5F66">B</text>
+  <line x1="672" y1="368" x2="1218" y2="368" stroke="#1A1A1A" stroke-width="0.8"/>
+  <rect x="672" y="340" width="28" height="28" fill="#F4C4CB" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="686.0" y="334" text-anchor="start" font-size="8" fill="#1A1A1A" transform="rotate(-65 686.0 334)">6,494</text>
+  <text x="686.0" y="382" text-anchor="middle" font-size="9" fill="#5A5F66">2015</text>
+  <rect x="718" y="340" width="28" height="28" fill="#EEB3BB" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="732.0" y="334" text-anchor="start" font-size="8" fill="#1A1A1A" transform="rotate(-65 732.0 334)">6,449</text>
+  <text x="732.0" y="382" text-anchor="middle" font-size="9" fill="#5A5F66">2016</text>
+  <rect x="764" y="305" width="28" height="63" fill="#E89AA5" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="778.0" y="299" text-anchor="start" font-size="8" fill="#1A1A1A" transform="rotate(-65 778.0 299)">14,642</text>
+  <text x="778.0" y="382" text-anchor="middle" font-size="9" fill="#5A5F66">2017</text>
+  <rect x="810" y="297" width="28" height="71" fill="#E1818F" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="824.0" y="291" text-anchor="start" font-size="8" fill="#1A1A1A" transform="rotate(-65 824.0 291)">16,510</text>
+  <text x="824.0" y="382" text-anchor="middle" font-size="9" fill="#5A5F66">2018</text>
+  <rect x="856" y="293" width="28" height="75" fill="#DA6879" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="870.0" y="287" text-anchor="start" font-size="8" fill="#1A1A1A" transform="rotate(-65 870.0 287)">17,305</text>
+  <text x="870.0" y="382" text-anchor="middle" font-size="9" fill="#5A5F66">2019</text>
+  <rect x="902" y="289" width="28" height="79" fill="#D34F63" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="916.0" y="283" text-anchor="start" font-size="8" fill="#1A1A1A" transform="rotate(-65 916.0 283)">18,322</text>
+  <text x="916.0" y="382" text-anchor="middle" font-size="9" fill="#5A5F66">2020</text>
+  <rect x="948" y="281" width="28" height="87" fill="#CC364D" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="962.0" y="275" text-anchor="start" font-size="8" fill="#1A1A1A" transform="rotate(-65 962.0 275)">20,149</text>
+  <text x="962.0" y="382" text-anchor="middle" font-size="9" fill="#5A5F66">2021</text>
+  <rect x="994" y="259" width="28" height="109" fill="#C8102E" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="1008.0" y="253" text-anchor="start" font-size="8" fill="#1A1A1A" transform="rotate(-65 1008.0 253)">25,071</text>
+  <text x="1008.0" y="382" text-anchor="middle" font-size="9" fill="#5A5F66">2022</text>
+  <rect x="1040" y="243" width="28" height="125" fill="#B40E29" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="1054.0" y="237" text-anchor="start" font-size="8" fill="#1A1A1A" transform="rotate(-65 1054.0 237)">28,817</text>
+  <text x="1054.0" y="382" text-anchor="middle" font-size="9" fill="#5A5F66">2023</text>
+  <rect x="1086" y="194" width="28" height="174" fill="#A00C25" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="1100.0" y="188" text-anchor="start" font-size="8" fill="#1A1A1A" transform="rotate(-65 1100.0 188)">39,962</text>
+  <text x="1100.0" y="382" text-anchor="middle" font-size="9" fill="#5A5F66">2024</text>
+  <rect x="1132" y="158" width="28" height="210" fill="#8C0A20" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="1146.0" y="152" text-anchor="start" font-size="8" fill="#1A1A1A" transform="rotate(-65 1146.0 152)">48,185</text>
+  <text x="1146.0" y="382" text-anchor="middle" font-size="9" fill="#5A5F66">2025</text>
+  <text x="664" y="422" font-size="13" letter-spacing="1.2" font-weight="bold" fill="#1A1A1A">Five Line Summary of the Problem</text>
+  <rect x="664" y="440" width="7" height="7" fill="#C8102E"/>
+  <text x="682" y="448" font-size="12.5" fill="#1A1A1A">Despite the best efforts of government agencies, the number of cybercrime reports</text>
+  <text x="682" y="464" font-size="12.5" fill="#1A1A1A">and the cost of each cybercrime are still increasing.</text>
+  <rect x="664" y="482" width="7" height="7" fill="#C8102E"/>
+  <text x="682" y="490" font-size="12.5" fill="#1A1A1A">This occurs against a background of significantly increased reported</text>
+  <text x="682" y="506" font-size="12.5" fill="#1A1A1A">vulnerabilities, and an increasing attack surface.</text>
+  <rect x="664" y="524" width="7" height="7" fill="#C8102E"/>
+  <text x="682" y="532" font-size="12.5" fill="#1A1A1A">Nothing is learned from these incidents, and the company just next door is just as</text>
+  <text x="682" y="548" font-size="12.5" fill="#1A1A1A">likely to be hacked in the exact same way.</text>
+  <rect x="664" y="566" width="7" height="7" fill="#C8102E"/>
+  <text x="682" y="574" font-size="12.5" fill="#1A1A1A">With the expected surge in AI-driven attacks, it has never been more difficult for</text>
+  <text x="682" y="590" font-size="12.5" fill="#1A1A1A">a business to stand alone against the threat.</text>
+  <rect x="664" y="608" width="7" height="7" fill="#C8102E"/>
+  <text x="682" y="616" font-size="12.5" fill="#1A1A1A">What can ASD, or any government authority, do to harden its businesses against</text>
+  <text x="682" y="632" font-size="12.5" fill="#1A1A1A">this escalating threat?</text>
+  <line x1="44" y1="656" x2="1236" y2="656" stroke="#8A8F98" stroke-width="0.6"/>
+  <text x="44" y="674" font-size="9.5" font-weight="bold" fill="#5A5F66">Sources:</text>
+  <circle cx="112" cy="670" r="7" fill="none" stroke="#5A5F66" stroke-width="1"/>
+  <text x="112" y="674" text-anchor="middle" font-size="9" font-weight="bold" fill="#5A5F66">A</text>
+  <text x="126" y="674" font-size="9.5" fill="#8A8F98">https://www.cyber.gov.au/about-us/view-all-content/reports-and-statistics/annual-cyber-threat-report-2024-2025</text>
+  <circle cx="112" cy="690" r="7" fill="none" stroke="#5A5F66" stroke-width="1"/>
+  <text x="112" y="694" text-anchor="middle" font-size="9" font-weight="bold" fill="#5A5F66">B</text>
+  <text x="126" y="694" font-size="9.5" fill="#8A8F98">https://jerrygamblin.com/2026/01/01/2025-cve-data-review/?_sp=c143f8da-770d-4c5b-9f2e-015fd5540904.1788243130875</text>
+</svg>

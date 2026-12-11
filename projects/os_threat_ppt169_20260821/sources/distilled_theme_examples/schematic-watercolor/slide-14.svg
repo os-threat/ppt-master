@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <filter id="wc" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="4" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="14"/>
+    </filter>
+    <radialGradient id="washBlue" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#4A7FA5" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#4A7FA5" stop-opacity="0.10"/>
+    </radialGradient>
+    <marker id="redArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0.5 L9,5 L0,9.5" fill="none" stroke="#C0392B" stroke-width="1.6"/>
+    </marker>
+    <marker id="inkArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#2B2B26" stroke-width="1.4"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#F6F2E7"/>
+
+  <!-- construction lines -->
+  <g stroke="#2B2B26" stroke-width="0.7" opacity="0.13" fill="none">
+    <circle cx="400" cy="405" r="200"/>
+    <circle cx="400" cy="405" r="252"/>
+    <line x1="400" y1="130" x2="400" y2="680"/>
+    <line x1="130" y1="405" x2="670" y2="405"/>
+  </g>
+
+  <!-- title -->
+  <text x="42" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="0.5" fill="#2B2B26">Benefit 3: Radically Faster, Better Incident Reports — Speeding the Cycle</text>
+  <line x1="42" y1="72" x2="1238" y2="72" stroke="#2B2B26" stroke-width="1"/>
+  <line x1="42" y1="75" x2="1238" y2="75" stroke="#2B2B26" stroke-width="0.4" opacity="0.5"/>
+
+  <!-- HERO: watercolour centre -->
+  <g filter="url(#wc)"><ellipse cx="400" cy="405" rx="120" ry="70" fill="url(#washBlue)"/></g>
+  <ellipse cx="400" cy="405" rx="112" ry="62" fill="none" stroke="#2B2B26" stroke-width="1.8"/>
+  <text x="400" y="395" text-anchor="middle" font-family="'Segoe Print', cursive" font-size="15" font-weight="bold" fill="#2B2B26">Secondary School</text>
+  <text x="400" y="415" text-anchor="middle" font-family="'Segoe Print', cursive" font-size="15" font-weight="bold" fill="#2B2B26">Example</text>
+  <text x="400" y="435" text-anchor="middle" font-family="'Segoe Print', cursive" font-size="11" fill="#2B2B26">one incident, one shared object</text>
+
+  <!-- red flow arcs around the cycle (clockwise) -->
+  <g fill="none" stroke="#C0392B" stroke-width="1.7" marker-end="url(#redArrow)">
+    <path d="M 437 209 A 200 200 0 0 1 519 253"/>
+    <path d="M 561 300 A 200 200 0 0 1 594 372"/>
+    <path d="M 597 445 A 200 200 0 0 1 566 517"/>
+    <path d="M 522 560 A 200 200 0 0 1 456 594"/>
+    <path d="M 382 604 A 200 200 0 0 1 312 588"/>
+    <path d="M 254 550 A 200 200 0 0 1 214 483"/>
+    <path d="M 201 410 A 200 200 0 0 1 216 335"/>
+    <path d="M 250 268 A 200 200 0 0 1 313 221"/>
+    <path d="M 350 205 A 200 200 0 0 1 386 199"/>
+  </g>
+
+  <!-- nine step boxes around the circle -->
+  <g font-family="'Segoe Print', cursive" fill="#2B2B26" font-size="11">
+    <g><rect x="330" y="152" width="142" height="52" rx="4" fill="#F6F2E7" stroke="#2B2B26" stroke-width="1.6"/><text x="401" y="172" text-anchor="middle" font-weight="bold">1 · Quick Report</text><text x="401" y="190" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5">STIX 2.1 + VERIS</text></g>
+    <g><rect x="470" y="216" width="142" height="62" rx="4" fill="#F6F2E7" stroke="#2B2B26" stroke-width="1.6"/><text x="541" y="235" text-anchor="middle" font-weight="bold">2 · Alert in School</text><text x="541" y="252" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5">SIEM/EDR</text><text x="541" y="267" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5">Sigma/YARA rule</text></g>
+    <g><rect x="540" y="338" width="142" height="62" rx="4" fill="#F6F2E7" stroke="#2B2B26" stroke-width="1.6"/><text x="611" y="357" text-anchor="middle" font-weight="bold">3 · MSP Investigate</text><text x="611" y="374" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5">attack vector is</text><text x="611" y="389" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5">CVE -&gt; CSAF</text></g>
+    <g><rect x="512" y="452" width="142" height="62" rx="4" fill="#F6F2E7" stroke="#2B2B26" stroke-width="1.6"/><text x="583" y="471" text-anchor="middle" font-weight="bold">4 · Incident</text><text x="583" y="488" text-anchor="middle" font-size="10.5">confirmed control</text><text x="583" y="503" text-anchor="middle" font-size="10.5">violated (ISM)</text></g>
+    <g><rect x="410" y="548" width="142" height="62" rx="4" fill="#F6F2E7" stroke="#2B2B26" stroke-width="1.6"/><text x="481" y="567" text-anchor="middle" font-weight="bold">5 · Virtual SOC</text><text x="481" y="584" text-anchor="middle" font-size="10.5">MSP + ASD</text><text x="481" y="599" text-anchor="middle" font-size="10.5">joint force</text></g>
+    <g><rect x="248" y="562" width="142" height="62" rx="4" fill="#F6F2E7" stroke="#2B2B26" stroke-width="1.6"/><text x="319" y="581" text-anchor="middle" font-weight="bold">6 · Full Report</text><text x="319" y="598" text-anchor="middle" font-family="Consolas, monospace" font-size="10">STIX/VERIS + COA +</text><text x="319" y="612" text-anchor="middle" font-family="Consolas, monospace" font-size="10">CSAF + Attack Flow</text></g>
+    <g><rect x="142" y="486" width="142" height="62" rx="4" fill="#F6F2E7" stroke="#2B2B26" stroke-width="1.6"/><text x="213" y="505" text-anchor="middle" font-weight="bold">7 · Course of Action</text><text x="213" y="522" text-anchor="middle" font-size="10.5">eradicate &amp; patch</text><text x="213" y="537" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5">OpenC2 &amp; CACAO</text></g>
+    <g><rect x="122" y="332" width="142" height="62" rx="4" fill="#F6F2E7" stroke="#2B2B26" stroke-width="1.6"/><text x="193" y="351" text-anchor="middle" font-weight="bold">8 · Other Schools</text><text x="193" y="368" text-anchor="middle" font-family="Consolas, monospace" font-size="10">CSAF+VEX+SBOM</text><text x="193" y="383" text-anchor="middle" font-family="Consolas, monospace" font-size="10">+ Sighting</text></g>
+    <g><rect x="188" y="208" width="142" height="52" rx="4" fill="#F6F2E7" stroke="#2B2B26" stroke-width="1.6"/><text x="259" y="228" text-anchor="middle" font-weight="bold">9 · Prevention</text><text x="259" y="246" text-anchor="middle" font-size="10.5">follow Essential 8</text></g>
+  </g>
+
+  <!-- actor annotations -->
+  <g font-family="'Segoe Print', cursive" font-size="13" fill="#2B2B26">
+    <text x="620" y="140" font-weight="bold">IT Team</text>
+    <path d="M 616 136 L 545 160" fill="none" stroke="#2B2B26" stroke-width="0.9" marker-end="url(#inkArrow)"/>
+    <text x="690" y="440" font-weight="bold">MSP</text>
+    <path d="M 686 436 L 660 420" fill="none" stroke="#2B2B26" stroke-width="0.9" marker-end="url(#inkArrow)"/>
+    <text x="430" y="660" font-weight="bold">MSP + ASD</text>
+    <path d="M 426 655 L 400 630" fill="none" stroke="#2B2B26" stroke-width="0.9" marker-end="url(#inkArrow)"/>
+    <text x="60" y="130">one school's incident becomes</text>
+    <text x="60" y="147">a reusable national object</text>
+    <path d="M 220 140 L 300 180" fill="none" stroke="#2B2B26" stroke-width="0.9" marker-end="url(#inkArrow)"/>
+    <text x="66" y="620">the herd hardens:</text>
+    <text x="66" y="637">steps 8–9 protect everyone else</text>
+  </g>
+
+  <!-- commentary rail -->
+  <line x1="770" y1="100" x2="770" y2="665" stroke="#2B2B26" stroke-width="0.8" opacity="0.5"/>
+  <g font-size="15" fill="#2B2B26">
+    <text x="795" y="122" font-family="Georgia, serif" font-size="13" letter-spacing="2.5">WHAT ARE THE BENEFITS?</text>
+    <text x="795" y="165" font-family="Georgia, serif" font-size="18" font-weight="bold">Open standards turn one incident into</text>
+    <text x="795" y="188" font-family="Georgia, serif" font-size="18" font-weight="bold">a faster, cheaper, shared response.</text>
+
+    <text x="795" y="240" font-family="'Segoe Print', cursive" font-size="14" font-weight="bold">~</text>
+    <text x="815" y="240">The OS Threat stack relies on open source and</text>
+    <text x="815" y="260">open standards — any size of organisation can</text>
+    <text x="815" y="280">adopt it, and the cost of ownership is zero.</text>
+
+    <text x="795" y="320" font-family="'Segoe Print', cursive" font-size="14" font-weight="bold">~</text>
+    <text x="815" y="320">The government could subsidise a licence fee</text>
+    <text x="815" y="340">to cover operational infrastructure costs,</text>
+    <text x="815" y="360">scaled by company size.</text>
+
+    <text x="795" y="400" font-family="'Segoe Print', cursive" font-size="14" font-weight="bold">~</text>
+    <text x="815" y="400">Entities in the trusted network cooperate</text>
+    <text x="815" y="420">horizontally (industry-specific) and vertically</text>
+    <text x="815" y="440">(nation-wide) to defend against an attack.</text>
+
+    <text x="795" y="480" font-family="'Segoe Print', cursive" font-size="14" font-weight="bold">~</text>
+    <text x="815" y="480">ASD and SOC teams (e.g. MSPs) can join</text>
+    <text x="815" y="500">forces to eradicate and mitigate.</text>
+
+    <text x="795" y="560" font-family="'Segoe Print', cursive" font-size="13.5" font-style="italic">the worked example on the left is what</text>
+    <text x="795" y="578" font-family="'Segoe Print', cursive" font-size="13.5" font-style="italic">makes these claims concrete</text>
+  </g>
+
+  <!-- footer -->
+  <line x1="42" y1="682" x2="1238" y2="682" stroke="#2B2B26" stroke-width="0.6" opacity="0.5"/>
+  <text x="42" y="702" font-size="11" fill="#2B2B26" opacity="0.75">OS-Threat — Herd Defence for Countries (source deck v6, May 2024) · slide 14 sample</text>
+  <text x="1238" y="702" text-anchor="end" font-family="'Segoe Print', cursive" font-size="11" fill="#2B2B26" opacity="0.75">style: schematic-watercolor</text>
+</svg>

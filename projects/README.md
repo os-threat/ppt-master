@@ -40,7 +40,9 @@ Projects can remain at different stages and do not necessarily have all artifact
 
 - Only `sources/` archiving and the Design Specification & Content Outline (design_spec) are complete
 - `svg_output/` has been generated, but post-processing has not yet been executed
-- `svg_final/` is a self-contained visual preview, and `exports/*.pptx` is complete
+- `what svg_final/` is a self-contained visual preview, and `exports/*.pptx` is complete
+
+
 
 ## Notes
 
@@ -48,3 +50,4 @@ Projects can remain at different stages and do not necessarily have all artifact
 - `svg_final/` may be opened directly or inserted manually as an SVG image; PowerPoint's manual Convert to Shape behavior is not supported
 - Completed projects can be moved to the `examples/` directory for sharing
 - Files outside the workspace are copied by default; files within the workspace are moved directly to the project's `sources/`
+

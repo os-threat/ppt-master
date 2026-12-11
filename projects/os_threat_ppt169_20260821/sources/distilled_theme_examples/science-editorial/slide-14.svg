@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="openArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+    </marker>
+    <marker id="openArrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#2C6E9F" stroke-width="1.1"/>
+    </marker>
+    <marker id="openArrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#E8A33D" stroke-width="1.1"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- kicker + headline + standfirst -->
+  <text x="44" y="44" font-size="12.5" letter-spacing="3" fill="#C8102E" font-weight="bold">WHAT ARE THE BENEFITS?</text>
+  <line x1="44" y1="52" x2="182" y2="52" stroke="#C8102E" stroke-width="2"/>
+  <text x="44" y="84" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#1A1A1A">Benefit 3: Radically Faster, Better Incident Reports — Speeding the Cycle</text>
+  <text x="44" y="112" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#5A5F66">Open standards turn one school's incident into a faster, cheaper, shared national response.</text>
+  <line x1="44" y1="128" x2="1236" y2="128" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <!-- graphic: nine-step chain with actor bands -->
+  <text x="44" y="158" font-size="11" letter-spacing="2" fill="#5A5F66">CASE STUDY: SECONDARY SCHOOL EXAMPLE</text>
+
+  <!-- actor bands -->
+  <g font-size="10.5" letter-spacing="2" fill="#5A5F66">
+    <rect x="44" y="170" width="716" height="118" fill="#F7F9FA"/>
+    <rect x="44" y="298" width="716" height="118" fill="#FFFFFF"/>
+    <rect x="44" y="426" width="716" height="118" fill="#F7F9FA"/>
+    <rect x="44" y="554" width="716" height="100" fill="#FFFFFF"/>
+    <text x="52" y="186">IT TEAM</text>
+    <text x="52" y="314">MSP</text>
+    <text x="52" y="442">MSP + ASD</text>
+    <text x="52" y="570">THE HERD</text>
+  </g>
+
+  <!-- steps -->
+  <g fill="#1A1A1A">
+    <g><rect x="130" y="192" width="180" height="82" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4"/><text x="142" y="212" font-size="11.5" letter-spacing="1" font-weight="bold">1 · QUICK REPORT</text><text x="220" y="236" text-anchor="middle" font-size="12" fill="#2C6E9F">STIX 2.1 + VERIS</text><text x="220" y="258" text-anchor="middle" font-size="10.5" fill="#5A5F66">first machine-readable object</text></g>
+    <g><rect x="380" y="192" width="180" height="82" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4"/><text x="392" y="212" font-size="11.5" letter-spacing="1" font-weight="bold">2 · ALERT IN SCHOOL</text><text x="470" y="236" text-anchor="middle" font-size="12" fill="#2C6E9F">SIEM/EDR</text><text x="470" y="258" text-anchor="middle" font-size="12" fill="#2C6E9F">Sigma/YARA rule</text></g>
+    <g><rect x="380" y="320" width="180" height="82" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4"/><text x="392" y="340" font-size="11.5" letter-spacing="1" font-weight="bold">3 · MSP INVESTIGATE</text><text x="470" y="364" text-anchor="middle" font-size="10.5" fill="#5A5F66">attack vector is</text><text x="470" y="386" text-anchor="middle" font-size="12" fill="#2C6E9F">CVE → CSAF</text></g>
+    <g><rect x="130" y="320" width="180" height="82" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4"/><text x="142" y="340" font-size="11.5" letter-spacing="1" font-weight="bold">4 · INCIDENT</text><text x="220" y="364" text-anchor="middle" font-size="10.5" fill="#5A5F66">confirmed control</text><text x="220" y="386" text-anchor="middle" font-size="10.5" fill="#5A5F66">violated (ISM)</text></g>
+    <g><rect x="130" y="448" width="180" height="82" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4"/><text x="142" y="468" font-size="11.5" letter-spacing="1" font-weight="bold">5 · VIRTUAL SOC</text><text x="220" y="492" text-anchor="middle" font-size="10.5" fill="#5A5F66">MSP + ASD</text><text x="220" y="514" text-anchor="middle" font-size="10.5" fill="#5A5F66">joint force</text></g>
+    <g><rect x="380" y="448" width="180" height="82" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4"/><text x="392" y="468" font-size="11.5" letter-spacing="1" font-weight="bold">6 · FULL REPORT</text><text x="470" y="492" text-anchor="middle" font-size="11" fill="#2C6E9F">STIX/VERIS + COA</text><text x="470" y="514" text-anchor="middle" font-size="11" fill="#2C6E9F">+ CSAF + Attack Flow</text></g>
+    <g><rect x="596" y="448" width="150" height="82" fill="#FFFFFF" stroke="#E8A33D" stroke-width="2"/><text x="608" y="468" font-size="11.5" letter-spacing="1" font-weight="bold">7 · COURSE OF ACTION</text><text x="671" y="492" text-anchor="middle" font-size="10.5" fill="#5A5F66">eradicate &amp; patch</text><text x="671" y="514" text-anchor="middle" font-size="11" fill="#2C6E9F">OpenC2 &amp; CACAO</text></g>
+    <g><rect x="380" y="566" width="200" height="76" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4"/><text x="392" y="586" font-size="11.5" letter-spacing="1" font-weight="bold">8 · OTHER SCHOOLS</text><text x="480" y="608" text-anchor="middle" font-size="11" fill="#2C6E9F">CSAF + VEX + SBOM</text><text x="480" y="628" text-anchor="middle" font-size="11" fill="#2C6E9F">+ Sighting</text></g>
+    <g><rect x="130" y="566" width="180" height="76" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4"/><text x="142" y="586" font-size="11.5" letter-spacing="1" font-weight="bold">9 · PREVENTION</text><text x="220" y="612" text-anchor="middle" font-size="11" fill="#5A5F66">follow Essential 8</text></g>
+  </g>
+
+  <!-- flow connectors -->
+  <g fill="none" stroke="#2C6E9F" stroke-width="1.2" marker-end="url(#openArrowBlue)">
+    <line x1="310" y1="233" x2="374" y2="233"/>
+    <line x1="470" y1="274" x2="470" y2="314"/>
+    <line x1="374" y1="361" x2="316" y2="361"/>
+    <line x1="220" y1="402" x2="220" y2="442"/>
+    <line x1="310" y1="489" x2="374" y2="489"/>
+    <line x1="560" y1="489" x2="590" y2="489"/>
+    <path d="M 671 530 L 671 604 L 586 604"/>
+    <line x1="374" y1="604" x2="316" y2="604"/>
+  </g>
+  <!-- return loop (amber) -->
+  <path d="M 130 604 L 106 604 L 106 233 L 124 233" fill="none" stroke="#E8A33D" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#openArrowAmber)"/>
+
+  <!-- numbered callouts -->
+  <g font-family="Georgia, serif">
+    <g><line x1="310" y1="205" x2="336" y2="176" stroke="#C8102E" stroke-width="0.9"/><circle cx="344" cy="170" r="11" fill="#C8102E"/><text x="344" y="175" text-anchor="middle" font-size="13" fill="#FFFFFF">1</text></g>
+    <g><line x1="672" y1="446" x2="700" y2="420" stroke="#C8102E" stroke-width="0.9"/><circle cx="708" cy="414" r="11" fill="#C8102E"/><text x="708" y="419" text-anchor="middle" font-size="13" fill="#FFFFFF">2</text></g>
+    <g><line x1="580" y1="620" x2="620" y2="648" stroke="#C8102E" stroke-width="0.9"/><circle cx="630" cy="652" r="11" fill="#C8102E"/><text x="630" y="657" text-anchor="middle" font-size="13" fill="#FFFFFF">3</text></g>
+    <g><line x1="106" y1="420" x2="86" y2="400" stroke="#C8102E" stroke-width="0.9"/><circle cx="80" cy="392" r="11" fill="#C8102E"/><text x="80" y="397" text-anchor="middle" font-size="13" fill="#FFFFFF">4</text></g>
+  </g>
+
+  <!-- editorial body column -->
+  <line x1="766" y1="150" x2="766" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g fill="#1A1A1A" font-size="14.5">
+    <g><circle cx="800" cy="186" r="11" fill="#C8102E"/><text x="800" y="191" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#FFFFFF">1</text>
+      <text x="824" y="182">The OS Threat stack relies on open source and</text>
+      <text x="824" y="202">open standards — any size of organisation can</text>
+      <text x="824" y="222">adopt it, and the cost of ownership is zero.</text></g>
+    <g><circle cx="800" cy="266" r="11" fill="#C8102E"/><text x="800" y="271" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#FFFFFF">2</text>
+      <text x="824" y="262">The government could subsidise a licence fee</text>
+      <text x="824" y="282">to cover operational infrastructure costs,</text>
+      <text x="824" y="302">scaled by company size.</text></g>
+    <g><circle cx="800" cy="346" r="11" fill="#C8102E"/><text x="800" y="351" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#FFFFFF">3</text>
+      <text x="824" y="342">Entities in the trusted network cooperate</text>
+      <text x="824" y="362">horizontally (industry-specific) and vertically</text>
+      <text x="824" y="382">(nation-wide) to defend against an attack.</text></g>
+    <g><circle cx="800" cy="426" r="11" fill="#C8102E"/><text x="800" y="431" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#FFFFFF">4</text>
+      <text x="824" y="422">ASD and SOC teams (e.g. MSPs) can join</text>
+      <text x="824" y="442">forces to eradicate and mitigate.</text></g>
+  </g>
+
+  <!-- pull quote -->
+  <line x1="790" y1="490" x2="1220" y2="490" stroke="#C8102E" stroke-width="1.4"/>
+  <text x="790" y="524" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#1A1A1A">"One school's incident becomes a reusable</text>
+  <text x="790" y="548" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#1A1A1A">national object."</text>
+
+  <!-- colour key -->
+  <g font-size="10.5" letter-spacing="1" fill="#5A5F66">
+    <line x1="790" y1="600" x2="812" y2="600" stroke="#2C6E9F" stroke-width="2"/><text x="820" y="604">INCIDENT FLOW (STANDARDS-CARRIED)</text>
+    <line x1="1070" y1="600" x2="1092" y2="600" stroke="#E8A33D" stroke-width="2" stroke-dasharray="5 4"/><text x="1100" y="604">CYCLE REPEATS</text>
+  </g>
+
+  <!-- source line -->
+  <line x1="44" y1="676" x2="1236" y2="676" stroke="#8A8F98" stroke-width="0.6"/>
+  <text x="44" y="697" font-size="10.5" fill="#8A8F98">SOURCE: OS-THREAT, "HERD DEFENCE FOR COUNTRIES" V6, MAY 2024 · SLIDE 14 SAMPLE · WORKED EXAMPLE AS DRAWN IN THE SOURCE DECK</text>
+  <text x="1236" y="697" text-anchor="end" font-size="10.5" letter-spacing="1" fill="#8A8F98">STYLE: SCIENCE-EDITORIAL</text>
+</svg>

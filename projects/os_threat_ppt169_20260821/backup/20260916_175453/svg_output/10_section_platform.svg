@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, Arial, Helvetica, sans-serif" data-pptx-page-role="section">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="44" y="30" font-size="12" letter-spacing="3" fill="#C8102E" font-weight="bold">SECTION 03</text>
+  <line x1="44" y1="38" x2="156" y2="38" stroke="#C8102E" stroke-width="2"/>
+  <line x1="44" y1="100" x2="1236" y2="100" stroke="#8A8F98" stroke-width="0.6"/>
+  <text x="44" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#1A1A1A">Next generation, standards based,</text>
+  <text x="44" y="344" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#1A1A1A">open source platform</text>
+  <text x="44" y="396" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#5A5F66">Schema, query, validation, API, and form — generated from a template</text>
+</svg>

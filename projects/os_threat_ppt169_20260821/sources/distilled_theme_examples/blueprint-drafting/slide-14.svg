@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#7FA7D4" stroke-width="0.35" opacity="0.45"/>
+    </pattern>
+    <pattern id="grid100" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#7FA7D4" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+    <marker id="flowArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#1F4E8C" stroke-width="1.4"/>
+    </marker>
+    <marker id="accArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#D35400" stroke-width="1.4"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#F4F7FB"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <rect width="1280" height="720" fill="url(#grid100)"/>
+
+  <!-- sheet frame -->
+  <rect x="18" y="18" width="1244" height="684" fill="none" stroke="#1F4E8C" stroke-width="1.6"/>
+  <rect x="24" y="24" width="1232" height="672" fill="none" stroke="#1F4E8C" stroke-width="0.5"/>
+
+  <!-- title -->
+  <text x="44" y="60" font-size="21" letter-spacing="2" fill="#14263F" font-weight="bold">BENEFIT 3: RADICALLY FASTER, BETTER INCIDENT REPORTS — SPEEDING THE CYCLE</text>
+  <line x1="44" y1="74" x2="1236" y2="74" stroke="#1F4E8C" stroke-width="1.2"/>
+
+  <!-- swim-lane process drawing -->
+  <!-- lane frames -->
+  <g stroke="#1F4E8C" fill="none">
+    <rect x="44" y="96" width="716" height="132" stroke-width="1.2"/>
+    <rect x="44" y="238" width="716" height="132" stroke-width="1.2"/>
+    <rect x="44" y="380" width="716" height="132" stroke-width="1.2"/>
+    <rect x="44" y="522" width="716" height="132" stroke-width="1.2"/>
+  </g>
+  <g font-size="10" letter-spacing="1.6" font-weight="bold" fill="#1F4E8C">
+    <text x="56" y="166" transform="rotate(-90 56 166) translate(-56 0)"> </text>
+  </g>
+  <!-- lane labels (vertical) -->
+  <g font-size="10.5" letter-spacing="2" font-weight="bold" fill="#1F4E8C">
+    <rect x="44" y="96" width="26" height="132" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="1.2"/>
+    <rect x="44" y="238" width="26" height="132" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="1.2"/>
+    <rect x="44" y="380" width="26" height="132" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="1.2"/>
+    <rect x="44" y="522" width="26" height="132" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="1.2"/>
+    <text x="61" y="162" text-anchor="middle" transform="rotate(-90 61 162)">IT TEAM</text>
+    <text x="61" y="304" text-anchor="middle" transform="rotate(-90 61 304)">MSP</text>
+    <text x="61" y="446" text-anchor="middle" transform="rotate(-90 61 446)">MSP + ASD</text>
+    <text x="61" y="588" text-anchor="middle" transform="rotate(-90 61 588)">THE HERD</text>
+  </g>
+
+  <!-- steps: lane 1 (IT TEAM) -->
+  <g fill="#14263F">
+    <g><rect x="100" y="118" width="180" height="88" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="2"/><line x1="100" y1="142" x2="280" y2="142" stroke="#1F4E8C" stroke-width="0.8"/><text x="110" y="135" font-size="11" letter-spacing="1.2" font-weight="bold">01 · QUICK REPORT</text><text x="190" y="166" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#1F4E8C">STIX 2.1 + VERIS</text><text x="190" y="188" text-anchor="middle" font-size="10">first machine-readable object</text></g>
+    <g><rect x="340" y="118" width="180" height="88" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="2"/><line x1="340" y1="142" x2="520" y2="142" stroke="#1F4E8C" stroke-width="0.8"/><text x="350" y="135" font-size="11" letter-spacing="1.2" font-weight="bold">02 · ALERT IN SCHOOL</text><text x="430" y="166" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#1F4E8C">SIEM/EDR</text><text x="430" y="188" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#1F4E8C">SIGMA/YARA RULE</text></g>
+  </g>
+
+  <!-- steps: lane 2 (MSP) -->
+  <g fill="#14263F">
+    <g><rect x="340" y="260" width="180" height="88" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="2"/><line x1="340" y1="284" x2="520" y2="284" stroke="#1F4E8C" stroke-width="0.8"/><text x="350" y="277" font-size="11" letter-spacing="1.2" font-weight="bold">03 · MSP INVESTIGATE</text><text x="430" y="308" text-anchor="middle" font-size="10.5">attack vector is</text><text x="430" y="328" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#1F4E8C">CVE -&gt; CSAF</text></g>
+    <g><rect x="100" y="260" width="180" height="88" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="2"/><line x1="100" y1="284" x2="280" y2="284" stroke="#1F4E8C" stroke-width="0.8"/><text x="110" y="277" font-size="11" letter-spacing="1.2" font-weight="bold">04 · INCIDENT</text><text x="190" y="308" text-anchor="middle" font-size="10.5">confirmed control</text><text x="190" y="328" text-anchor="middle" font-size="10.5">violated (ISM)</text></g>
+  </g>
+
+  <!-- steps: lane 3 (MSP+ASD) -->
+  <g fill="#14263F">
+    <g><rect x="100" y="402" width="180" height="88" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="2"/><line x1="100" y1="426" x2="280" y2="426" stroke="#1F4E8C" stroke-width="0.8"/><text x="110" y="419" font-size="11" letter-spacing="1.2" font-weight="bold">05 · VIRTUAL SOC</text><text x="190" y="450" text-anchor="middle" font-size="10.5">MSP + ASD</text><text x="190" y="470" text-anchor="middle" font-size="10.5">joint force</text></g>
+    <g><rect x="340" y="402" width="180" height="88" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="2"/><line x1="340" y1="426" x2="520" y2="426" stroke="#1F4E8C" stroke-width="0.8"/><text x="350" y="419" font-size="11" letter-spacing="1.2" font-weight="bold">06 · FULL REPORT</text><text x="430" y="450" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#1F4E8C">STIX/VERIS + COA</text><text x="430" y="470" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#1F4E8C">+ CSAF + ATTACK FLOW</text></g>
+    <g><rect x="566" y="402" width="180" height="88" fill="#F4F7FB" stroke="#D35400" stroke-width="2"/><line x1="566" y1="426" x2="746" y2="426" stroke="#D35400" stroke-width="0.8"/><text x="576" y="419" font-size="11" letter-spacing="1.2" font-weight="bold" fill="#D35400">07 · COURSE OF ACTION</text><text x="656" y="450" text-anchor="middle" font-size="10.5">eradicate &amp; patch</text><text x="656" y="470" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#1F4E8C">OPENC2 &amp; CACAO</text></g>
+  </g>
+
+  <!-- steps: lane 4 (HERD) -->
+  <g fill="#14263F">
+    <g><rect x="340" y="544" width="200" height="88" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="2"/><line x1="340" y1="568" x2="540" y2="568" stroke="#1F4E8C" stroke-width="0.8"/><text x="350" y="561" font-size="11" letter-spacing="1.2" font-weight="bold">08 · OTHER SCHOOLS</text><text x="440" y="592" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#1F4E8C">CSAF+VEX+SBOM</text><text x="440" y="612" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#1F4E8C">+ SIGHTING</text></g>
+    <g><rect x="100" y="544" width="180" height="88" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="2"/><line x1="100" y1="568" x2="280" y2="568" stroke="#1F4E8C" stroke-width="0.8"/><text x="110" y="561" font-size="11" letter-spacing="1.2" font-weight="bold">09 · PREVENTION</text><text x="190" y="592" text-anchor="middle" font-size="10.5">follow</text><text x="190" y="612" text-anchor="middle" font-size="10.5" font-weight="bold">Essential 8</text></g>
+  </g>
+
+  <!-- flow connectors -->
+  <g fill="none" stroke="#1F4E8C" stroke-width="1.4" marker-end="url(#flowArrow)">
+    <line x1="280" y1="162" x2="334" y2="162"/>
+    <path d="M 430 206 L 430 254"/>
+    <line x1="334" y1="304" x2="286" y2="304"/>
+    <path d="M 190 348 L 190 396"/>
+    <line x1="280" y1="446" x2="334" y2="446"/>
+    <line x1="520" y1="446" x2="560" y2="446"/>
+    <path d="M 656 490 L 656 518 L 546 588"/>
+    <line x1="334" y1="588" x2="286" y2="588"/>
+  </g>
+  <!-- return-to-herd accent loop -->
+  <path d="M 100 588 L 84 588 L 84 162 L 94 162" fill="none" stroke="#D35400" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#accArrow)"/>
+  <text x="78" y="376" font-family="Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#D35400" transform="rotate(-90 78 376)">CYCLE REPEATS, FASTER</text>
+
+  <!-- context label -->
+  <text x="566" y="116" font-family="Consolas, monospace" font-size="10.5" fill="#1F4E8C">CASE: SECONDARY SCHOOL EXAMPLE</text>
+
+  <!-- commentary column: NOTES block -->
+  <g>
+    <rect x="782" y="96" width="454" height="470" fill="none" stroke="#1F4E8C" stroke-width="1.2"/>
+    <rect x="782" y="96" width="454" height="34" fill="none" stroke="#1F4E8C" stroke-width="1.2"/>
+    <text x="800" y="119" font-size="14" letter-spacing="3" font-weight="bold" fill="#14263F">NOTES — WHAT ARE THE BENEFITS?</text>
+    <g font-size="14" fill="#14263F">
+      <text x="800" y="160" font-family="Consolas, monospace" fill="#1F4E8C" font-weight="bold">N1.</text>
+      <text x="840" y="160">THE OS THREAT STACK RELIES ON OPEN SOURCE</text>
+      <text x="840" y="179">AND OPEN STANDARDS — ANY SIZE OF</text>
+      <text x="840" y="198">ORGANISATION CAN ADOPT IT, AND THE COST</text>
+      <text x="840" y="217">OF OWNERSHIP IS ZERO.</text>
+
+      <text x="800" y="255" font-family="Consolas, monospace" fill="#1F4E8C" font-weight="bold">N2.</text>
+      <text x="840" y="255">THE GOVERNMENT COULD SUBSIDISE A LICENCE</text>
+      <text x="840" y="274">FEE TO COVER OPERATIONAL INFRASTRUCTURE</text>
+      <text x="840" y="293">COSTS, SCALED BY COMPANY SIZE.</text>
+
+      <text x="800" y="331" font-family="Consolas, monospace" fill="#1F4E8C" font-weight="bold">N3.</text>
+      <text x="840" y="331">ENTITIES IN THE TRUSTED NETWORK COOPERATE</text>
+      <text x="840" y="350">HORIZONTALLY (INDUSTRY-SPECIFIC) AND</text>
+      <text x="840" y="369">VERTICALLY (NATION-WIDE) TO DEFEND</text>
+      <text x="840" y="388">AGAINST AN ATTACK.</text>
+
+      <text x="800" y="426" font-family="Consolas, monospace" fill="#D35400" font-weight="bold">N4.</text>
+      <text x="840" y="426">ASD AND SOC TEAMS (E.G. MSPS) CAN JOIN</text>
+      <text x="840" y="445">FORCES TO ERADICATE AND MITIGATE.</text>
+    </g>
+    <line x1="800" y1="478" x2="1218" y2="478" stroke="#1F4E8C" stroke-width="0.6"/>
+    <text x="800" y="508" font-size="12" letter-spacing="1" fill="#1F4E8C">THE WORKED EXAMPLE AT LEFT IS WHAT MAKES</text>
+    <text x="800" y="526" font-size="12" letter-spacing="1" fill="#1F4E8C">THESE CLAIMS CONCRETE.</text>
+  </g>
+
+  <!-- title block -->
+  <g font-size="10" fill="#14263F">
+    <rect x="782" y="580" width="454" height="106" fill="#F4F7FB" stroke="#1F4E8C" stroke-width="1.6"/>
+    <line x1="782" y1="606" x2="1236" y2="606" stroke="#1F4E8C" stroke-width="0.9"/>
+    <line x1="782" y1="632" x2="1236" y2="632" stroke="#1F4E8C" stroke-width="0.9"/>
+    <line x1="782" y1="658" x2="1236" y2="658" stroke="#1F4E8C" stroke-width="0.9"/>
+    <line x1="1010" y1="580" x2="1010" y2="686" stroke="#1F4E8C" stroke-width="0.9"/>
+    <text x="792" y="598" letter-spacing="1.5" font-weight="bold" fill="#1F4E8C">DRAWN BY</text><text x="1004" y="598" text-anchor="end" font-family="Consolas, monospace">OS-THREAT PTY LTD</text>
+    <text x="792" y="624" letter-spacing="1.5" font-weight="bold" fill="#1F4E8C">SOURCE</text><text x="1004" y="624" text-anchor="end" font-family="Consolas, monospace">HERD DEFENCE V6 · MAY 2024</text>
+    <text x="792" y="650" letter-spacing="1.5" font-weight="bold" fill="#1F4E8C">SHEET</text><text x="1004" y="650" text-anchor="end" font-family="Consolas, monospace">14 OF 35 — SAMPLE</text>
+    <text x="792" y="676" letter-spacing="1.5" font-weight="bold" fill="#1F4E8C">SCALE</text><text x="1004" y="676" text-anchor="end" font-family="Consolas, monospace">N.T.S.</text>
+    <text x="1123" y="628" text-anchor="middle" font-size="13" letter-spacing="2" font-weight="bold" fill="#1F4E8C">STYLE</text>
+    <text x="1123" y="650" text-anchor="middle" font-family="Consolas, monospace" font-size="11">blueprint-drafting</text>
+    <text x="1123" y="668" text-anchor="middle" font-family="Consolas, monospace" font-size="9">LIGHT-PAPER VARIANT</text>
+  </g>
+</svg>

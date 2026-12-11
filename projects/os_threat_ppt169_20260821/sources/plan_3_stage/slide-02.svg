@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="44" y="30" font-size="12" letter-spacing="3" fill="#C8102E" font-weight="bold">STAGE 1</text>
+  <line x1="44" y1="38" x2="128" y2="38" stroke="#C8102E" stroke-width="2"/>
+  <text x="44" y="64" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1A1A1A">Encrypted ASD services and native SIEM/MSP bridges enter the platform</text>
+  <text x="44" y="88" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#5A5F66">TypeDB-native third-party apps, ASD backend services to business, and mini-apps that plug into the top 10 SIEMs and top 10 MSPs.</text>
+  <line x1="44" y1="100" x2="1236" y2="100" stroke="#8A8F98" stroke-width="0.6"/>
+  <line x1="44" y1="656" x2="1236" y2="656" stroke="#8A8F98" stroke-width="0.6"/>
+  <text x="44" y="678" font-size="9.5" fill="#8A8F98">Plan · Three Stages of Herd Defence</text>
+  <text x="1236" y="710" text-anchor="end" font-size="9.5" letter-spacing="1" fill="#8A8F98">6</text>
+</svg>
