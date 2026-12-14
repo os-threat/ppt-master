@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "pdf_to_md.py",
+  "conversion_type": "pdf",
+  "source": {
+    "path": "C:/projects/ppt-master/projects/use_cases/sources/.seed/ESG-ISSA-Research-Report-Security-Process-and-Technology-Trends-Jul-2022.pdf",
+    "name": "ESG-ISSA-Research-Report-Security-Process-and-Technology-Trends-Jul-2022.pdf",
+    "suffix": ".pdf",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 651766
+  },
+  "outputs": {
+    "markdown": "ESG-ISSA-Security-Process-and-Technology-Trends-Jul-2022.md",
+    "asset_dir": "ESG-ISSA-Security-Process-and-Technology-Trends-Jul-2022_files",
+    "image_manifest": "ESG-ISSA-Security-Process-and-Technology-Trends-Jul-2022_files/image_manifest.json",
+    "image_count": 8
+  },
+  "markdown": {
+    "line_count": 283,
+    "char_count": 47861,
+    "heading_count": 5,
+    "table_count": 3,
+    "image_ref_count": 8,
+    "link_count": 0
+  },
+  "warnings": []
+}

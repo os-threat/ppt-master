@@ -7,6 +7,6 @@ alwaysApply: true
 
 Add your own standing instructions below. This file is the place for host-specific preferences; do not put them in `skills/ppt-master/`.
 
-- Active project: `projects/os_threat_ppt169_20260821`
+- Active project: `projects/use_cases`
 - Preferred Python: Poetry env at `.venv/Scripts/python.exe` (`poetry run python` is fine)
 - Chat language: match the user
