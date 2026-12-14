@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">OPENBAS</text>
+  <line x1="48" y1="54" x2="132" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Breach and attack simulation</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Scenario construction, threat-intelligence updates, and continuous improvement.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <text x="48" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#8A8F98">FEATURES</text>
+  <line x1="48" y1="180" x2="740" y2="180" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+    <text x="48" y="208" font-size="15" fill="#1A1A1A">Scenario construction</text>
+    <text x="48" y="224" font-size="12" fill="#8A8F98">Simple to complex scenarios. Injects adapt to participant responses.</text>
+    <text x="48" y="256" font-size="15" fill="#1A1A1A">Threat intelligence integration</text>
+    <text x="48" y="272" font-size="12" fill="#8A8F98">OpenCTI updates scenarios with techniques and adversary behavior.</text>
+    <text x="48" y="304" font-size="15" fill="#1A1A1A">Security posture evaluation</text>
+    <text x="48" y="320" font-size="12" fill="#8A8F98">Team and technology evaluations, with collaborative feedback.</text>
+    <text x="48" y="352" font-size="15" fill="#1A1A1A">Cyber defense testing</text>
+    <text x="48" y="368" font-size="12" fill="#8A8F98">Frequent checks, with pre-defined attacks, documents, and challenges.</text>
+    <text x="48" y="400" font-size="15" fill="#1A1A1A">Continuous improvement</text>
+    <text x="48" y="416" font-size="12" fill="#8A8F98">Skill enhancement and insight after the simulation.</text>
+    <text x="48" y="448" font-size="15" fill="#1A1A1A">Deployment options</text>
+    <text x="48" y="464" font-size="12" fill="#8A8F98">Community Edition on-premise, or a Filigran-hosted enterprise.</text>
+  </g>
+
+  <text x="48" y="508" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#2C6E9F">NIST CSF CATEGORIES ON THIS PRODUCT</text>
+  <text x="48" y="536" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">DE.AE    DE.CM    ID.IM    ID.RA    PR.AT    RS.AN    RS.MI</text>
+  <text x="48" y="564" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">Scenarios, posture evaluation, testing, and deployment.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="196" r="11" fill="#C8102E"/>
+    <text x="812" y="200" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="192">Scenario construction</text>
+    <text x="834" y="214">Simple to complex. Injects adapt</text>
+    <text x="834" y="236">to participant responses.</text>
+
+    <circle cx="812" cy="310" r="11" fill="#C8102E"/>
+    <text x="812" y="314" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="306">Threat intelligence integration</text>
+    <text x="834" y="328">OpenCTI updates scenarios with</text>
+    <text x="834" y="350">techniques and adversary behavior.</text>
+
+    <circle cx="812" cy="424" r="11" fill="#C8102E"/>
+    <text x="812" y="428" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="420">Security posture evaluation</text>
+    <text x="834" y="442">Team and technology evaluations,</text>
+    <text x="834" y="464">with collaborative feedback.</text>
+
+    <circle cx="812" cy="538" r="11" fill="#C8102E"/>
+    <text x="812" y="542" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="534">Deployment options</text>
+    <text x="834" y="556">Community Edition on-premise, or</text>
+    <text x="834" y="578">a Filigran-hosted enterprise.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/competitor_profiles/00_Competitor_Product_OpenBAS.md"><tspan fill="#2C6E9F" text-decoration="underline">OpenBAS product extract</tspan></a>, December 2026</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">11</text>
+</svg>

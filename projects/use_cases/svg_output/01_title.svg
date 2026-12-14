@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect id="master-paper" x="0" y="0" width="1280" height="720" fill="#F4F0E6" data-pptx-editable="false"/>
+  <rect id="master-top-rule" x="0" y="0" width="1280" height="6" fill="#B23A2E" data-pptx-editable="false"/>
+  <rect id="master-footer-rule" x="64" y="676" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <text id="master-mark" x="64" y="700" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">OS THREAT</text>
+  <text id="cover-kicker" x="64" y="220" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="14" data-pptx-editable="false">USE-CASE BRIEFING</text>
+  <rect id="cover-rule" x="64" y="244" width="72" height="3" fill="#1C1C1C" data-pptx-editable="false"/>
+  <text x="64" y="330" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="54">Use cases</text>
+  <text x="64" y="436" fill="#5C5852" font-family="Georgia, Times New Roman, serif" font-size="22">Who will install OS Threat, and who will use it regularly</text>
+  <text x="64" y="524" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="16">OS Threat</text>
+  <text x="64" y="562" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="16">December 2026</text>
+</svg>

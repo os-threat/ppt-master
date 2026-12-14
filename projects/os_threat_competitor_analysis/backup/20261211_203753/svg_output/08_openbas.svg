@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">OPENBAS</text>
+  <line x1="48" y1="54" x2="124" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">OpenBAS is the Caldera-class product</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">An exercise loop, with Caldera named as an integration.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <rect x="48" y="190" width="130" height="52" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <text x="113" y="222" text-anchor="middle">Plan</text>
+    <rect x="210" y="190" width="130" height="52" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <text x="275" y="222" text-anchor="middle">Run</text>
+    <rect x="372" y="190" width="130" height="52" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <text x="437" y="222" text-anchor="middle">Train</text>
+    <rect x="534" y="190" width="160" height="52" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.5"/>
+    <text x="614" y="222" text-anchor="middle">Feedback</text>
+  </g>
+  <line x1="178" y1="216" x2="206" y2="216" stroke="#1A1A1A" stroke-width="1.1" marker-end="url(#arrow)"/>
+  <line x1="340" y1="216" x2="368" y2="216" stroke="#1A1A1A" stroke-width="1.1" marker-end="url(#arrow)"/>
+  <line x1="502" y1="216" x2="530" y2="216" stroke="#1A1A1A" stroke-width="1.1" marker-end="url(#arrow)"/>
+
+  <text x="48" y="290" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">Caldera is listed as an integration, not as the product.</text>
+  <text x="48" y="318" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">The vendor page calls this OpenAEV. The product file says OpenBAS.</text>
+
+  <text x="48" y="370" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#2C6E9F">NIST CSF CATEGORIES ON THIS PRODUCT</text>
+  <text x="48" y="400" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">DE.AE  DE.CM  ID.IM  ID.RA  PR.AT  RS.AN  RS.MI</text>
+  <text x="48" y="432" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#E8A33D">ID.IM and PR.AT are the training pair.</text>
+  <text x="48" y="468" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">Community Edition, or a Filigran-hosted enterprise.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="196" r="11" fill="#C8102E"/>
+    <text x="812" y="200" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="192">Breach and attack</text>
+    <text x="834" y="214">simulation. Scenarios,</text>
+    <text x="834" y="236">then feedback.</text>
+
+    <circle cx="812" cy="310" r="11" fill="#C8102E"/>
+    <text x="812" y="314" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="306">This is not an OSINT</text>
+    <text x="834" y="328">workbench. It does not</text>
+    <text x="834" y="350">run a CLI catalogue.</text>
+
+    <circle cx="812" cy="424" r="11" fill="#C8102E"/>
+    <text x="812" y="428" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="420">The closest OS Threat</text>
+    <text x="834" y="442">runtime is Caldera,</text>
+    <text x="834" y="464">on the platform.</text>
+
+    <circle cx="812" cy="538" r="11" fill="#C8102E"/>
+    <text x="812" y="542" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="534">Those two amber names</text>
+    <text x="834" y="556">are why Filigran lists</text>
+    <text x="834" y="578">nine categories.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: OpenBAS product extract and Filigran vendor page</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">08</text>
+</svg>

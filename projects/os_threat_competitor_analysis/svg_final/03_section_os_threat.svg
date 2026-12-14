@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="72" y="280" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.6" fill="#C8102E">SECTION 1</text>
+  <line x1="72" y1="292" x2="200" y2="292" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="72" y="348" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">OS Threat Profile</text>
+  <text x="72" y="388" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Company, OS-Triage, OS-Scan, OS-Alert, and the platform</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">03</text>
+</svg>

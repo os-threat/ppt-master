@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">HUNTRESS MANAGED SIEM</text>
+  <line x1="48" y1="54" x2="275" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Logs, filtered and watched by the SOC</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">The Huntress agent or syslog collects. AWS stores the logs.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <text x="48" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#8A8F98">FEATURES</text>
+  <line x1="48" y1="180" x2="740" y2="180" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+    <text x="48" y="204" font-size="15" fill="#1A1A1A">Smart Filtering Technology</text>
+    <text x="48" y="220" font-size="12" fill="#8A8F98">Keeps only critical, threat-specific logs</text>
+    <text x="48" y="240" font-size="15" fill="#1A1A1A">Secure Log Storage</text>
+    <text x="48" y="256" font-size="12" fill="#8A8F98">Logs stored in AWS S3</text>
+    <text x="48" y="276" font-size="15" fill="#1A1A1A">Intuitive Search Capability</text>
+    <text x="48" y="292" font-size="12" fill="#8A8F98">Search built for log analysis</text>
+    <text x="48" y="312" font-size="15" fill="#1A1A1A">Comprehensive Reporting</text>
+    <text x="48" y="328" font-size="12" fill="#8A8F98">Reports for security and compliance</text>
+    <text x="48" y="348" font-size="15" fill="#1A1A1A">Proprietary Agent for Log Collection</text>
+    <text x="48" y="364" font-size="12" fill="#8A8F98">Windows events and syslog</text>
+    <text x="48" y="384" font-size="15" fill="#1A1A1A">Clickhouse for Rapid Visibility</text>
+    <text x="48" y="400" font-size="12" fill="#8A8F98">Searchable data for quick analysis</text>
+    <text x="48" y="420" font-size="15" fill="#1A1A1A">Continuous Agent Updates</text>
+    <text x="48" y="436" font-size="12" fill="#8A8F98">Agent kept current for compatibility</text>
+    <text x="48" y="456" font-size="15" fill="#1A1A1A">Default Data Retention</text>
+    <text x="48" y="472" font-size="12" fill="#8A8F98">SIEM data stored for up to one year</text>
+    <text x="48" y="492" font-size="15" fill="#1A1A1A">24/7 Monitoring</text>
+    <text x="48" y="508" font-size="12" fill="#8A8F98">The SOC watches for threats</text>
+    <text x="48" y="528" font-size="15" fill="#1A1A1A">Malicious Threat Detection</text>
+    <text x="48" y="544" font-size="12" fill="#8A8F98">Finds threats by analysis and correlation</text>
+    <text x="48" y="564" font-size="15" fill="#1A1A1A">Alert Triage &amp; Investigation</text>
+    <text x="48" y="580" font-size="12" fill="#8A8F98">Managing and investigating alerts</text>
+
+    <text x="400" y="204" font-size="15" fill="#1A1A1A">False Positive Reduction</text>
+    <text x="400" y="220" font-size="12" fill="#8A8F98">Technology and experts cut false positives</text>
+    <text x="400" y="240" font-size="15" fill="#1A1A1A">Compliance Assurance</text>
+    <text x="400" y="256" font-size="12" fill="#8A8F98">Secure storage and reporting for regulations</text>
+    <text x="400" y="276" font-size="15" fill="#1A1A1A">User-friendly Dashboard</text>
+    <text x="400" y="292" font-size="12" fill="#8A8F98">Interface for monitoring events</text>
+    <text x="400" y="312" font-size="15" fill="#1A1A1A">On-demand Reporting</text>
+    <text x="400" y="328" font-size="12" fill="#8A8F98">Reports for audits and compliance</text>
+    <text x="400" y="348" font-size="15" fill="#1A1A1A">Data Normalization and Enrichment</text>
+    <text x="400" y="364" font-size="12" fill="#8A8F98">Processes logs so they can be correlated</text>
+    <text x="400" y="384" font-size="15" fill="#1A1A1A">Deep Data Analytics</text>
+    <text x="400" y="400" font-size="12" fill="#8A8F98">Patterns and anomalies in log data</text>
+    <text x="400" y="420" font-size="15" fill="#1A1A1A">User-controlled Retention Model</text>
+    <text x="400" y="436" font-size="12" fill="#8A8F98">Retention set by the organization</text>
+    <text x="400" y="456" font-size="15" fill="#1A1A1A">Rapid Onboarding and Deployment</text>
+    <text x="400" y="472" font-size="12" fill="#8A8F98">Quick setup with existing systems</text>
+    <text x="400" y="492" font-size="15" fill="#1A1A1A">Transparent Pricing Model</text>
+    <text x="400" y="508" font-size="12" fill="#8A8F98">Cost based on actual usage</text>
+    <text x="400" y="528" font-size="15" fill="#1A1A1A">Threat Hunting (Coming Soon)</text>
+    <text x="400" y="544" font-size="12" fill="#8A8F98">Proactive hunting is not yet available</text>
+  </g>
+
+  <text x="48" y="612" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#2C6E9F">NIST CSF CATEGORIES ON THIS PRODUCT</text>
+  <text x="48" y="636" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">DE.AE    DE.CM    PR.PS</text>
+  <text x="48" y="660" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Log collection, SOC monitoring, and platform security.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="190" r="11" fill="#C8102E"/>
+    <text x="812" y="194" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="186">Smart filtering keeps</text>
+    <text x="834" y="208">threat-specific logs.</text>
+    <text x="834" y="230">The SOC monitors them.</text>
+
+    <circle cx="812" cy="324" r="11" fill="#C8102E"/>
+    <text x="812" y="328" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="320">The agent or syslog collects.</text>
+    <text x="834" y="342">Logs sit in AWS S3</text>
+    <text x="834" y="364">and in Clickhouse.</text>
+
+    <circle cx="812" cy="458" r="11" fill="#C8102E"/>
+    <text x="812" y="462" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="454">Default retention is one year.</text>
+    <text x="834" y="476">Named integrations: FortiGate</text>
+    <text x="834" y="498">and Microsoft Defender.</text>
+
+    <circle cx="812" cy="592" r="11" fill="#C8102E"/>
+    <text x="812" y="596" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="588">Threat hunting is listed</text>
+    <text x="834" y="610">as coming soon. Categories</text>
+    <text x="834" y="632">are DE.AE, DE.CM, and PR.PS.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/huntress/03_Huntress-Managed_SIEM.md"><tspan fill="#2C6E9F" text-decoration="underline">Huntress Managed SIEM extract</tspan></a>, December 2026</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">27</text>
+</svg>

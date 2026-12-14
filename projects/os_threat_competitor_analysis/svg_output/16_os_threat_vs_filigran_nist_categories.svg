@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">OS THREAT VS FILIGRAN</text>
+  <line x1="48" y1="54" x2="230" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">8 NIST CSF Categories vs Filigran's 9</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">7 NIST Categories in Common, 1 unique for OS Threat, and 2 for Filigran</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.2" fill="#8A8F98">
+    <text x="48" y="164">Category</text>
+    <text x="460" y="164">What the category covers</text>
+    <text x="1060" y="164" text-anchor="middle">OS Threat</text>
+    <text x="1180" y="164" text-anchor="middle">Filigran</text>
+  </g>
+  <line x1="48" y1="176" x2="1232" y2="176" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#1A1A1A">
+    <text x="48" y="200">DE.AE Adverse Event Analysis</text>
+    <text x="460" y="200">Analyze events that may be harmful</text>
+    <text x="1060" y="200" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="1180" y="200" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <line x1="48" y1="214" x2="1232" y2="214" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="228">DE.CM Continuous Monitoring</text>
+    <text x="460" y="228">Keep watching assets and activity</text>
+    <text x="1060" y="228" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="1180" y="228" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <line x1="48" y1="242" x2="1232" y2="242" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="256">ID.AM Asset Management</text>
+    <text x="460" y="256">Identify the assets the organization depends on</text>
+    <text x="1060" y="256" text-anchor="middle" fill="#E8A33D">yes</text>
+    <line x1="48" y1="270" x2="1232" y2="270" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="284">ID.IM Improvement</text>
+    <text x="460" y="284">Find improvements in how cyber risk is managed</text>
+    <text x="1180" y="284" text-anchor="middle" fill="#E8A33D">yes</text>
+    <line x1="48" y1="298" x2="1232" y2="298" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="312">ID.RA Risk Assessment</text>
+    <text x="460" y="312">Assess the risks those assets and events create</text>
+    <text x="1060" y="312" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="1180" y="312" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <line x1="48" y1="326" x2="1232" y2="326" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="340">PR.AT Awareness and Training</text>
+    <text x="460" y="340">Train people to do their jobs with cyber risk in mind</text>
+    <text x="1180" y="340" text-anchor="middle" fill="#E8A33D">yes</text>
+    <line x1="48" y1="354" x2="1232" y2="354" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="368">RS.AN Incident Analysis</text>
+    <text x="460" y="368">Analyze an incident</text>
+    <text x="1060" y="368" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="1180" y="368" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <line x1="48" y1="382" x2="1232" y2="382" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="396">RS.CO Incident Response Reporting and Communication</text>
+    <text x="460" y="396">Report and communicate during response</text>
+    <text x="1060" y="396" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="1180" y="396" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <line x1="48" y1="410" x2="1232" y2="410" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="424">RS.MA Incident Management</text>
+    <text x="460" y="424">Manage the incident itself</text>
+    <text x="1060" y="424" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="1180" y="424" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <line x1="48" y1="438" x2="1232" y2="438" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="452">RS.MI Incident Mitigation</text>
+    <text x="460" y="452">Act to contain or reduce the incident</text>
+    <text x="1060" y="452" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="1180" y="452" text-anchor="middle" fill="#2C6E9F">yes</text>
+  </g>
+  <line x1="48" y1="466" x2="1232" y2="466" stroke="#1A1A1A" stroke-width="1.0"/>
+
+  <text x="48" y="490" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#1A1A1A">Listed categories</text>
+  <text x="1060" y="490" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#2C6E9F">8</text>
+  <text x="1180" y="490" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#E8A33D">9</text>
+  <line x1="48" y1="504" x2="1232" y2="504" stroke="#1A1A1A" stroke-width="1.0"/>
+
+  <text x="48" y="540" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">Seven categories are shared. The portfolios are not "the same eight, plus one."</text>
+  <text x="48" y="572" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">OS Threat only: ID.AM. OS-Scan discovers assets and the attack surface. None of OpenCTI, OpenBAS, or OpenERM lists asset management.</text>
+  <text x="48" y="604" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">Filigran only: PR.AT and ID.IM. Both are carried by OpenBAS. The product text is an exercise loop:</text>
+  <text x="48" y="626" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">scenarios, feedback on how people and tools respond, skill improvement after the simulation.</text>
+  <text x="48" y="648" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">The Filigran vendor page also tags OpenCTI with ID.IM. The OpenCTI extract does not describe a training or improvement program.</text>
+
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/competitive_analysis/OS-Threat-vs-Filigran.md"><tspan fill="#2C6E9F" text-decoration="underline">OS Threat vs Filigran, category tables</tspan></a></text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">16</text>
+</svg>

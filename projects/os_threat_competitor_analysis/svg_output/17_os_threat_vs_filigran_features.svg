@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">OS THREAT VS FILIGRAN</text>
+  <line x1="48" y1="54" x2="230" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Feature comparison, OS Threat vs Filigran</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">A shared NIST category often hides a different feature.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">
+    <text x="48" y="162">Feature</text>
+    <text x="478" y="162" text-anchor="middle">OS Threat</text>
+    <text x="524" y="162">Where</text>
+    <text x="856" y="162" text-anchor="middle">Filigran</text>
+    <text x="886" y="162">Where</text>
+  </g>
+  <line x1="48" y1="174" x2="1232" y2="174" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#1A1A1A">
+    <text x="48" y="188">Standard-based - STIX threat-intelligence store</text>
+    <text x="478" y="188" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="524" y="188">OS-Triage, knowledge graph</text>
+    <text x="856" y="188" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="886" y="188">OpenCTI knowledge hypergraph</text>
+    <line x1="48" y1="200" x2="1232" y2="200" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="212">Standard-based - Stix Sighting, report to ASD, GCHQ, or CISA</text>
+    <text x="478" y="212" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="524" y="212">OS-Triage</text>
+    <text x="856" y="212" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="886" y="212">OpenCTI only does Threat intel (Sightings)</text>
+    <line x1="48" y1="224" x2="1232" y2="224" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="236">Standard-based - STIX Incident, report to ASD, GCHQ, or CISA</text>
+    <text x="478" y="236" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="524" y="236">OS-Triage</text>
+    <text x="856" y="236" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="886" y="236">OpenCTI has a custom Incident model, which is not reported</text>
+    <line x1="48" y1="248" x2="1232" y2="248" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="260">Number of Stix dialects supported</text>
+    <text x="478" y="260" text-anchor="middle">8</text>
+    <text x="524" y="260">OS-Triage</text>
+    <text x="856" y="260" text-anchor="middle">2</text>
+    <text x="886" y="260">OpenCTI describes standard STIX and ATT&amp;CK</text>
+    <line x1="48" y1="272" x2="1232" y2="272" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="284">3rd party iframes, where objects are dragged into the sighting or incident</text>
+    <text x="478" y="284" text-anchor="middle">5</text>
+    <text x="524" y="284">Attack Navigator, ATLAS Navigator,</text>
+    <text x="524" y="298">Malware MBC Navigator, and Attack Flow Builder</text>
+    <text x="856" y="284" text-anchor="middle">1</text>
+    <text x="886" y="284">Attack Navigator</text>
+    <line x1="48" y1="310" x2="1232" y2="310" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="322">Evidence model for analysis of competing hypotheses</text>
+    <text x="478" y="322" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="524" y="322">OS-Triage</text>
+    <text x="856" y="322" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="886" y="322">They can read it, but not produce it</text>
+    <line x1="48" y1="334" x2="1232" y2="334" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="346">Standards-based - OCSF summary alerts from a SIEM</text>
+    <text x="478" y="346" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="524" y="346">OS-Alert</text>
+    <text x="856" y="346" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="886" y="346">OpenCTI has a custom Alert model, which is not reported</text>
+    <line x1="48" y1="358" x2="1232" y2="358" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="370">Standards-based - Hunt language across multiple (35) SIEMs</text>
+    <text x="478" y="370" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="524" y="370">Kestrel in Jupyter Notebook, Stix-Shifter in platform</text>
+    <text x="856" y="370" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="886" y="370">OpenCTI has no Hunt model</text>
+    <line x1="48" y1="382" x2="1232" y2="382" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="394">Standards-based - SOAR automated playbooks</text>
+    <text x="478" y="394" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="524" y="394">Platform</text>
+    <text x="886" y="394">OpenCTI lists automation and case management, not CACAO</text>
+    <line x1="48" y1="406" x2="1232" y2="406" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="418">Standards-based - Malware analysis, read out as ATT&amp;CK and MBC</text>
+    <text x="478" y="418" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="524" y="418">ATT&amp;CK and MBC objects from capa, CAPE v2,</text>
+    <text x="524" y="432">Ghidra and Virus Total</text>
+    <text x="856" y="418" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="886" y="418">They only use Virus Total, and ATT&amp;CK objects</text>
+    <line x1="48" y1="444" x2="1232" y2="444" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="456">OSINT collection: DSL sequences of CLI apps and OSINT APIs,</text>
+    <text x="48" y="470">each option available, results folded into one context graph</text>
+    <text x="478" y="456" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="524" y="456">OS-Scan</text>
+    <text x="856" y="456" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="886" y="456">OpenCTI does not have OSINT collection</text>
+    <line x1="48" y1="482" x2="1232" y2="482" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="494">Attack-surface scanning, without software-update protection</text>
+    <text x="478" y="494" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="524" y="494">OS-Scan</text>
+    <text x="856" y="494" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="886" y="494">Only through an OpenBAS exercise</text>
+    <line x1="48" y1="506" x2="1232" y2="506" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="518">Adversary emulation</text>
+    <text x="478" y="518" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="524" y="518">Caldera, called by OS-Scan</text>
+    <text x="856" y="518" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="886" y="518">OpenBAS. The OpenBAS page lists Caldera as an integration</text>
+    <line x1="48" y1="530" x2="1232" y2="530" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="542">Exercise feedback, team skill building, and post-exercise improvement</text>
+    <text x="478" y="542" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="524" y="542">Future opportunity</text>
+    <text x="856" y="542" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="886" y="542">OpenBAS. This is the text behind PR.AT and ID.IM</text>
+    <line x1="48" y1="554" x2="1232" y2="554" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="566">Named risk product driven by threat intelligence</text>
+    <text x="478" y="566" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="524" y="566">Risk findings are scan results, Caldera tests,</text>
+    <text x="524" y="580">and a CSET posture report, all under ID.RA</text>
+    <text x="856" y="566" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="886" y="566">OpenERM, two features, tagged only ID.RA,</text>
+    <text x="886" y="580">described as scheduled for early 2025</text>
+    <line x1="48" y1="592" x2="1232" y2="592" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="604">Critical Industries - NIST posture evaluation</text>
+    <text x="478" y="604" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="524" y="604">CISA CSET on the platform</text>
+    <text x="856" y="604" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="886" y="604">OpenCTI does not support Critical Enterprise reporting</text>
+    <line x1="48" y1="616" x2="1232" y2="616" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="628">Defence graph for one incident (D3FEND CAD)</text>
+    <text x="478" y="628" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="524" y="628">Platform, used against an OS-Triage incident</text>
+    <text x="856" y="628" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="886" y="628">OpenCTI can connect to Mitre D3FEND,</text>
+    <text x="886" y="642">not use its tools directly</text>
+    <line x1="48" y1="654" x2="1232" y2="654" stroke="#1A1A1A" stroke-width="0.8"/>
+  </g>
+
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/competitive_analysis/OS-Threat-vs-Filigran.md"><tspan fill="#2C6E9F" text-decoration="underline">OS Threat vs Filigran, feature table</tspan></a></text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">17</text>
+</svg>

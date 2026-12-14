@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">THE FULL SET</text>
+  <line x1="48" y1="54" x2="150" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="88" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Broader than each product, not than Filigran</text>
+  <text x="48" y="116" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Counts follow the job. RS.CO shows up in two places.</text>
+  <line x1="48" y1="134" x2="1232" y2="134" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#1A1A1A">
+    <text x="48" y="168">OS Threat</text>
+    <rect x="250" y="156" width="320" height="14" fill="#2C6E9F"/>
+    <text x="578" y="168">8</text>
+
+    <text x="48" y="198">Filigran</text>
+    <rect x="250" y="186" width="360" height="14" fill="#E8A33D"/>
+    <text x="618" y="198">9</text>
+
+    <text x="48" y="228">OpenCTI</text>
+    <rect x="250" y="216" width="240" height="14" fill="#1A1A1A"/>
+    <text x="498" y="228">6</text>
+
+    <text x="48" y="258">OpenBAS</text>
+    <rect x="250" y="246" width="280" height="14" fill="#1A1A1A"/>
+    <text x="538" y="258">7</text>
+
+    <text x="48" y="288">OpenERM</text>
+    <rect x="250" y="276" width="40" height="14" fill="#1A1A1A"/>
+    <text x="298" y="288">1</text>
+
+    <text x="48" y="318">Maltego</text>
+    <rect x="250" y="306" width="80" height="14" fill="#1A1A1A"/>
+    <text x="338" y="318">2</text>
+
+    <text x="48" y="348">Attack Surface Protection</text>
+    <rect x="250" y="336" width="120" height="14" fill="#1A1A1A"/>
+    <text x="378" y="348">3</text>
+
+    <text x="48" y="378">GateWatcher CTI</text>
+    <rect x="250" y="366" width="80" height="14" fill="#1A1A1A"/>
+    <text x="338" y="378">2</text>
+
+    <text x="48" y="408">Flashpoint Ignite</text>
+    <line x1="250" y1="404" x2="268" y2="404" stroke="#8A8F98" stroke-width="1.2"/>
+    <text x="276" y="408" fill="#8A8F98">0, no NIST section</text>
+
+    <text x="48" y="438">Ontic Converged SOC</text>
+    <rect x="250" y="426" width="120" height="14" fill="#1A1A1A"/>
+    <text x="378" y="438">3</text>
+
+    <text x="48" y="468">TITAN</text>
+    <rect x="250" y="456" width="80" height="14" fill="#1A1A1A"/>
+    <text x="338" y="468">2</text>
+
+    <text x="48" y="498">NetWitness Orchestrator</text>
+    <rect x="250" y="486" width="120" height="14" fill="#1A1A1A"/>
+    <text x="378" y="498">3</text>
+  </g>
+  <text x="48" y="536" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Bar length is the count of listed NIST CSF categories. One unit is one name.</text>
+
+  <line x1="784" y1="156" x2="784" y2="640" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="186" r="11" fill="#C8102E"/>
+    <text x="812" y="190" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="182">Eight beats every</text>
+    <text x="834" y="204">single product here.</text>
+    <text x="834" y="226">Nine does not.</text>
+
+    <circle cx="812" cy="290" r="11" fill="#C8102E"/>
+    <text x="812" y="294" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="286">GateWatcher company</text>
+    <text x="834" y="308">lists 7, NetWitness 7.</text>
+    <text x="834" y="330">Product columns are blank.</text>
+
+    <circle cx="812" cy="394" r="11" fill="#C8102E"/>
+    <text x="812" y="398" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="390">Do not stack those</text>
+    <text x="834" y="412">names onto CTI or</text>
+    <text x="834" y="434">Orchestrator.</text>
+
+    <circle cx="812" cy="498" r="11" fill="#C8102E"/>
+    <text x="812" y="502" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="494">RS.CO is listed for</text>
+    <text x="834" y="516">OS Threat and for</text>
+    <text x="834" y="538">Filigran, via OpenCTI.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: OS Threat vs all competitors, product table</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">14</text>
+</svg>

@@ -1,0 +1,32 @@
+{"ts": 1796979907.8866508, "file": "01_title.svg", "element_id": "_edit_4", "action": "annotation_saved", "old": null, "new": "Change text to \"Based on High-Level Analysis of NIST Categories and Features"}
+{"ts": 1796979907.8866508, "file": "01_title.svg", "element_id": "_edit_9", "action": "annotation_saved", "old": null, "new": "change text to \"No 0-5 score on capability, only whether it exists or not\""}
+{"ts": 1796979907.8866508, "file": "01_title.svg", "element_id": "_edit_13", "action": "annotation_saved", "old": null, "new": "Change text to \"Thus the NIST categories and features of each product, add up to the company\""}
+{"ts": 1796979907.8866508, "file": "01_title.svg", "element_id": "_edit_16", "action": "annotation_saved", "old": null, "new": "This comparison represents OS Threat platform after 12 months development work"}
+{"ts": 1796979907.895115, "file": "02_company.svg", "element_id": "_edit_9", "action": "annotation_saved", "old": null, "new": "Next-level Stix Incident mgmt and national/community reporting"}
+{"ts": 1796979907.895115, "file": "02_company.svg", "element_id": "_edit_19", "action": "annotation_saved", "old": null, "new": "OCSF Alerts, queried in from the SIEM, that start the job"}
+{"ts": 1796979907.895115, "file": "02_company.svg", "element_id": "_edit_24", "action": "annotation_saved", "old": null, "new": "Low-code, API-driven platform integrating native apps, and 3rd party apps in one installable runtime"}
+{"ts": 1796979907.895115, "file": "02_company.svg", "element_id": "_edit_46", "action": "annotation_saved", "old": null, "new": "Eight NIST categories"}
+{"ts": 1796979907.895115, "file": "02_company.svg", "element_id": "_edit_47", "action": "annotation_saved", "old": null, "new": "in the company OS Threat"}
+{"ts": 1796980049.0222442, "file": "01_title.svg", "element_id": "_edit_4", "action": "annotation_applied", "annotation": "Change text to \"Based on High-Level Analysis of NIST Categories and Features"}
+{"ts": 1796980049.0222442, "file": "01_title.svg", "element_id": "_edit_9", "action": "annotation_applied", "annotation": "change text to \"No 0-5 score on capability, only whether it exists or not\""}
+{"ts": 1796980049.0222442, "file": "01_title.svg", "element_id": "_edit_13", "action": "annotation_applied", "annotation": "Change text to \"Thus the NIST categories and features of each product, add up to the company\""}
+{"ts": 1796980049.0222442, "file": "01_title.svg", "element_id": "_edit_16", "action": "annotation_applied", "annotation": "This comparison represents OS Threat platform after 12 months development work"}
+{"ts": 1796980049.0222442, "file": "02_company.svg", "element_id": "_edit_9", "action": "annotation_applied", "annotation": "Next-level Stix Incident mgmt and national/community reporting"}
+{"ts": 1796980049.0222442, "file": "02_company.svg", "element_id": "_edit_19", "action": "annotation_applied", "annotation": "OCSF Alerts, queried in from the SIEM, that start the job"}
+{"ts": 1796980049.0222442, "file": "02_company.svg", "element_id": "_edit_24", "action": "annotation_applied", "annotation": "Low-code, API-driven platform integrating native apps, and 3rd party apps in one installable runtime"}
+{"ts": 1796980049.0222442, "file": "02_company.svg", "element_id": "_edit_46", "action": "annotation_applied", "annotation": "Eight NIST categories"}
+{"ts": 1796980049.0222442, "file": "02_company.svg", "element_id": "_edit_47", "action": "annotation_applied", "annotation": "in the company OS Threat"}
+{"ts": 1796982832.5439332, "file": "02_company.svg", "element_id": "_edit_14", "action": "annotation_saved", "old": null, "new": "Scanning Workflow DSL, Sequences CLI Apps, OSINT API's and CALDERA  outputting a single semantic ontology"}
+{"ts": 1796982832.5439332, "file": "02_company.svg", "element_id": "_edit_3", "action": "annotation_saved", "old": null, "new": "Three Native Apps, 9 3rd party apps, 5 3rd party iFrames in one installable platform"}
+{"ts": 1796982832.5439332, "file": "02_company.svg", "element_id": "_edit_4", "action": "annotation_saved", "old": null, "new": "OS Threat's capabilities are the union of the above"}
+{"ts": 1796984040.0, "file": "02_company.svg", "element_id": "_edit_3", "action": "annotation_applied", "annotation": "Three Native Apps, 9 3rd party apps, 5 3rd party iFrames in one installable platform"}
+{"ts": 1796984040.0, "file": "02_company.svg", "element_id": "_edit_4", "action": "annotation_applied", "annotation": "OS Threat's capabilities are the union of the above"}
+{"ts": 1796984040.0, "file": "02_company.svg", "element_id": "_edit_14", "action": "annotation_applied", "annotation": "Scanning Workflow DSL, Sequences CLI Apps, OSINT API's and CALDERA  outputting a single semantic ontology"}
+{"ts": 1796984699.6033607, "file": "01_title.svg", "element_id": "_edit_8", "action": "annotation_saved", "old": null, "new": "Capability category-level comparison only"}
+{"ts": 1796984699.6033607, "file": "01_title.svg", "element_id": "_edit_12", "action": "annotation_saved", "old": null, "new": "One product per NIST CSF Category claim, and the company is the union of all products"}
+{"ts": 1796984699.6094618, "file": "03_os_triage.svg", "element_id": "_edit_5", "action": "annotation_saved", "old": null, "new": "Stix Incident Mgmt, and Sighting Rerports"}
+{"ts": 1796984699.6094618, "file": "03_os_triage.svg", "element_id": "_edit_45", "action": "annotation_saved", "old": null, "new": "remove this text"}
+{"ts": 1796985600.0, "file": "01_title.svg", "element_id": "_edit_8", "action": "annotation_applied", "annotation": "Capability category-level comparison only"}
+{"ts": 1796985600.0, "file": "01_title.svg", "element_id": "_edit_12", "action": "annotation_applied", "annotation": "One product per NIST CSF Category claim, and the company is the union of all products"}
+{"ts": 1796985600.0, "file": "03_os_triage.svg", "element_id": "_edit_5", "action": "annotation_applied", "annotation": "Stix Incident Mgmt, and Sighting Rerports"}
+{"ts": 1796985600.0, "file": "03_os_triage.svg", "element_id": "_edit_45", "action": "annotation_applied", "annotation": "remove this text"}

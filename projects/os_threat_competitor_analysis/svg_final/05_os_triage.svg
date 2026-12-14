@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#1A1A1A" stroke-width="1.1" />
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0.6 L9,5 L0,9.4 Z" fill="#E8A33D" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">OS-TRIAGE</text>
+  <line x1="48" y1="54" x2="140" y2="54" stroke="#C8102E" stroke-width="1.6" />
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A" id="_edit_5">World's Richest, Stix Incident Mgmt., and Reporting of Sightings and Incidents</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Users file a sighting or an incident, then send it to a national authority, and/or share it with the intel community</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6" />
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <text x="48" y="172">OASIS Stix 2.1</text>
+    <text x="48" y="196">Mitre ATT&amp;CK</text>
+    <text x="48" y="220">Mitre Atlas</text>
+    <text x="48" y="244">Mitre D3FEND</text>
+    <text x="48" y="268">Mitre Malware MBC</text>
+    <text x="230" y="172">OASIS OCA Kestrel observables</text>
+    <text x="230" y="196">OASIS OCA Indicators of Behaviour</text>
+    <text x="230" y="220">Mitre CTiD Attack Flow</text>
+    <text x="230" y="244">US DoD Stix Incident ext.</text>
+    <text x="230" y="268">OS Threat Stix Evidence ext.</text>
+  </g>
+  <line x1="48" y1="294" x2="500" y2="294" stroke="#1A1A1A" stroke-width="0.8" marker-end="url(#arrow)" />
+  <rect x="48" y="347" width="470" height="72" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.5" />
+  <text x="283" y="377" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="16" fill="#1A1A1A">Sighting or incident</text>
+  <text x="283" y="401" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.2" fill="#8A8F98">EIGHT DIALECTS, ABOUT 140 CONCEPTS</text>
+  <line x1="519" y1="372" x2="608" y2="316" stroke="#E8A33D" stroke-width="2.4" marker-start="url(#arrowOrange)" marker-end="url(#arrowOrange)" />
+  <text x="552" y="304" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.4" fill="#2C6E9F">TAXII / MISP</text>
+  <ellipse cx="688" cy="316" rx="78" ry="24" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.4" />
+  <text x="688" y="321" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">Intel Sharing</text>
+  <line x1="519" y1="394" x2="608" y2="450" stroke="#E8A33D" stroke-width="2.4" marker-start="url(#arrowOrange)" marker-end="url(#arrowOrange)" />
+  <text x="566" y="406" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.4" fill="#2C6E9F">TAXII</text>
+  <ellipse cx="688" cy="450" rx="78" ry="24" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.4" />
+  <text x="688" y="455" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">ASD, CISA, GCHQ</text>
+
+  <text x="48" y="472" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="0.4" fill="#8A8F98">FIVE 3RD-PARTY IFRAMES EMBEDDED IN THE UI, USERS COPY IN TO THEIR RECORD</text>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">
+    <rect x="48" y="486" width="128" height="68" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.2" />
+    <text x="112" y="512">Attack</text>
+    <text x="112" y="530">Navigator</text>
+    <rect x="187" y="486" width="128" height="68" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.2" />
+    <text x="251" y="512">ATLAS</text>
+    <text x="251" y="530">Navigator</text>
+    <rect x="326" y="486" width="128" height="68" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.2" />
+    <text x="390" y="512">Malware MBC</text>
+    <text x="390" y="530">Navigator</text>
+    <rect x="465" y="486" width="128" height="68" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.2" />
+    <text x="529" y="512">Attack Flow</text>
+    <text x="529" y="530">Builder</text>
+    <rect x="604" y="486" width="128" height="68" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.2" />
+    <text x="668" y="512">D3FEND</text>
+    <text x="668" y="530">CAD</text>
+  </g>
+  <text x="48" y="592" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#2C6E9F">NIST CSF CATEGORIES ON THIS PRODUCT</text>
+  <text x="48" y="620" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">DE.AE    RS.AN    RS.CO    RS.MA</text>
+  <text x="48" y="648" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">Report the incident to ASD, GCHQ, or CISA.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6" />
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="190" r="11" fill="#C8102E" />
+    <text x="812" y="194" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="186">Agent-native, Knowledge Graph driven</text>
+    <text x="834" y="208">Stix Incidents include Events,</text>
+    <text x="834" y="230">Impacts, Tasks and Evidence</text>
+
+    <circle cx="812" cy="286" r="11" fill="#C8102E" />
+    <text x="812" y="290" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="282">Users select key framework</text>
+    <text x="834" y="304">data from iFrames, and copy</text>
+    <text x="834" y="326">it to the Incident</text>
+
+    <circle cx="812" cy="382" r="11" fill="#C8102E" />
+    <text x="812" y="386" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="378">Kestrel hunts are performed in</text>
+    <text x="834" y="400">Jupyter Notebooks, and the observables</text>
+    <text x="834" y="422">copied to the Incident</text>
+
+    <circle cx="812" cy="478" r="11" fill="#C8102E" />
+    <text x="812" y="482" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="474">Only the D3FEND CAD Attack-Defence graph</text>
+    <text x="834" y="496">is integrated in the UI, the D3FEND</text>
+    <text x="834" y="518">navigator and knowledge base are a</text>
+    <text x="834" y="540">platform service under their own tab</text>
+
+    <circle cx="812" cy="596" r="11" fill="#C8102E" />
+    <text x="812" y="600" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">5</text>
+    <text x="834" y="592">"Malware MBC Navigator" is our own</text>
+    <text x="834" y="614">fork of Attack Navigator, modified</text>
+    <text x="834" y="636">to suit MBC objects</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/os_threat_profile/OS-Triage.md"><tspan fill="#2C6E9F" text-decoration="underline">OS-Triage profile</tspan></a>, December 2026</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">05</text>
+</svg>

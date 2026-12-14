@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  data-pptx-master="editorial_master" data-pptx-master-name="Editorial Paper"
+  data-pptx-layout="scope_overview" data-pptx-layout-name="Scope overview">
+  <rect id="master-paper" x="0" y="0" width="1280" height="720" fill="#F4F0E6" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="master-top-rule" x="0" y="0" width="1280" height="6" fill="#B23A2E" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="master-footer-rule" x="64" y="676" width="1152" height="1" fill="#D9D2C5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <text id="master-mark" x="64" y="700" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-layer="master" data-pptx-editable="false">OS THREAT</text>
+  <text x="64" y="40" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">SCOPE</text>
+  <rect x="64" y="168" width="270" height="120" fill="#EFEAE0" stroke="#D9D2C5" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="358" y="168" width="270" height="120" fill="#EFEAE0" stroke="#D9D2C5" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="652" y="168" width="270" height="120" fill="#EFEAE0" stroke="#D9D2C5" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="946" y="168" width="270" height="120" fill="#EFEAE0" stroke="#D9D2C5" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="84" y="196" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">CATEGORIES</text>
+  <text x="378" y="196" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">PROFESSIONALS</text>
+  <text x="672" y="196" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">EDUCATION</text>
+  <text x="966" y="196" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">ENTERPRISES</text>
+  <rect x="64" y="316" width="560" height="320" fill="#EFEAE0" stroke="#D9D2C5" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="656" y="316" width="560" height="320" fill="#EFEAE0" stroke="#D9D2C5" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="88" y="352" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">WILL INSTALL</text>
+  <text x="680" y="352" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">WILL USE</text>
+  <text x="64" y="84" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="32">What these use cases cover</text>
+  <text x="64" y="124" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="16">Three categories. Thirteen professionals, four education personas, and six enterprises. All 23 are scored.</text>
+  <text x="199" y="254" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="32">3</text>
+  <text x="493" y="254" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="32">13</text>
+  <text x="787" y="254" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="32">4</text>
+  <text x="1081" y="254" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="32">6</text>
+  <text x="88" y="392" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="18">The share who download the tool. Each<tspan x="88" dy="28">level is 20 points, from 20% to 100%.</tspan><tspan x="88" dy="28">Level 5 is part of the process, promoted</tspan></text>
+  <text x="680" y="392" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="18">The share who use it in the working week.<tspan x="680" dy="28">More people generally download a tool than</tspan><tspan x="680" dy="28">use it regularly. Across all 23 scored</tspan><tspan x="680" dy="28">personas, install is 73.9% and regular use is 64.3%.</tspan></text>
+  <text id="page-num" x="1160" y="700" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12">3</text>
+</svg>

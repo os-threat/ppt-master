@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">OS-TRIAGE</text>
+  <line x1="48" y1="54" x2="140" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">A native STIX incident, not a feed store</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Users file a sighting or an incident, then send it to a national authority.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <text x="48" y="176">STIX 2.1</text>
+    <text x="48" y="204">ATT&amp;CK</text>
+    <text x="48" y="232">ATLAS</text>
+    <text x="48" y="260">Malware MBC</text>
+    <text x="230" y="176">Kestrel observables</text>
+    <text x="230" y="204">Indicators of Behavior</text>
+    <text x="230" y="232">Attack Flow</text>
+    <text x="230" y="260">DoD core, plus evidence</text>
+  </g>
+  <line x1="48" y1="278" x2="520" y2="278" stroke="#1A1A1A" stroke-width="0.8" marker-end="url(#arrow)"/>
+  <rect x="48" y="296" width="500" height="72" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.5"/>
+  <text x="298" y="326" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="16" fill="#1A1A1A">Sighting or incident</text>
+  <text x="298" y="350" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.2" fill="#8A8F98">EIGHT DIALECTS, ABOUT 140 CONCEPTS</text>
+  <path d="M556,316 L598,332 L580,332 L636,348" fill="none" stroke="#2C6E9F" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="butt"/>
+  <circle cx="686" cy="332" r="46" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.4"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">
+    <text x="686" y="320">ASD</text>
+    <text x="686" y="336">GCHQ</text>
+    <text x="686" y="352">CISA</text>
+  </g>
+
+  <text x="48" y="392" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#8A8F98">FIVE IFRAMES, DRAGGED INTO THE RECORD</text>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#1A1A1A">
+    <rect x="48" y="406" width="160" height="32" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.2"/>
+    <text x="128" y="427" text-anchor="middle">Attack Navigator</text>
+    <rect x="220" y="406" width="150" height="32" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.2"/>
+    <text x="295" y="427" text-anchor="middle">ATLAS Navigator</text>
+    <rect x="382" y="406" width="176" height="32" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.2"/>
+    <text x="470" y="427" text-anchor="middle">Malware MBC Navigator</text>
+    <rect x="570" y="406" width="170" height="32" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.2"/>
+    <text x="655" y="427" text-anchor="middle">Attack Flow Builder</text>
+    <rect x="48" y="448" width="140" height="32" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.2"/>
+    <text x="118" y="469" text-anchor="middle">D3FEND CAD</text>
+    <text x="204" y="469" fill="#8A8F98">Independent of the knowledge base and navigator</text>
+  </g>
+
+  <text x="48" y="516" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#2C6E9F">CATEGORIES ON THIS PRODUCT</text>
+  <text x="48" y="544" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">DE.AE    RS.AN    RS.CO    RS.MA</text>
+  <text x="48" y="572" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">Report the incident to ASD, GCHQ, or CISA.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="196" r="11" fill="#C8102E"/>
+    <text x="812" y="200" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="192">The record is the</text>
+    <text x="834" y="214">incident and the</text>
+    <text x="834" y="236">sighting, not a feed.</text>
+
+    <circle cx="812" cy="300" r="11" fill="#C8102E"/>
+    <text x="812" y="304" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="296">Users drag framework</text>
+    <text x="834" y="318">objects from the five</text>
+    <text x="834" y="340">iframes into that record.</text>
+
+    <circle cx="812" cy="404" r="11" fill="#C8102E"/>
+    <text x="812" y="408" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="400">Kestrel's runtime stays</text>
+    <text x="834" y="422">on the platform. The</text>
+    <text x="834" y="444">observables live here.</text>
+
+    <circle cx="812" cy="508" r="11" fill="#C8102E"/>
+    <text x="812" y="512" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="504">MITRE D3FEND knowledge base</text>
+    <text x="834" y="526">and navigator are a platform</text>
+    <text x="834" y="548">service under their own tab.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: OS-Triage profile, December 2026</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">03</text>
+</svg>

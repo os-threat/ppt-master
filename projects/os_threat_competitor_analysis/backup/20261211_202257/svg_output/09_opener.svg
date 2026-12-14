@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">OPENERM</text>
+  <line x1="48" y1="54" x2="124" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">OpenERM adds no new category</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">One category, and it is a category OS Threat already lists.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <rect x="48" y="190" width="420" height="140" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="72" y="226" font-family="Georgia, Times New Roman, serif" font-size="16" fill="#1A1A1A">Threat-intel-driven risk</text>
+  <text x="72" y="258" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">Two features in the extract.</text>
+  <text x="72" y="286" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">Scheduled for early 2025.</text>
+  <rect x="500" y="214" width="120" height="48" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.4"/>
+  <text x="560" y="244" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#2C6E9F">ID.RA</text>
+
+  <text x="48" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#8A8F98">SAME CATEGORY, DIFFERENT INSTRUMENT</text>
+  <line x1="48" y1="396" x2="700" y2="396" stroke="#8A8F98" stroke-width="0.6"/>
+  <text x="48" y="430" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">OpenERM is not described as NIST control documents.</text>
+  <text x="48" y="462" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">CSET, on the OS Threat platform, is the posture questionnaire.</text>
+  <text x="48" y="494" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#2C6E9F">Both sit under ID.RA. The union does not grow.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="200" r="11" fill="#C8102E"/>
+    <text x="812" y="204" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="196">A thin product.</text>
+    <text x="834" y="218">Keep it thin.</text>
+    <text x="834" y="240">Do not invent scope.</text>
+
+    <circle cx="812" cy="320" r="11" fill="#C8102E"/>
+    <text x="812" y="324" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="316">Filigran's nine come</text>
+    <text x="834" y="338">from OpenCTI and</text>
+    <text x="834" y="360">OpenBAS, not from this.</text>
+
+    <circle cx="812" cy="440" r="11" fill="#C8102E"/>
+    <text x="812" y="444" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="436">OS Threat's ID.RA is</text>
+    <text x="834" y="458">scan findings, Caldera</text>
+    <text x="834" y="480">tests, and CSET.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: OpenERM product extract, December 2026</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">09</text>
+</svg>

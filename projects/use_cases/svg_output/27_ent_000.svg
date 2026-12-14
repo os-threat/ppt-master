@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect id="master-paper" x="0" y="0" width="1280" height="720" fill="#F4F0E6" data-pptx-editable="false"/>
+  <rect id="master-top-rule" x="0" y="0" width="1280" height="6" fill="#B23A2E" data-pptx-editable="false"/>
+  <rect id="master-footer-rule" x="64" y="676" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <text id="master-mark" x="64" y="700" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">OS THREAT</text>
+  <text id="intro-kicker" x="64" y="36" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-editable="false">INTRODUCTION</text>
+  <text id="intro-who-head" x="330" y="176" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">WHO</text>
+  <text id="intro-use-head" x="626" y="176" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">REGULAR USE</text>
+  <text id="intro-stay-head" x="922" y="176" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">ALREADY IN USE</text>
+  <rect id="intro-head-rule" x="64" y="186" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+
+  <text x="64" y="74" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="26">Enterprises: Introduction and Overview</text>
+  <text x="64" y="108" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Six personas. ENT-001 and ENT-002 speak as the organisation. ENT-003 to ENT-006 are key people, using the enterprise's resources. Profiles name no customer.</text>
+  <text x="64" y="124" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">The user confirmed one open-source app holds the 22, and no other open-source tool integrates them.</text>
+  <text x="64" y="142" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Iframe copy is manual. OSCAL is item 22. The profile NIST app is CISA CSET, scored ID.RA.</text>
+  <text x="64" y="160" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Open source. No license fee. Hosting and support can still cost money. Filigran lists 9 categories and about 290 staff. OS Threat lists 8, has 5 staff, and is pre-funding.</text>
+  <text x="64" y="208" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">ENT-001</text>
+  <text x="132" y="208" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Universities</text>
+  <text x="330" y="208" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">The organisation. A course students can open.</text>
+  <text x="626" y="208" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">The course lab. A class can end as an incident.</text>
+  <text x="922" y="208" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">A campus contract, OpenCTI, or OpenBAS.</text>
+  <rect x="64" y="218" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="242" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">ENT-002</text>
+  <text x="132" y="242" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">SANS Institute</text>
+  <text x="330" y="242" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">The organisation. No exam engine in the app.</text>
+  <text x="626" y="242" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">One lab. Lecturers and students share it.</text>
+  <text x="922" y="242" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">A SANS certificate, OpenBAS, or Filigran.</text>
+  <rect x="64" y="252" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="276" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">ENT-003</text>
+  <text x="132" y="276" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Standards backers</text>
+  <text x="330" y="276" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">NAB is an investment example, not a customer.</text>
+  <text x="626" y="276" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">On their machines. Java, Python, Go, or JS.</text>
+  <text x="922" y="276" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">The upstream repo, OpenCTI, or OpenBAS.</text>
+  <rect x="64" y="286" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="310" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">ENT-004</text>
+  <text x="132" y="310" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Five Eyes industry</text>
+  <text x="330" y="310" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Key people. Canada and NZ are in this set.</text>
+  <text x="626" y="310" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">CSET, then TAXII to ASD, CISA, or GCHQ.</text>
+  <text x="922" y="310" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">The portal. CSET output is not the incident.</text>
+  <rect x="64" y="320" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="344" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">ENT-005</text>
+  <text x="132" y="344" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">MITRE</text>
+  <text x="330" y="344" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Ten standards. Probable use. Not recorded.</text>
+  <text x="626" y="344" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">MITRE machines. Copies objects, including MBC.</text>
+  <text x="922" y="344" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">One framework site, OpenCTI, or Filigran.</text>
+  <rect x="64" y="354" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="378" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">ENT-006</text>
+  <text x="132" y="378" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">OASIS</text>
+  <text x="330" y="378" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">User reported OASIS is excited. Not deployed.</text>
+  <text x="626" y="378" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Roaster designs. SOARCA runs it, with OpenC2.</text>
+  <text x="922" y="378" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">One reference implementation, or OpenCTI.</text>
+  <rect x="64" y="388" width="1152" height="1" fill="#D9D2C5"/>
+  <a id="source-citation" href="https://github.com/os-threat/competitors_and_use_cases/blob/main/use_cases/ENT-000-use_case_intro_and_overview_for_enterprises.md">
+    <text x="168" y="700" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="11" text-decoration="underline">ENT-000-use_case_intro_and_overview_for_enterprises</text>
+  </a>
+  <text x="1160" y="700" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12">27</text>
+</svg>

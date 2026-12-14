@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect id="master-paper" x="0" y="0" width="1280" height="720" fill="#F4F0E6" data-pptx-editable="false"/>
+  <rect id="master-top-rule" x="0" y="0" width="1280" height="6" fill="#B23A2E" data-pptx-editable="false"/>
+  <rect id="master-footer-rule" x="64" y="676" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <text id="master-mark" x="64" y="700" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">OS THREAT</text>
+  <text x="64" y="96" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="40" data-pptx-editable="false">Contents</text>
+  <text x="64" y="210" fill="#B23A2E" font-family="Georgia, Times New Roman, serif" font-size="22" data-pptx-editable="false">01</text>
+  <rect x="120" y="228" width="1096" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <text x="120" y="206" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="26">Professionals</text>
+  <text x="64" y="310" fill="#B23A2E" font-family="Georgia, Times New Roman, serif" font-size="22" data-pptx-editable="false">02</text>
+  <rect x="120" y="328" width="1096" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <text x="120" y="306" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="26">Education</text>
+  <text x="64" y="410" fill="#B23A2E" font-family="Georgia, Times New Roman, serif" font-size="22" data-pptx-editable="false">03</text>
+  <rect x="120" y="428" width="1096" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <text x="120" y="406" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="26">Enterprises</text>
+  <text x="64" y="510" fill="#B23A2E" font-family="Georgia, Times New Roman, serif" font-size="22" data-pptx-editable="false">04</text>
+  <rect x="120" y="528" width="1096" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <text x="120" y="506" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="26">Summary and conclusions</text>
+  <text id="page-num" x="1160" y="700" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12">2</text>
+</svg>

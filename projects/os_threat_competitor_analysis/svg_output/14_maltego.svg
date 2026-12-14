@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">MALTEGO GRAPH</text>
+  <line x1="48" y1="54" x2="196" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">One graph for a complex investigation</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Transforms, entity relationships, and retrieval from surface, deep, and dark web.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <text x="48" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#8A8F98">FEATURES</text>
+  <line x1="48" y1="180" x2="740" y2="180" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+    <text x="48" y="204" font-size="15" fill="#1A1A1A">Data retrieval</text>
+    <text x="48" y="220" font-size="12" fill="#8A8F98">Profiles, posts, and comments into one graph</text>
+    <text x="48" y="248" font-size="15" fill="#1A1A1A">Visual identification</text>
+    <text x="48" y="264" font-size="12" fill="#8A8F98">Connections and patterns in the graph</text>
+    <text x="48" y="292" font-size="15" fill="#1A1A1A">Integration</text>
+    <text x="48" y="308" font-size="12" fill="#8A8F98">OSINT, external feeds, and internal databases</text>
+    <text x="48" y="336" font-size="15" fill="#1A1A1A">Investigation acceleration</text>
+    <text x="48" y="352" font-size="12" fill="#8A8F98">Hours to minutes, in a few clicks</text>
+    <text x="48" y="380" font-size="15" fill="#1A1A1A">Threat actor tracking</text>
+    <text x="48" y="396" font-size="12" fill="#8A8F98">Methods and infrastructure</text>
+    <text x="48" y="424" font-size="15" fill="#1A1A1A">Advanced visualizations</text>
+    <text x="48" y="440" font-size="12" fill="#8A8F98">Many sources, shown visually</text>
+    <text x="48" y="468" font-size="15" fill="#1A1A1A">Entity relationship visualization</text>
+    <text x="48" y="484" font-size="12" fill="#8A8F98">Relationships, even at large volume</text>
+
+    <text x="420" y="204" font-size="15" fill="#1A1A1A">Information retrieval</text>
+    <text x="420" y="220" font-size="12" fill="#8A8F98">Surface web, deep web, and dark web</text>
+    <text x="420" y="248" font-size="15" fill="#1A1A1A">Data marketplace</text>
+    <text x="420" y="264" font-size="12" fill="#8A8F98">Text search and connections in one graph</text>
+    <text x="420" y="292" font-size="15" fill="#1A1A1A">Cryptocurrency transaction mapping</text>
+    <text x="420" y="308" font-size="12" fill="#8A8F98">Cryptocurrency transaction maps</text>
+    <text x="420" y="336" font-size="15" fill="#1A1A1A">Address identification</text>
+    <text x="420" y="352" font-size="12" fill="#8A8F98">A low-cost option for identifying addresses</text>
+    <text x="420" y="380" font-size="15" fill="#1A1A1A">OSINT database aggregation</text>
+    <text x="420" y="396" font-size="12" fill="#8A8F98">Interfaces to OSINT databases</text>
+    <text x="420" y="424" font-size="15" fill="#1A1A1A">Transforms</text>
+    <text x="420" y="440" font-size="12" fill="#8A8F98">Connect web information to databases</text>
+    <text x="420" y="468" font-size="15" fill="#1A1A1A">Graphing capabilities</text>
+    <text x="420" y="484" font-size="12" fill="#8A8F98">Entities, integrations, and the graph</text>
+  </g>
+
+  <text x="48" y="520" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#2C6E9F">NIST CSF CATEGORIES ON THIS PRODUCT</text>
+  <text x="48" y="548" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">DE.AE    ID.RA</text>
+  <text x="48" y="576" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">One graph: transforms, relationships, and web retrieval.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="196" r="11" fill="#C8102E"/>
+    <text x="812" y="200" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="192">Transforms</text>
+    <text x="834" y="214">Connect web information</text>
+    <text x="834" y="236">to OSINT databases.</text>
+
+    <circle cx="812" cy="310" r="11" fill="#C8102E"/>
+    <text x="812" y="314" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="306">Entity relationship visualization</text>
+    <text x="834" y="328">Relationships among entities,</text>
+    <text x="834" y="350">even at large data volumes.</text>
+
+    <circle cx="812" cy="424" r="11" fill="#C8102E"/>
+    <text x="812" y="428" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="420">Threat actor tracking</text>
+    <text x="834" y="442">Reveal methods and infrastructure</text>
+    <text x="834" y="464">of the actors under investigation.</text>
+
+    <circle cx="812" cy="538" r="11" fill="#C8102E"/>
+    <text x="812" y="542" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="534">Information retrieval</text>
+    <text x="834" y="556">Surface web, deep web,</text>
+    <text x="834" y="578">and dark web.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/competitor_profiles/00_Competitor_Product_Maltego.md"><tspan fill="#2C6E9F" text-decoration="underline">Maltego Graph product extract</tspan></a>, December 2026</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">14</text>
+</svg>

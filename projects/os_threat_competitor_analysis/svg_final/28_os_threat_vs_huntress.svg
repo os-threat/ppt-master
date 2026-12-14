@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">OS THREAT VS HUNTRESS</text>
+  <line x1="48" y1="54" x2="269" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Designed for Two, Completely Independent Market Segments</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Five NIST categories in common. The jobs are not the same.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">
+    <text x="48" y="186">Category</text>
+    <text x="560" y="186" text-anchor="middle">OS Threat</text>
+    <text x="680" y="186" text-anchor="middle">Huntress</text>
+  </g>
+  <line x1="48" y1="198" x2="760" y2="198" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#1A1A1A">
+    <text x="48" y="224">DE.AE Analyze events that may be harmful</text>
+    <text x="560" y="224" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="680" y="224" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <line x1="48" y1="236" x2="760" y2="236" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="260">DE.CM Keep watching assets and activity</text>
+    <text x="560" y="260" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="680" y="260" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <line x1="48" y1="272" x2="760" y2="272" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="296">ID.AM Identify the assets the organization depends on</text>
+    <text x="560" y="296" text-anchor="middle" fill="#E8A33D">yes</text>
+    <line x1="48" y1="308" x2="760" y2="308" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="332">ID.RA Assess the risks those assets and events create</text>
+    <text x="560" y="332" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="680" y="332" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <line x1="48" y1="344" x2="760" y2="344" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="368">PR.IR Resilience of the technology infrastructure</text>
+    <text x="680" y="368" text-anchor="middle" fill="#E8A33D">yes</text>
+    <line x1="48" y1="380" x2="760" y2="380" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="404">PR.PS Security of the platform itself</text>
+    <text x="680" y="404" text-anchor="middle" fill="#E8A33D">yes</text>
+    <line x1="48" y1="416" x2="760" y2="416" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="440">RS.AN Analyze an incident</text>
+    <text x="560" y="440" text-anchor="middle" fill="#E8A33D">yes</text>
+    <line x1="48" y1="452" x2="760" y2="452" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="476">RS.CO Report and communicate during response</text>
+    <text x="560" y="476" text-anchor="middle" fill="#E8A33D">yes</text>
+    <line x1="48" y1="488" x2="760" y2="488" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="512">RS.MA Manage the incident itself</text>
+    <text x="560" y="512" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="680" y="512" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <line x1="48" y1="524" x2="760" y2="524" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="548">RS.MI Act to contain or reduce the incident</text>
+    <text x="560" y="548" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="680" y="548" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <line x1="48" y1="560" x2="760" y2="560" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="584">Listed categories</text>
+    <text x="560" y="584" text-anchor="middle">8</text>
+    <text x="680" y="584" text-anchor="middle">7</text>
+    <line x1="48" y1="596" x2="760" y2="596" stroke="#1A1A1A" stroke-width="0.8"/>
+  </g>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="190" r="11" fill="#C8102E"/>
+    <text x="812" y="194" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="186">OS Threat does not do detection (EDR) or log collection</text>
+    <text x="834" y="208">(SIEM), as there is too much competition in that space</text>
+
+    <circle cx="812" cy="264" r="11" fill="#C8102E"/>
+    <text x="812" y="268" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="260">OS Threat ingests critical SIEM data, by querying the</text>
+    <text x="834" y="282"><a href="https://github.com/ocsf/.github/blob/main/profile/Contributors.md"><tspan fill="#2C6E9F" text-decoration="underline">190 vendors that support OCSF</tspan></a>, or the</text>
+    <text x="834" y="304"><a href="https://tenzir.com/product/integrations/"><tspan fill="#2C6E9F" text-decoration="underline">188 data integrations provided by</tspan></a></text>
+    <text x="834" y="326"><a href="https://tenzir.com/product/integrations/"><tspan fill="#2C6E9F" text-decoration="underline">renowned OCSF integrator, Tenzir</tspan></a></text>
+
+    <circle cx="812" cy="382" r="11" fill="#C8102E"/>
+    <text x="812" y="386" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="378">Huntress does EDR, SIEM and incident management, but</text>
+    <text x="834" y="400">does not support standards (OCSF, OASIS Stix/TAXII)</text>
+
+    <circle cx="812" cy="456" r="11" fill="#C8102E"/>
+    <text x="812" y="460" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="452">Huntress is a managed service and hence finds it in its</text>
+    <text x="834" y="474">interest to maintain a moat for customers, however it is</text>
+    <text x="834" y="496">likely an MSP's staff would use OS Threat</text>
+
+    <circle cx="812" cy="552" r="11" fill="#C8102E"/>
+    <text x="812" y="556" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">5</text>
+    <text x="834" y="548">Huntress is designed for small business without</text>
+    <text x="834" y="570">cybersecurity professionals, whereas OS Threat is designed</text>
+    <text x="834" y="592">to delight cybersecurity professionals who work for</text>
+    <text x="834" y="614">enterprises, two completely different markets</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/huntress/03_OS_Threat_vs_Huntress.md"><tspan fill="#2C6E9F" text-decoration="underline">OS Threat vs Huntress</tspan></a>, December 2026</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">28</text>
+</svg>

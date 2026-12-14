@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">HUNTRESS PORTAL</text>
+  <line x1="48" y1="54" x2="215" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">One dashboard for the managed service</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Endpoints, email, and employees, with a 24/7 SOC.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <text x="48" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#8A8F98">FEATURES</text>
+  <line x1="48" y1="180" x2="740" y2="180" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+    <text x="48" y="204" font-size="15" fill="#1A1A1A">Single dashboard</text>
+    <text x="48" y="220" font-size="12" fill="#8A8F98">Detect and respond from one place</text>
+    <text x="48" y="252" font-size="15" fill="#1A1A1A">24/7 SOC support</text>
+    <text x="48" y="268" font-size="12" fill="#8A8F98">Round-the-clock monitoring and response</text>
+    <text x="48" y="300" font-size="15" fill="#1A1A1A">Actionable incident reports</text>
+    <text x="48" y="316" font-size="12" fill="#8A8F98">Reports with remediation instructions</text>
+    <text x="48" y="348" font-size="15" fill="#1A1A1A">Lightweight agent</text>
+    <text x="48" y="364" font-size="12" fill="#8A8F98">Real-time protection on the endpoint</text>
+    <text x="48" y="396" font-size="15" fill="#1A1A1A">Ransomware canaries</text>
+    <text x="48" y="412" font-size="12" fill="#8A8F98">Early detection of ransomware</text>
+    <text x="48" y="444" font-size="15" fill="#1A1A1A">External recon</text>
+    <text x="48" y="460" font-size="12" fill="#8A8F98">Monitoring of the attack surface</text>
+
+    <text x="400" y="204" font-size="15" fill="#1A1A1A">Microsoft Defender</text>
+    <text x="400" y="220" font-size="12" fill="#8A8F98">Integrated for endpoint protection</text>
+    <text x="400" y="252" font-size="15" fill="#1A1A1A">False-positive filtering</text>
+    <text x="400" y="268" font-size="12" fill="#8A8F98">Meaningful alerts, not the noise</text>
+    <text x="400" y="300" font-size="15" fill="#1A1A1A">Remediation instructions</text>
+    <text x="400" y="316" font-size="12" fill="#8A8F98">Detailed steps after an incident</text>
+    <text x="400" y="348" font-size="15" fill="#1A1A1A">Huntress Hub</text>
+    <text x="400" y="364" font-size="12" fill="#8A8F98">Resources, training, and community</text>
+    <text x="400" y="396" font-size="15" fill="#1A1A1A">Email and employees</text>
+    <text x="400" y="412" font-size="12" fill="#8A8F98">Protection beyond the endpoint</text>
+  </g>
+
+  <text x="48" y="520" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#2C6E9F">NIST CSF CATEGORIES ON THIS PRODUCT</text>
+  <text x="48" y="548" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">This extract does not list NIST CSF categories.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="190" r="11" fill="#C8102E"/>
+    <text x="812" y="194" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="186">One dashboard for endpoints,</text>
+    <text x="834" y="208">email, and employees, with</text>
+    <text x="834" y="230">a lightweight agent.</text>
+
+    <circle cx="812" cy="324" r="11" fill="#C8102E"/>
+    <text x="812" y="328" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="320">Ransomware canaries,</text>
+    <text x="834" y="342">external recon, and</text>
+    <text x="834" y="364">Microsoft Defender.</text>
+
+    <circle cx="812" cy="458" r="11" fill="#C8102E"/>
+    <text x="812" y="462" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="454">Fourteen integrations:</text>
+    <text x="834" y="476">an MSP and Microsoft stack,</text>
+    <text x="834" y="498">plus Slack, Teams, KnowBe4.</text>
+
+    <circle cx="812" cy="592" r="11" fill="#C8102E"/>
+    <text x="812" y="596" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="588">HIPAA and SOC 2.</text>
+    <text x="834" y="610">This extract does not list</text>
+    <text x="834" y="632">NIST CSF categories.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/huntress/03_Huntress_Portal.md"><tspan fill="#2C6E9F" text-decoration="underline">Huntress Portal extract</tspan></a>, December 2026</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">25</text>
+</svg>

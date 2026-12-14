@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  data-pptx-master="editorial_master" data-pptx-master-name="Editorial Paper"
+  data-pptx-layout="category_intro" data-pptx-layout-name="Category introduction">
+  <rect id="master-paper" x="0" y="0" width="1280" height="720" fill="#F4F0E6" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="master-top-rule" x="0" y="0" width="1280" height="6" fill="#B23A2E" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="master-footer-rule" x="64" y="676" width="1152" height="1" fill="#D9D2C5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <text id="master-mark" x="64" y="700" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-layer="master" data-pptx-editable="false">OS THREAT</text>
+  <text id="intro-kicker" x="64" y="36" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">INTRODUCTION</text>
+  <text id="intro-who-head" x="330" y="176" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-layer="layout" data-pptx-editable="false">WHO</text>
+  <text id="intro-use-head" x="626" y="176" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-layer="layout" data-pptx-editable="false">REGULAR USE</text>
+  <text id="intro-stay-head" x="922" y="176" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-layer="layout" data-pptx-editable="false">ALREADY IN USE</text>
+  <rect id="intro-head-rule" x="64" y="186" width="1152" height="1" fill="#D9D2C5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="intro-row-rule-1" x="64" y="218" width="1152" height="1" fill="#D9D2C5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="intro-row-rule-2" x="64" y="252" width="1152" height="1" fill="#D9D2C5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="intro-row-rule-3" x="64" y="286" width="1152" height="1" fill="#D9D2C5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="intro-title-slot" data-pptx-placeholder="title" data-pptx-bounds="64 44 1152 40">
+    <text id="intro-title-carrier" data-pptx-carrier="true" x="64" y="76" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="28">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="intro-standfirst-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="64 92 1152 60">
+    <text id="intro-standfirst-carrier" data-pptx-carrier="true" x="64" y="108" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">{{STANDFIRST}}</text>
+  </g>
+  <g id="intro-item-1-id" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="64 186 70 24">
+    <text id="intro-item-1-id-carrier" data-pptx-carrier="true" x="64" y="208" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">{{ITEM_1_ID}}</text>
+  </g>
+  <g id="intro-item-1-name" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="132 190 190 22">
+    <text id="intro-item-1-name-carrier" data-pptx-carrier="true" x="132" y="208" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">{{ITEM_1_NAME}}</text>
+  </g>
+  <g id="intro-item-1-who" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="330 190 286 22">
+    <text id="intro-item-1-who-carrier" data-pptx-carrier="true" x="330" y="208" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">{{ITEM_1_WHO}}</text>
+  </g>
+  <g id="intro-item-1-use" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="626 190 286 22">
+    <text id="intro-item-1-use-carrier" data-pptx-carrier="true" x="626" y="208" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">{{ITEM_1_USE}}</text>
+  </g>
+  <g id="intro-item-1-stay" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="922 190 294 22">
+    <text id="intro-item-1-stay-carrier" data-pptx-carrier="true" x="922" y="208" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">{{ITEM_1_STAY}}</text>
+  </g>
+  <g id="intro-page-num-slot" data-pptx-placeholder="slide-number" data-pptx-idx="7" data-pptx-bounds="1160 684 56 22">
+    <text id="intro-page-num-carrier" data-pptx-carrier="true" x="1160" y="700" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12">{{PAGE_NUM}}</text>
+  </g>
+</svg>

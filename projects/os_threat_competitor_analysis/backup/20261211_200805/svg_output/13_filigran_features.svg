@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">OS THREAT VS FILIGRAN</text>
+  <line x1="48" y1="54" x2="230" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Inside the shared categories, the jobs differ</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Shared categories still hide different jobs.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <text x="48" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.4" fill="#8A8F98">JOB</text>
+  <text x="430" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.4" fill="#2C6E9F">OS THREAT</text>
+  <text x="580" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.4" fill="#8A8F98">FILIGRAN</text>
+  <line x1="48" y1="182" x2="740" y2="182" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <text x="48" y="214">Incident dialects, four iframes</text>
+    <text x="430" y="214" fill="#2C6E9F">Listed</text>
+    <text x="580" y="214" fill="#8A8F98">Not this object</text>
+    <line x1="48" y1="228" x2="740" y2="228" stroke="#8A8F98" stroke-width="0.4"/>
+
+    <text x="48" y="258">OSINT context graph</text>
+    <text x="430" y="258" fill="#2C6E9F">Listed</text>
+    <text x="580" y="258" fill="#8A8F98">Not listed</text>
+    <line x1="48" y1="272" x2="740" y2="272" stroke="#8A8F98" stroke-width="0.4"/>
+
+    <text x="48" y="302">OCSF alert console</text>
+    <text x="430" y="302" fill="#2C6E9F">Listed</text>
+    <text x="580" y="302" fill="#8A8F98">Not listed</text>
+    <line x1="48" y1="316" x2="740" y2="316" stroke="#8A8F98" stroke-width="0.4"/>
+
+    <text x="48" y="346">CACAO playbooks</text>
+    <text x="430" y="346" fill="#2C6E9F">Listed</text>
+    <text x="580" y="346" fill="#8A8F98">Not listed</text>
+    <line x1="48" y1="360" x2="740" y2="360" stroke="#8A8F98" stroke-width="0.4"/>
+
+    <text x="48" y="390">Malware bench</text>
+    <text x="430" y="390" fill="#2C6E9F">Listed</text>
+    <text x="580" y="390" fill="#8A8F98">Not listed</text>
+    <line x1="48" y1="404" x2="740" y2="404" stroke="#8A8F98" stroke-width="0.4"/>
+  </g>
+
+  <text x="48" y="448" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">OpenCTI ingests feeds into a STIX graph.</text>
+  <text x="48" y="476" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">OpenBAS emulates attacks. It lists Caldera.</text>
+  <text x="48" y="504" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">Neither runs the CLI and OSINT workbench.</text>
+  <text x="48" y="540" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">OpenERM does not extend the union past ID.RA.</text>
+  <text x="48" y="576" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">These rows are not extra NIST names.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="196" r="11" fill="#C8102E"/>
+    <text x="812" y="200" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="192">Same category, other</text>
+    <text x="834" y="214">object. RS.AN, RS.CO,</text>
+    <text x="834" y="236">and RS.MA are shared.</text>
+
+    <circle cx="812" cy="310" r="11" fill="#C8102E"/>
+    <text x="812" y="314" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="306">Alerts, CACAO, and the</text>
+    <text x="834" y="328">malware bench sit inside</text>
+    <text x="834" y="350">categories Filigran has.</text>
+
+    <circle cx="812" cy="424" r="11" fill="#C8102E"/>
+    <text x="812" y="428" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="420">The bench is capa,</text>
+    <text x="834" y="442">CAPE v2, Ghidra, and</text>
+    <text x="834" y="464">the MBC navigator.</text>
+
+    <circle cx="812" cy="538" r="11" fill="#C8102E"/>
+    <text x="812" y="542" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="534">OpenBAS is Caldera-class.</text>
+    <text x="834" y="556">It is not the OSINT row.</text>
+    <text x="834" y="578">OS-Scan is.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: OS Threat vs Filigran, feature table</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">13</text>
+</svg>

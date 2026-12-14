@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  data-pptx-master="editorial_master" data-pptx-master-name="Editorial Paper"
+  data-pptx-layout="scoring_levels" data-pptx-layout-name="Scoring levels">
+  <rect id="master-paper" x="0" y="0" width="1280" height="720" fill="#F4F0E6" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="master-top-rule" x="0" y="0" width="1280" height="6" fill="#B23A2E" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="master-footer-rule" x="64" y="676" width="1152" height="1" fill="#D9D2C5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <text id="master-mark" x="64" y="700" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-layer="master" data-pptx-editable="false">OS THREAT</text>
+  <text x="64" y="48" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="13">SCORING</text>
+  <text x="64" y="92" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="32">Anecdotal Scoring Levels</text>
+  <text x="64" y="132" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="16">Six levels. Each step is 20 percentage points. Level 0 is not considered: those personas will not find OS Threat useful.</text>
+  <text x="152" y="186" text-anchor="middle" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12">NOT CONSIDERED</text>
+  <text x="268" y="186" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12">IN THE USE CASES</text>
+  <rect x="64" y="204" width="176" height="400" fill="#E4C5C9" stroke="#D4B0B6" stroke-width="1"/>
+  <rect x="268" y="204" width="176" height="400" fill="#D6E5F0" stroke="#C2D4E2" stroke-width="1"/>
+  <rect x="460" y="204" width="176" height="400" fill="#B7D1E2" stroke="#A3C0D2" stroke-width="1"/>
+  <rect x="652" y="204" width="176" height="400" fill="#8FB4C8" stroke="#7CA6BC" stroke-width="1"/>
+  <rect x="844" y="204" width="176" height="400" fill="#547898" stroke="#4A6C88" stroke-width="1"/>
+  <rect x="1036" y="204" width="176" height="400" fill="#3E6078" stroke="#35566C" stroke-width="1"/>
+  <text x="152" y="268" text-anchor="middle" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Level 0</text>
+  <text x="152" y="348" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="52">0%</text>
+  <text x="152" y="400" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="16">Not Useful</text>
+  <text x="152" y="432" text-anchor="middle" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Not</text>
+  <text x="152" y="452" text-anchor="middle" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Considered</text>
+  <text x="356" y="268" text-anchor="middle" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Level 1</text>
+  <text x="356" y="348" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="52">20%</text>
+  <text x="356" y="400" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="16">Rarely useful</text>
+  <text x="356" y="432" text-anchor="middle" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Driven by</text>
+  <text x="356" y="452" text-anchor="middle" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Influencers</text>
+  <text x="548" y="268" text-anchor="middle" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Level 2</text>
+  <text x="548" y="348" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="52">40%</text>
+  <text x="548" y="400" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="16">Occasionally</text>
+  <text x="548" y="422" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="16">useful</text>
+  <text x="548" y="454" text-anchor="middle" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Driven by</text>
+  <text x="548" y="474" text-anchor="middle" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Influencers</text>
+  <text x="740" y="268" text-anchor="middle" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Level 3</text>
+  <text x="740" y="348" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="52">60%</text>
+  <text x="740" y="400" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="16">Pretty useful</text>
+  <text x="740" y="432" text-anchor="middle" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Driven by</text>
+  <text x="740" y="452" text-anchor="middle" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Influencers</text>
+  <text x="932" y="268" text-anchor="middle" fill="#F4F0E6" font-family="Calibri, Arial, sans-serif" font-size="14">Level 4</text>
+  <text x="932" y="348" text-anchor="middle" fill="#F4F0E6" font-family="Georgia, Times New Roman, serif" font-size="52">80%</text>
+  <text x="932" y="400" text-anchor="middle" fill="#F4F0E6" font-family="Georgia, Times New Roman, serif" font-size="16">Super useful</text>
+  <text x="932" y="432" text-anchor="middle" fill="#F4F0E6" font-family="Calibri, Arial, sans-serif" font-size="14">Influencers</text>
+  <text x="1124" y="268" text-anchor="middle" fill="#F4F0E6" font-family="Calibri, Arial, sans-serif" font-size="14">Level 5</text>
+  <text x="1124" y="348" text-anchor="middle" fill="#F4F0E6" font-family="Georgia, Times New Roman, serif" font-size="52">100%</text>
+  <text x="1124" y="400" text-anchor="middle" fill="#F4F0E6" font-family="Georgia, Times New Roman, serif" font-size="16">Part of the</text>
+  <text x="1124" y="422" text-anchor="middle" fill="#F4F0E6" font-family="Georgia, Times New Roman, serif" font-size="16">process</text>
+  <text x="1124" y="454" text-anchor="middle" fill="#F4F0E6" font-family="Calibri, Arial, sans-serif" font-size="14">The enterprise</text>
+  <text x="64" y="630" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="15">Level 0 stays out of the drafts, the ranks, and the averages. A darker blue is a larger share.<tspan x="64" dy="22">Percentages and use cases based on anecdotal discussions with Dr Paolo di Prodi</tspan></text>
+  <text id="page-num" x="1160" y="700" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12">4</text>
+</svg>

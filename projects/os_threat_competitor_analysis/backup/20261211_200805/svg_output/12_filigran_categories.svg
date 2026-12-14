@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">OS THREAT VS FILIGRAN</text>
+  <line x1="48" y1="54" x2="230" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Eight categories, against Filigran's nine</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Seven names in common. The extras are not the same extra.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <text x="48" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#2C6E9F">SHARED, SEVEN</text>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <rect x="48" y="186" width="88" height="32" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.2"/>
+    <text x="92" y="208" text-anchor="middle">DE.AE</text>
+    <rect x="146" y="186" width="88" height="32" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.2"/>
+    <text x="190" y="208" text-anchor="middle">DE.CM</text>
+    <rect x="244" y="186" width="88" height="32" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.2"/>
+    <text x="288" y="208" text-anchor="middle">ID.RA</text>
+    <rect x="342" y="186" width="88" height="32" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.2"/>
+    <text x="386" y="208" text-anchor="middle">RS.AN</text>
+    <rect x="440" y="186" width="88" height="32" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.2"/>
+    <text x="484" y="208" text-anchor="middle">RS.CO</text>
+    <rect x="538" y="186" width="88" height="32" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.2"/>
+    <text x="582" y="208" text-anchor="middle">RS.MA</text>
+    <rect x="636" y="186" width="88" height="32" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.2"/>
+    <text x="680" y="208" text-anchor="middle">RS.MI</text>
+  </g>
+
+  <text x="48" y="268" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#E8A33D">OS THREAT ONLY</text>
+  <rect x="48" y="282" width="120" height="40" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.6"/>
+  <text x="108" y="308" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">ID.AM</text>
+  <text x="184" y="308" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">Asset discovery, from OS-Scan.</text>
+
+  <text x="48" y="368" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#E8A33D">FILIGRAN ONLY</text>
+  <rect x="48" y="382" width="120" height="40" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.6"/>
+  <text x="108" y="408" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">ID.IM</text>
+  <rect x="180" y="382" width="120" height="40" fill="#FFFFFF" stroke="#E8A33D" stroke-width="1.6"/>
+  <text x="240" y="408" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">PR.AT</text>
+  <text x="316" y="408" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">OpenBAS training loop.</text>
+
+  <text x="48" y="480" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">8 against 9 is not "the same eight, plus one."</text>
+  <text x="48" y="508" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">ID.AM is exchanged against ID.IM and PR.AT.</text>
+  <text x="48" y="536" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">The net is one extra name, on Filigran's side.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="196" r="11" fill="#C8102E"/>
+    <text x="812" y="200" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="192">OpenBAS carries both</text>
+    <text x="834" y="214">amber names. The text</text>
+    <text x="834" y="236">is exercise and skill.</text>
+
+    <circle cx="812" cy="310" r="11" fill="#C8102E"/>
+    <text x="812" y="314" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="306">OpenCTI is also tagged</text>
+    <text x="834" y="328">ID.IM, without a</text>
+    <text x="834" y="350">training description.</text>
+
+    <circle cx="812" cy="424" r="11" fill="#C8102E"/>
+    <text x="812" y="428" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="420">None of OpenCTI,</text>
+    <text x="834" y="442">OpenBAS, or OpenERM</text>
+    <text x="834" y="464">lists ID.AM.</text>
+
+    <circle cx="812" cy="538" r="11" fill="#C8102E"/>
+    <text x="812" y="542" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="534">Against any one</text>
+    <text x="834" y="556">Filigran product, eight</text>
+    <text x="834" y="578">is the larger count.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: OS Threat vs Filigran, category tables</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">12</text>
+</svg>

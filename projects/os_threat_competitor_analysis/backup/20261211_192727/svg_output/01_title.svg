@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="72" y="150" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.6" fill="#C8102E">COMPETITIVE BRIEFING</text>
+  <line x1="72" y1="162" x2="268" y2="162" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="72" y="228" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">OS Threat vs Competitors</text>
+  <text x="72" y="268" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">NIST categories, listed or not listed, plus the features that grid does not count.</text>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1A1A1A">
+    <circle cx="88" cy="360" r="12" fill="#C8102E"/>
+    <text x="88" y="364" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="116" y="354" font-size="15">Category level only. A name is listed, or it is not.</text>
+    <text x="116" y="376" font-size="15" fill="#8A8F98">No 0-5 score. A missing extract section is "not listed."</text>
+
+    <circle cx="88" cy="448" r="12" fill="#C8102E"/>
+    <text x="88" y="452" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="116" y="442" font-size="15">One home per claim, so the company union does not triple-count.</text>
+    <text x="116" y="464" font-size="15" fill="#8A8F98">Dialects, the scan graph, alerts, and runtimes stay apart.</text>
+
+    <circle cx="88" cy="536" r="12" fill="#C8102E"/>
+    <text x="88" y="540" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="116" y="530" font-size="15">The object is the month-12 launch, treated as complete.</text>
+    <text x="116" y="552" font-size="15" fill="#8A8F98">This is not a drawing of today's prototype.</text>
+  </g>
+
+  <line x1="72" y1="620" x2="1208" y2="620" stroke="#8A8F98" stroke-width="0.6"/>
+  <text x="72" y="652" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: OS Threat seed profiles and CyberExchange extracts, December 2026</text>
+  <text x="1180" y="652" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">01</text>
+</svg>

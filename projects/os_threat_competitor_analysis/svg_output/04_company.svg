@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">OS THREAT</text>
+  <line x1="48" y1="54" x2="128" y2="54" stroke="#C8102E" stroke-width="1.6" />
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A" id="_edit_3">3 x Native Apps, 9 x 3rd-Party Apps, 5 x 3rd-Party iFrames in one Platform</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98" id="_edit_4">Agent native, knowledge graph driven. Installable on Mac, Linux and Windows. Encrypted, secure cloud on AWS or GCP, or encrypted, secure local cluster.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6" />
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1A1A1A">
+    <g>
+      <text x="48" y="178" font-family="Georgia, Times New Roman, serif" font-size="16">OS-Triage</text>
+      <text x="180" y="178" font-size="15">Next-level Stix Incident mgmt and national/community reporting</text>
+      <text x="180" y="200" font-size="12" letter-spacing="1.1" fill="#2C6E9F">DE.AE   RS.AN   RS.CO   RS.MA</text>
+      <line x1="48" y1="216" x2="740" y2="216" stroke="#8A8F98" stroke-width="0.5" />
+    </g>
+    <g>
+      <text x="48" y="252" font-family="Georgia, Times New Roman, serif" font-size="16">OS-Scan</text>
+      <text x="180" y="252" font-size="15" id="_edit_14">Scanning Workflow DSL, Sequences CLI Apps,</text>
+      <text x="180" y="274" font-size="15">OSINT APIs and CALDERA outputting a single semantic ontology</text>
+      <text x="180" y="296" font-size="12" letter-spacing="1.1" fill="#2C6E9F">ID.AM   DE.CM   ID.RA   DE.AE</text>
+      <line x1="48" y1="312" x2="740" y2="312" stroke="#8A8F98" stroke-width="0.5" />
+    </g>
+    <g>
+      <text x="48" y="348" font-family="Georgia, Times New Roman, serif" font-size="16">OS-Alert</text>
+      <text x="180" y="348" font-size="15">OCSF Alerts, queried in from the SIEM, that start the job</text>
+      <text x="180" y="370" font-size="12" letter-spacing="1.1" fill="#2C6E9F">DE.AE</text>
+      <line x1="48" y1="386" x2="740" y2="386" stroke="#8A8F98" stroke-width="0.5" />
+    </g>
+    <g>
+      <text x="48" y="414" font-family="Georgia, Times New Roman, serif" font-size="16">Platform</text>
+      <text x="180" y="414" font-size="15">Low-code, API-driven platform integrating native apps,</text>
+      <text x="180" y="436" font-size="15">and 3rd party apps in one installable runtime</text>
+      <text x="180" y="462" font-size="12" letter-spacing="1.1" fill="#2C6E9F">DE.AE   DE.CM   ID.RA   RS.MA   RS.MI</text>
+      <line x1="48" y1="478" x2="740" y2="478" stroke="#8A8F98" stroke-width="0.5" />
+    </g>
+  </g>
+
+  <line x1="390" y1="490" x2="390" y2="510" stroke="#2C6E9F" stroke-width="1.2" marker-end="url(#arrowBlue)" />
+  <rect x="48" y="518" width="692" height="72" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.4" />
+  <text x="68" y="548" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#2C6E9F">NIST CSF CATEGORIES AGGREGATED IN THIS COMPANY</text>
+  <text x="68" y="572" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">DE.AE  DE.CM  ID.AM  ID.RA  RS.AN  RS.CO  RS.MA  RS.MI</text>
+
+  <defs>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#2C6E9F" stroke-width="1.2" />
+    </marker>
+  </defs>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6" />
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="190" r="11" fill="#C8102E" />
+    <text x="812" y="194" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="186">OS Threat Pty Ltd.</text>
+    <text x="834" y="208">Sydney. Five staff.</text>
+    <text x="834" y="230">Pre-funding.</text>
+
+    <circle cx="812" cy="286" r="11" fill="#C8102E" />
+    <text x="812" y="290" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="282">Open source, no cost,</text>
+    <text x="834" y="304">Low-cost, cloud/cluster</text>
+    <text x="834" y="326">for encrypted data storage</text>
+
+    <circle cx="812" cy="382" r="11" fill="#C8102E" />
+    <text x="812" y="386" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="378">OS Threat can query and ingest</text>
+    <text x="834" y="400">SIEM data from any of the</text>
+    <text x="834" y="422"><a href="https://github.com/ocsf/.github/blob/main/profile/Contributors.md"><tspan fill="#2C6E9F" text-decoration="underline">190 vendors who support OCSF</tspan></a>,</text>
+    <text x="834" y="444">or <a href="https://tenzir.com/product/integrations/"><tspan fill="#2C6E9F" text-decoration="underline">the 188 Tenzir integrations</tspan></a></text>
+
+    <circle cx="812" cy="500" r="11" fill="#C8102E" />
+    <text x="812" y="504" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="496">Eight NIST categories</text>
+    <text x="834" y="518">in the company OS Threat</text>
+    <text x="834" y="540">ID.IM is not one of them.</text>
+
+    <circle cx="812" cy="596" r="11" fill="#C8102E" />
+    <text x="812" y="600" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">5</text>
+    <text x="834" y="592">Not claimed here:</text>
+    <text x="834" y="614">ID.IM, PR.AT, and</text>
+    <text x="834" y="636">software-update protection.</text>
+  </g>
+
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/os_threat_profile/OS-Threat-Pty-Ltd.md"><tspan fill="#2C6E9F" text-decoration="underline">OS Threat company profile</tspan></a>, December 2026</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">04</text>
+</svg>

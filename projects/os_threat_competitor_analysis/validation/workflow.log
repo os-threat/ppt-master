@@ -1,0 +1,1914 @@
+
+=== 2026-12-11T02:23:57.080Z NOTE id=f3eea5bcbb84 ===
+Project initialized: profile=default; canvas=ppt169; path=C:\projects\ppt-master\projects\os_threat_market_&_use_cases_ppt169_20261211
+
+=== 2026-12-11T02:24:37.482Z NOTE id=782f36c07bf8 ===
+Directory renamed to projects/os_threat_market_&_use_cases. Visual style locked to library science-editorial (Scientific American), same as os_threat_ppt169_20260821. sources/.seed created for markdown instructions. Generation has not started.
+
+=== 2026-12-11T05:26:26.530Z PYTHON run=f8db5037f53b ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\Python311\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\source_to_md.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases\\sources\\.seed\\Why OS-Threat Incident Management is Next Level v9.pptx", "-o", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases\\analysis\\os_triage_incident_management.md"]
+stderr:
+  [>>] ppt_to_md.py C:\projects\ppt-master\projects\os_threat_market_&_use_cases\sources\.seed\Why OS-Threat Incident Management is Next Level v9.pptx -o C:\projects\ppt-master\projects\os_threat_market_&_use_cases\analysis\os_triage_incident_management.md
+
+=== 2026-12-11T05:26:26.908Z PYTHON run=fc9fcc18d957 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\Python311\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\source_to_md\\ppt_to_md.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases\\sources\\.seed\\Why OS-Threat Incident Management is Next Level v9.pptx", "-o", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases\\analysis\\os_triage_incident_management.md"]
+stderr:
+  Traceback (most recent call last):
+    File "C:\projects\ppt-master\skills\ppt-master\scripts\source_to_md\ppt_to_md.py", line 53, in <module>
+      from pptx import Presentation
+  ModuleNotFoundError: No module named 'pptx'
+=== 2026-12-11T05:26:27.147Z END run=fc9fcc18d957 elapsed_ms=235 output_lines=4 retained=4 omitted=0 ===
+  Traceback (most recent call last):
+    File "C:\projects\ppt-master\skills\ppt-master\scripts\source_to_md\ppt_to_md.py", line 53, in <module>
+      from pptx import Presentation
+  ModuleNotFoundError: No module named 'pptx'
+=== 2026-12-11T05:26:27.170Z END run=f8db5037f53b elapsed_ms=641 output_lines=5 retained=5 omitted=0 ===
+
+=== 2026-12-11T05:26:38.160Z PYTHON run=9d9cbf7d5923 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\source_to_md.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases\\sources\\.seed\\Why OS-Threat Incident Management is Next Level v9.pptx", "-o", "C:\\projects\\ppt-master\\projects\\os_threat_market_"]
+stderr:
+  [>>] ppt_to_md.py C:\projects\ppt-master\projects\os_threat_market_&_use_cases\sources\.seed\Why OS-Threat Incident Management is Next Level v9.pptx -o C:\projects\ppt-master\projects\os_threat_market_
+
+=== 2026-12-11T05:26:38.476Z PYTHON run=622728398c4c ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\source_to_md\\ppt_to_md.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases\\sources\\.seed\\Why OS-Threat Incident Management is Next Level v9.pptx", "-o", "C:\\projects\\ppt-master\\projects\\os_threat_market_"]
+stdout:
+  [OK] Saved Markdown to: C:\projects\ppt-master\projects\os_threat_market_
+=== 2026-12-11T05:26:39.476Z END run=622728398c4c elapsed_ms=1000 output_lines=6 retained=1 omitted=5 ===
+  [INFO] Converting PowerPoint Presentation: Why OS-Threat Incident Management is Next Level v9.pptx
+  [OK] Saved Markdown to: C:\projects\ppt-master\projects\os_threat_market_
+     Wrote conversion profile -> C:\projects\ppt-master\projects\os_threat_market_.conversion_profile.json
+     Extracted 18 image file(s) -> C:\projects\ppt-master\projects\os_threat_market__files
+     Deduplicated 80 image reference(s) into 18 asset file(s)
+     Wrote image manifest -> C:\projects\ppt-master\projects\os_threat_market__files\image_manifest.json
+=== 2026-12-11T05:26:39.520Z END run=9d9cbf7d5923 elapsed_ms=1360 output_lines=8 retained=7 omitted=1 ===
+
+=== 2026-12-11T08:20:30.739Z PYTHON run=8b57b7baa1f3 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\project_manager.py", "validate", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [WARN]
+  [OK] Project structure is valid, with warnings.
+=== 2026-12-11T08:20:31.840Z END run=8b57b7baa1f3 elapsed_ms=1108 output_lines=6 retained=2 omitted=4 ===
+
+=== 2026-12-11T08:21:01.500Z PYTHON run=000c84eed8ea ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_editor\\server.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--live", "--daemon"]
+stderr:
+  [19:21:16] [ERROR] svg_editor: live preview did not become ready at http://127.0.0.1:6060/api/health within 15s (last error: health response belongs to another service or project)
+  [19:21:16] [ERROR] svg_editor: live preview failed to become reachable: http://127.0.0.1:6060 (log: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\live_preview\server.log)
+=== 2026-12-11T08:21:16.760Z END run=000c84eed8ea elapsed_ms=15266 output_lines=2 retained=2 omitted=0 ===
+
+=== 2026-12-11T08:22:00.278Z PYTHON run=9a9a0fe133ac ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_editor\\server.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--live", "--port", "6060"]
+stderr:
+  [19:22:00] [INFO] svg_editor: running at http://127.0.0.1:6060 (live preview (auto-startup))
+  [19:22:00] [INFO] svg_editor: project: C:\projects\ppt-master\projects\os_threat_market_&_use_cases
+  [19:22:00] [INFO] svg_editor: svg_output: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\svg_output (0 slides)
+  [19:22:00] [INFO] svg_editor: idle timeout: 7200s (0 = disabled)
+  [19:22:00] [INFO] svg_editor: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+   * Running on http://127.0.0.1:6060
+  [19:22:00] [INFO] svg_editor: [33mPress CTRL+C to quit[0m
+  [19:22:01] [INFO] svg_editor: 127.0.0.1 - - [11/Dec/2026 19:22:01] "GET / HTTP/1.1" 200 -
+  [19:22:43] [WARNING] svg_editor: slide parse failed: 01_title.svg: not well-formed (invalid token): line 12, column 60
+  [19:22:43] [WARNING] svg_editor: slide parse failed: 01_title.svg: not well-formed (invalid token): line 12, column 60
+  [19:22:45] [WARNING] svg_editor: slide parse failed: 01_title.svg: not well-formed (invalid token): line 12, column 60
+  [19:22:47] [WARNING] svg_editor: slide parse failed: 01_title.svg: not well-formed (invalid token): line 12, column 60
+
+=== 2026-12-11T08:26:01.363Z PYTHON run=1bf320dc97c9 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [ERROR] 01_title.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 12, column 60 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [WARN] 02_company.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+     [WARN] Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=296.0..318.0, 2 lines; <g> x=834.0, y=396.0..418.0, 2 lines; <g> x=834.0, y=506.0..550.0, 3 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+     [WARN] Top-level visible <g> #7 has no id; object-level animation config cannot reference it
+     [WARN] Top-level visible <g> #13 has no id; object-level animation config cannot reference it
+     [WARN] 12 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+     [WARN] page SVG is missing root data-pptx-page-role
+  [ERROR] 03_os_triage.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 61, column 33 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [WARN] 04_os_scan.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+     [WARN] Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=192.0..236.0, 3 lines; <g> x=834.0, y=296.0..340.0, 3 lines; <g> x=834.0, y=400.0..444.0, 3 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [ERROR] 06_platform.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 44, column 33 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [WARN] 07_opencti.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=214.0..236.0, 2 lines; <g> x=834.0, y=306.0..328.0, 2 lines; <g> x=834.0, y=420.0..442.0, 2 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [ERROR] 09_opener.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 32, column 34 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [WARN] 10_asp.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+     [WARN] Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=192.0..214.0, 2 lines; <g> x=834.0, y=306.0..350.0, 3 lines; <g> x=834.0, y=420.0..464.0, 3 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [ERROR] 11_maltego.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 50, column 37 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [ERROR] 12_filigran_categories.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 5, column 132 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [WARN] 13_filigran_features.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+     [WARN] Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=192.0..236.0, 3 lines; <g> x=834.0, y=306.0..350.0, 3 lines; <g> x=834.0, y=420.0..464.0, 3 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [ERROR] 16_conclusions.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 11, column 74 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 9 (56%)
+    [ERROR] With errors: 7 (43%)
+  Provenance categories:
+    blocking: 7          hard findings; gate also requires exit 0
+    introduced: 52       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 9 | text: 305 | images: 0 | icons: 0
+    Geometry: SVG elements 123 | native presets 0 | page-frame elements 0 | marker uses 11
+    Native objects: charts 0 | tables 0 | formulas 0
+    Presets: (none)
+  Issue categories:
+    XML well-formedness: 7
+=== 2026-12-11T08:26:03.723Z END run=1bf320dc97c9 elapsed_ms=2358 output_lines=122 retained=55 omitted=67 ===
+
+=== 2026-12-11T08:26:43.505Z PYTHON run=d114cb0128ea ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 89       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 504 | images: 0 | icons: 0
+    Geometry: SVG elements 197 | native presets 0 | page-frame elements 0 | marker uses 13
+=== 2026-12-11T08:26:45.790Z END run=d114cb0128ea elapsed_ms=2297 output_lines=157 retained=17 omitted=140 ===
+
+=== 2026-12-11T08:26:59.167Z PYTHON run=c0b7646495de ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T08:26:59.975Z END run=c0b7646495de elapsed_ms=796 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T08:27:14.788Z PYTHON run=70e5c37dc301 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 89       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 504 | images: 0 | icons: 0
+    Geometry: SVG elements 197 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T08:27:17.362Z END run=70e5c37dc301 elapsed_ms=2578 output_lines=158 retained=18 omitted=140 ===
+
+=== 2026-12-11T08:27:25.828Z PYTHON run=920cc3027e55 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes"]
+stdout:
+  [Done] Saved: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_192727.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=16 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=89
+    [PPTX] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_192727.pptx
+    [REPORT] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\os_threat_market_&_use_cases_20261211_192727.report.json
+=== 2026-12-11T08:27:29.502Z END run=920cc3027e55 elapsed_ms=3672 output_lines=55 retained=5 omitted=50 ===
+
+=== 2026-12-11T09:06:02.919Z PYTHON run=2e82ea117c71 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\check_annotations.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+=== 2026-12-11T09:06:02.940Z END run=2e82ea117c71 elapsed_ms=15 output_lines=21 retained=0 omitted=21 ===
+
+=== 2026-12-11T09:07:44.974Z PYTHON run=80b4824efc9b ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 89       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 505 | images: 0 | icons: 0
+    Geometry: SVG elements 197 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T09:07:47.263Z END run=80b4824efc9b elapsed_ms=2297 output_lines=158 retained=18 omitted=140 ===
+
+=== 2026-12-11T09:07:55.942Z PYTHON run=2859db431623 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T09:07:56.598Z END run=2859db431623 elapsed_ms=656 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T09:08:04.139Z PYTHON run=413811f5cc89 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes"]
+stdout:
+  [Done] Saved: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_200805.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=16 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=89
+    [PPTX] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_200805.pptx
+    [REPORT] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\os_threat_market_&_use_cases_20261211_200805.report.json
+=== 2026-12-11T09:08:06.979Z END run=413811f5cc89 elapsed_ms=2843 output_lines=55 retained=5 omitted=50 ===
+
+=== 2026-12-11T09:19:58.526Z PYTHON run=34923f84f936 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 89       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 507 | images: 0 | icons: 0
+    Geometry: SVG elements 198 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T09:20:00.887Z END run=34923f84f936 elapsed_ms=2359 output_lines=158 retained=18 omitted=140 ===
+
+=== 2026-12-11T09:20:08.332Z PYTHON run=d3c9439546e6 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T09:20:08.918Z END run=d3c9439546e6 elapsed_ms=594 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T09:20:16.487Z PYTHON run=c0d3aed90f4c ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes"]
+stdout:
+  [Done] Saved: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_202018.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=16 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=89
+    [PPTX] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_202018.pptx
+    [REPORT] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\os_threat_market_&_use_cases_20261211_202018.report.json
+=== 2026-12-11T09:20:19.450Z END run=c0d3aed90f4c elapsed_ms=2967 output_lines=55 retained=5 omitted=50 ===
+
+=== 2026-12-11T09:21:17.733Z PYTHON run=0902a0463b45 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 510 | images: 0 | icons: 0
+    Geometry: SVG elements 200 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T09:21:19.507Z END run=0902a0463b45 elapsed_ms=1765 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-11T09:21:28.598Z PYTHON run=4bad2b9de059 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T09:21:29.192Z END run=4bad2b9de059 elapsed_ms=594 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T09:21:38.415Z PYTHON run=6b867c41d81c ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes"]
+stdout:
+  [Done] Saved: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_202140.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=16 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=90
+    [PPTX] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_202140.pptx
+    [REPORT] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\os_threat_market_&_use_cases_20261211_202140.report.json
+=== 2026-12-11T09:21:41.173Z END run=6b867c41d81c elapsed_ms=2766 output_lines=55 retained=5 omitted=50 ===
+
+=== 2026-12-11T09:22:39.154Z PYTHON run=f8f3ec8e7ef5 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 511 | images: 0 | icons: 0
+    Geometry: SVG elements 200 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T09:22:40.838Z END run=f8f3ec8e7ef5 elapsed_ms=1687 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-11T09:22:48.228Z PYTHON run=381fe5220d13 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T09:22:48.765Z END run=381fe5220d13 elapsed_ms=530 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T09:22:55.990Z PYTHON run=90662de01dd6 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes"]
+stdout:
+  [Done] Saved: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_202257.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=16 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=90
+    [PPTX] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_202257.pptx
+    [REPORT] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\os_threat_market_&_use_cases_20261211_202257.report.json
+=== 2026-12-11T09:22:58.376Z END run=90662de01dd6 elapsed_ms=2390 output_lines=55 retained=5 omitted=50 ===
+
+=== 2026-12-11T09:27:27.390Z PYTHON run=a33ca6985471 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 516 | images: 0 | icons: 0
+    Geometry: SVG elements 200 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T09:27:29.130Z END run=a33ca6985471 elapsed_ms=1734 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-11T09:27:36.740Z PYTHON run=6dd67a249c5c ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T09:27:37.304Z END run=6dd67a249c5c elapsed_ms=562 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T09:27:44.850Z PYTHON run=972e225e84a9 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes"]
+stdout:
+  [Done] Saved: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_202746.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=16 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=90
+    [PPTX] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_202746.pptx
+    [REPORT] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\os_threat_market_&_use_cases_20261211_202746.report.json
+=== 2026-12-11T09:27:47.580Z END run=972e225e84a9 elapsed_ms=2733 output_lines=55 retained=5 omitted=50 ===
+
+=== 2026-12-11T09:37:25.329Z PYTHON run=8119f5f167f0 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 518 | images: 0 | icons: 0
+    Geometry: SVG elements 200 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T09:37:27.878Z END run=8119f5f167f0 elapsed_ms=2547 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-11T09:37:40.441Z PYTHON run=2196bc1ba2c6 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T09:37:41.470Z END run=2196bc1ba2c6 elapsed_ms=1030 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T09:37:51.842Z PYTHON run=f95b2283a2c0 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes"]
+stdout:
+  [Done] Saved: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_203753.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=16 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=90
+    [PPTX] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_203753.pptx
+    [REPORT] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\os_threat_market_&_use_cases_20261211_203753.report.json
+=== 2026-12-11T09:37:55.386Z END run=f95b2283a2c0 elapsed_ms=3546 output_lines=55 retained=5 omitted=50 ===
+
+=== 2026-12-11T09:40:33.570Z PYTHON run=ae7c2d5b01c2 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 518 | images: 0 | icons: 0
+    Geometry: SVG elements 200 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T09:40:35.956Z END run=ae7c2d5b01c2 elapsed_ms=2389 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-11T09:40:46.334Z PYTHON run=399b1dca6177 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T09:40:47.088Z END run=399b1dca6177 elapsed_ms=766 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T09:40:56.229Z PYTHON run=e83e8c4b7ce0 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes"]
+stdout:
+  [Done] Saved: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_204057.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=16 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=90
+    [PPTX] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_204057.pptx
+    [REPORT] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\os_threat_market_&_use_cases_20261211_204057.report.json
+=== 2026-12-11T09:40:59.022Z END run=e83e8c4b7ce0 elapsed_ms=2780 output_lines=55 retained=5 omitted=50 ===
+
+=== 2026-12-11T09:54:45.310Z PYTHON run=5b21b7d24667 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\check_annotations.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+=== 2026-12-11T09:54:45.325Z END run=5b21b7d24667 elapsed_ms=14 output_lines=8 retained=0 omitted=8 ===
+
+=== 2026-12-11T09:56:32.697Z PYTHON run=d4b7bce675a1 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 519 | images: 0 | icons: 0
+    Geometry: SVG elements 200 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T09:56:34.374Z END run=d4b7bce675a1 elapsed_ms=1672 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-11T09:56:48.880Z PYTHON run=05e089630349 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T09:56:49.470Z END run=05e089630349 elapsed_ms=593 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T09:57:03.021Z PYTHON run=6c86f4b98efa ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes"]
+stdout:
+  [Done] Saved: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_205704.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=16 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=90
+    [PPTX] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_205704.pptx
+    [REPORT] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\os_threat_market_&_use_cases_20261211_205704.report.json
+=== 2026-12-11T09:57:05.726Z END run=6c86f4b98efa elapsed_ms=2719 output_lines=55 retained=5 omitted=50 ===
+
+=== 2026-12-11T10:01:50.162Z PYTHON run=8b1b0e7f02c0 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 520 | images: 0 | icons: 0
+    Geometry: SVG elements 200 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T10:01:52.135Z END run=8b1b0e7f02c0 elapsed_ms=1984 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-11T10:02:09.141Z PYTHON run=2a89204b7dec ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T10:02:09.771Z END run=2a89204b7dec elapsed_ms=625 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T10:02:24.872Z PYTHON run=82649332d663 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes"]
+stdout:
+  [Done] Saved: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_210226.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=16 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=90
+    [PPTX] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_210226.pptx
+    [REPORT] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\os_threat_market_&_use_cases_20261211_210226.report.json
+=== 2026-12-11T10:02:28.086Z END run=82649332d663 elapsed_ms=3218 output_lines=55 retained=5 omitted=50 ===
+
+=== 2026-12-11T10:22:50.197Z PYTHON run=637a760f877a ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 525 | images: 0 | icons: 0
+    Geometry: SVG elements 203 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T10:22:52.471Z END run=637a760f877a elapsed_ms=2266 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-11T10:23:15.229Z PYTHON run=1e71b541d5a4 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T10:23:15.918Z END run=1e71b541d5a4 elapsed_ms=687 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T10:23:30.210Z PYTHON run=da9ecb058733 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes"]
+stdout:
+  [Done] Saved: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_212331.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=16 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=90
+    [PPTX] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_212331.pptx
+    [REPORT] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\os_threat_market_&_use_cases_20261211_212331.report.json
+=== 2026-12-11T10:23:33.375Z END run=da9ecb058733 elapsed_ms=3172 output_lines=55 retained=5 omitted=50 ===
+
+=== 2026-12-11T10:25:25.861Z PYTHON run=c387888abae6 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\check_annotations.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+=== 2026-12-11T10:25:25.876Z END run=c387888abae6 elapsed_ms=15 output_lines=11 retained=0 omitted=11 ===
+
+=== 2026-12-11T10:25:59.820Z PYTHON run=a3bd91c02b5f ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 524 | images: 0 | icons: 0
+    Geometry: SVG elements 203 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T10:26:01.546Z END run=a3bd91c02b5f elapsed_ms=1719 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-11T10:26:13.730Z PYTHON run=8d50fb182f55 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T10:26:14.296Z END run=8d50fb182f55 elapsed_ms=562 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T10:26:27.685Z PYTHON run=4c74d82e7341 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes"]
+stdout:
+  [Done] Saved: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_212629.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=16 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=90
+    [PPTX] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\os_threat_market_&_use_cases_20261211_212629.pptx
+    [REPORT] C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\os_threat_market_&_use_cases_20261211_212629.report.json
+=== 2026-12-11T10:26:30.350Z END run=4c74d82e7341 elapsed_ms=2655 output_lines=55 retained=5 omitted=50 ===
+
+=== 2026-12-11T12:36:33.517Z PYTHON run=58a04d4fb2ba ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 532 | images: 0 | icons: 0
+    Geometry: SVG elements 207 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T12:36:36.262Z END run=58a04d4fb2ba elapsed_ms=2750 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-11T12:36:51.164Z PYTHON run=d14a3d46e927 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T12:36:52.117Z END run=d14a3d46e927 elapsed_ms=953 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T14:47:52.910Z PYTHON run=ee7860c5d71b ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 89       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 547 | images: 0 | icons: 0
+    Geometry: SVG elements 204 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T14:47:54.948Z END run=ee7860c5d71b elapsed_ms=2046 output_lines=158 retained=18 omitted=140 ===
+
+=== 2026-12-11T14:48:09.173Z PYTHON run=cf1ceada8dd9 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T14:48:09.953Z END run=cf1ceada8dd9 elapsed_ms=780 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-11T15:23:32.061Z PYTHON run=996ee70845c2 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 573 | images: 0 | icons: 0
+    Geometry: SVG elements 201 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-11T15:23:35.039Z END run=996ee70845c2 elapsed_ms=2983 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-11T15:23:53.186Z PYTHON run=ffb7db026f78 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-11T15:23:54.330Z END run=ffb7db026f78 elapsed_ms=1139 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T02:16:55.576Z PYTHON run=95911accf428 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 573 | images: 0 | icons: 0
+    Geometry: SVG elements 201 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T02:16:59.453Z END run=95911accf428 elapsed_ms=3875 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-12T02:17:12.864Z PYTHON run=5fb8ff341f81 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T02:17:13.466Z END run=5fb8ff341f81 elapsed_ms=594 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T02:32:21.795Z PYTHON run=d1dbf94f2031 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 573 | images: 0 | icons: 0
+    Geometry: SVG elements 201 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T02:32:23.684Z END run=d1dbf94f2031 elapsed_ms=1875 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-12T02:32:23.925Z PYTHON run=58176f1769f0 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T02:32:24.611Z END run=58176f1769f0 elapsed_ms=688 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T02:59:09.579Z PYTHON run=116040522a1e ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 573 | images: 0 | icons: 0
+    Geometry: SVG elements 201 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T02:59:11.502Z END run=116040522a1e elapsed_ms=1921 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-12T02:59:11.735Z PYTHON run=7bef6ec7d28d ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T02:59:12.314Z END run=7bef6ec7d28d elapsed_ms=577 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T03:21:43.259Z PYTHON run=905eb76856e3 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 91       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 576 | images: 0 | icons: 0
+    Geometry: SVG elements 202 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T03:21:45.054Z END run=905eb76856e3 elapsed_ms=1796 output_lines=160 retained=18 omitted=142 ===
+
+=== 2026-12-12T03:21:58.689Z PYTHON run=d04db49c6504 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T03:21:59.278Z END run=d04db49c6504 elapsed_ms=577 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T03:23:25.449Z PYTHON run=4e1c06cabc26 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 91       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 577 | images: 0 | icons: 0
+    Geometry: SVG elements 202 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T03:23:27.762Z END run=4e1c06cabc26 elapsed_ms=2313 output_lines=160 retained=18 omitted=142 ===
+
+=== 2026-12-12T03:23:40.035Z PYTHON run=7678816c91c0 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T03:23:40.597Z END run=7678816c91c0 elapsed_ms=561 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T03:25:08.909Z PYTHON run=bbc9464d76ca ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 91       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 577 | images: 0 | icons: 0
+    Geometry: SVG elements 202 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T03:25:10.542Z END run=bbc9464d76ca elapsed_ms=1625 output_lines=160 retained=18 omitted=142 ===
+
+=== 2026-12-12T03:25:10.790Z PYTHON run=2123056b3ef5 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T03:25:11.354Z END run=2123056b3ef5 elapsed_ms=561 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T03:54:07.894Z PYTHON run=fd08e3d82ec7 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 91       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 577 | images: 0 | icons: 0
+    Geometry: SVG elements 202 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T03:54:10.698Z END run=fd08e3d82ec7 elapsed_ms=2797 output_lines=160 retained=18 omitted=142 ===
+
+=== 2026-12-12T03:54:11.010Z PYTHON run=13733bd1c528 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T03:54:11.627Z END run=13733bd1c528 elapsed_ms=625 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T03:56:27.902Z PYTHON run=1338dd7733c6 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 91       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 577 | images: 0 | icons: 0
+    Geometry: SVG elements 202 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T03:56:29.646Z END run=1338dd7733c6 elapsed_ms=1750 output_lines=160 retained=18 omitted=142 ===
+
+=== 2026-12-12T03:56:29.887Z PYTHON run=a10d68df2edc ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T03:56:30.412Z END run=a10d68df2edc elapsed_ms=531 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T04:10:31.453Z PYTHON run=1bc206c0f807 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 577 | images: 0 | icons: 0
+    Geometry: SVG elements 204 | native presets 0 | page-frame elements 0 | marker uses 14
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T04:10:33.094Z END run=1bc206c0f807 elapsed_ms=1640 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-12T04:10:47.478Z PYTHON run=d1b8322eed36 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T04:10:47.998Z END run=d1b8322eed36 elapsed_ms=531 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T04:24:21.917Z PYTHON run=91d57bee412a ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 577 | images: 0 | icons: 0
+    Geometry: SVG elements 204 | native presets 0 | page-frame elements 0 | marker uses 18
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T04:24:23.880Z END run=91d57bee412a elapsed_ms=1968 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-12T04:24:24.134Z PYTHON run=625928c83646 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T04:24:24.695Z END run=625928c83646 elapsed_ms=561 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T04:29:12.505Z PYTHON run=bf4004ee9bf3 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 579 | images: 0 | icons: 0
+    Geometry: SVG elements 204 | native presets 0 | page-frame elements 0 | marker uses 18
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T04:29:15.266Z END run=bf4004ee9bf3 elapsed_ms=2764 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-12T04:29:43.847Z PYTHON run=b2aa92601711 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 579 | images: 0 | icons: 0
+    Geometry: SVG elements 204 | native presets 0 | page-frame elements 0 | marker uses 18
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T04:29:45.576Z END run=b2aa92601711 elapsed_ms=1734 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-12T04:29:45.800Z PYTHON run=57f040933b97 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T04:29:46.341Z END run=57f040933b97 elapsed_ms=531 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T04:34:16.776Z PYTHON run=f70d47695180 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 579 | images: 0 | icons: 0
+    Geometry: SVG elements 204 | native presets 0 | page-frame elements 0 | marker uses 18
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T04:34:18.433Z END run=f70d47695180 elapsed_ms=1656 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-12T04:34:18.664Z PYTHON run=7a42a3dc1c74 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T04:34:19.304Z END run=7a42a3dc1c74 elapsed_ms=639 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T04:44:21.154Z PYTHON run=00f3c29e675f ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 582 | images: 0 | icons: 0
+    Geometry: SVG elements 205 | native presets 0 | page-frame elements 0 | marker uses 18
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T04:44:23.460Z END run=00f3c29e675f elapsed_ms=2296 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-12T04:44:38.628Z PYTHON run=63349f23acca ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T04:44:39.148Z END run=63349f23acca elapsed_ms=514 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T04:46:49.199Z PYTHON run=1d340bd82585 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 90       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 583 | images: 0 | icons: 0
+    Geometry: SVG elements 205 | native presets 0 | page-frame elements 0 | marker uses 18
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T04:46:51.169Z END run=1d340bd82585 elapsed_ms=1984 output_lines=159 retained=18 omitted=141 ===
+
+=== 2026-12-12T04:47:08.314Z PYTHON run=289bd21f89d6 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T04:47:08.821Z END run=289bd21f89d6 elapsed_ms=500 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T06:46:09.802Z PYTHON run=060151df9a94 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 91       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 587 | images: 0 | icons: 0
+    Geometry: SVG elements 206 | native presets 0 | page-frame elements 0 | marker uses 18
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T06:46:13.620Z END run=060151df9a94 elapsed_ms=3813 output_lines=160 retained=18 omitted=142 ===
+
+=== 2026-12-12T06:46:32.913Z PYTHON run=0f12c9c287e9 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T06:46:33.522Z END run=0f12c9c287e9 elapsed_ms=609 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T08:05:01.385Z PYTHON run=b450c371ff6a ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 91       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 587 | images: 0 | icons: 0
+    Geometry: SVG elements 206 | native presets 0 | page-frame elements 0 | marker uses 18
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T08:05:03.099Z END run=b450c371ff6a elapsed_ms=1718 output_lines=160 retained=18 omitted=142 ===
+
+=== 2026-12-12T08:05:03.379Z PYTHON run=53a0fa8c3aee ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T08:05:03.964Z END run=53a0fa8c3aee elapsed_ms=578 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T08:09:06.152Z PYTHON run=c2ac4bdd16a4 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 91       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 588 | images: 0 | icons: 0
+    Geometry: SVG elements 206 | native presets 0 | page-frame elements 0 | marker uses 18
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T08:09:07.913Z END run=c2ac4bdd16a4 elapsed_ms=1765 output_lines=160 retained=18 omitted=142 ===
+
+=== 2026-12-12T08:09:08.162Z PYTHON run=ee3fe0eb350d ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T08:09:08.766Z END run=ee3fe0eb350d elapsed_ms=609 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T08:10:31.057Z PYTHON run=802b4ac3047d ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 91       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 588 | images: 0 | icons: 0
+    Geometry: SVG elements 206 | native presets 0 | page-frame elements 0 | marker uses 18
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T08:10:32.922Z END run=802b4ac3047d elapsed_ms=1875 output_lines=160 retained=18 omitted=142 ===
+
+=== 2026-12-12T08:10:33.156Z PYTHON run=3eca9f5fadb3 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T08:10:33.683Z END run=3eca9f5fadb3 elapsed_ms=514 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T08:13:20.396Z PYTHON run=3cf3d22ee307 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 91       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 588 | images: 0 | icons: 0
+    Geometry: SVG elements 206 | native presets 0 | page-frame elements 0 | marker uses 18
+  [REPORT] JSON quality report exported: C:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T08:13:22.097Z END run=3cf3d22ee307 elapsed_ms=1703 output_lines=160 retained=18 omitted=142 ===
+
+=== 2026-12-12T08:13:22.315Z PYTHON run=aa75ddcf6215 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T08:13:22.823Z END run=aa75ddcf6215 elapsed_ms=500 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T09:11:00.370Z PYTHON run=3f23f598ba8b ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 16
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 16 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 91       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 16 | text: 588 | images: 0 | icons: 0
+    Geometry: SVG elements 206 | native presets 0 | page-frame elements 0 | marker uses 18
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T09:11:02.651Z END run=3f23f598ba8b elapsed_ms=2280 output_lines=160 retained=18 omitted=142 ===
+
+=== 2026-12-12T09:11:16.370Z PYTHON run=f3741d3e81d8 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T09:11:17.064Z END run=f3741d3e81d8 elapsed_ms=687 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T09:34:45.115Z PYTHON run=d74a2b534f64 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 23
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 23 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 107      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 23 | text: 632 | images: 0 | icons: 0
+    Geometry: SVG elements 227 | native presets 0 | page-frame elements 0 | marker uses 18
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T09:34:47.269Z END run=d74a2b534f64 elapsed_ms=2155 output_lines=190 retained=18 omitted=172 ===
+
+=== 2026-12-12T09:35:03.347Z PYTHON run=8cb8bfde56b1 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T09:35:04.212Z END run=8cb8bfde56b1 elapsed_ms=859 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T09:59:13.062Z PYTHON run=f8750ee48422 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 23
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 23 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 110      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 23 | text: 695 | images: 0 | icons: 0
+    Geometry: SVG elements 209 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T09:59:15.293Z END run=f8750ee48422 elapsed_ms=2234 output_lines=193 retained=18 omitted=175 ===
+
+=== 2026-12-12T09:59:30.569Z PYTHON run=566409b0b071 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T09:59:31.502Z END run=566409b0b071 elapsed_ms=936 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T10:39:43.288Z PYTHON run=c757149adb13 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 23
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 23 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 110      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 23 | text: 751 | images: 0 | icons: 0
+    Geometry: SVG elements 216 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T10:39:45.425Z END run=c757149adb13 elapsed_ms=2140 output_lines=193 retained=18 omitted=175 ===
+
+=== 2026-12-12T10:39:59.890Z PYTHON run=95c658a6347b ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T10:40:00.483Z END run=95c658a6347b elapsed_ms=593 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T10:52:29.070Z PYTHON run=771bd10b6ba1 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 23
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 23 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 110      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 23 | text: 752 | images: 0 | icons: 0
+    Geometry: SVG elements 216 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T10:52:31.147Z END run=771bd10b6ba1 elapsed_ms=2078 output_lines=193 retained=18 omitted=175 ===
+
+=== 2026-12-12T10:52:45.575Z PYTHON run=6e7a81079aa0 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T10:52:46.216Z END run=6e7a81079aa0 elapsed_ms=640 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T11:03:00.399Z PYTHON run=f8f08c7676b7 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 23
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 23 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 110      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 23 | text: 752 | images: 0 | icons: 0
+    Geometry: SVG elements 216 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T11:03:02.828Z END run=f8f08c7676b7 elapsed_ms=2436 output_lines=193 retained=18 omitted=175 ===
+
+=== 2026-12-12T11:03:19.827Z PYTHON run=4f57878478f5 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T11:03:20.545Z END run=4f57878478f5 elapsed_ms=718 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T11:05:14.086Z PYTHON run=73c22eb75585 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 23
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 23 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 110      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 23 | text: 752 | images: 0 | icons: 0
+    Geometry: SVG elements 216 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T11:05:16.336Z END run=73c22eb75585 elapsed_ms=2250 output_lines=193 retained=18 omitted=175 ===
+
+=== 2026-12-12T11:05:36.599Z PYTHON run=c878fa0fcf8c ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T11:05:37.264Z END run=c878fa0fcf8c elapsed_ms=672 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T11:15:35.986Z PYTHON run=bd2be0f5613c ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 24
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 24 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 117      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 24 | text: 804 | images: 0 | icons: 0
+    Geometry: SVG elements 233 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T11:15:38.119Z END run=bd2be0f5613c elapsed_ms=2125 output_lines=202 retained=18 omitted=184 ===
+
+=== 2026-12-12T11:15:51.939Z PYTHON run=b9cf92c6a7af ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T11:15:52.640Z END run=b9cf92c6a7af elapsed_ms=703 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T11:45:52.501Z PYTHON run=79a2eac43c05 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 29
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 29 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 148      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 29 | text: 1070 | images: 0 | icons: 0
+    Geometry: SVG elements 288 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T11:45:55.453Z END run=79a2eac43c05 elapsed_ms=2953 output_lines=243 retained=18 omitted=225 ===
+
+=== 2026-12-12T11:46:09.657Z PYTHON run=f3b4466f033c ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T11:46:10.542Z END run=f3b4466f033c elapsed_ms=875 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T12:05:58.491Z PYTHON run=7e795ee15a69 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 29
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 29 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 149      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 29 | text: 1078 | images: 0 | icons: 0
+    Geometry: SVG elements 290 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T12:06:00.749Z END run=7e795ee15a69 elapsed_ms=2264 output_lines=244 retained=18 omitted=226 ===
+
+=== 2026-12-12T12:06:14.875Z PYTHON run=4c743e3e184f ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T12:06:15.488Z END run=4c743e3e184f elapsed_ms=610 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T12:09:08.377Z PYTHON run=0b5d2d5ef730 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 29
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 29 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 149      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 29 | text: 1078 | images: 0 | icons: 0
+    Geometry: SVG elements 290 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T12:09:10.516Z END run=0b5d2d5ef730 elapsed_ms=2141 output_lines=244 retained=18 omitted=226 ===
+
+=== 2026-12-12T12:09:24.963Z PYTHON run=87e188fb9523 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\projects\\ppt-master\\skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T12:09:25.588Z END run=87e188fb9523 elapsed_ms=640 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T12:12:09.268Z PYTHON run=cc8940e17d27 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 29
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 29 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 149      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 29 | text: 1078 | images: 0 | icons: 0
+    Geometry: SVG elements 290 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T12:12:11.643Z END run=cc8940e17d27 elapsed_ms=2375 output_lines=244 retained=18 omitted=226 ===
+
+=== 2026-12-12T12:12:26.604Z PYTHON run=6501560fda40 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T12:12:27.222Z END run=6501560fda40 elapsed_ms=608 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T12:22:57.890Z PYTHON run=98385e57d7a9 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 29
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 29 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 149      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 29 | text: 1078 | images: 0 | icons: 0
+    Geometry: SVG elements 290 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T12:23:00.385Z END run=98385e57d7a9 elapsed_ms=2483 output_lines=244 retained=18 omitted=226 ===
+
+=== 2026-12-12T12:23:13.518Z PYTHON run=0f4ab764e0cf ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T12:23:14.142Z END run=0f4ab764e0cf elapsed_ms=625 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T12:26:46.105Z PYTHON run=fd4ea72c8bf6 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 29
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 29 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 149      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 29 | text: 1078 | images: 0 | icons: 0
+    Geometry: SVG elements 290 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T12:26:48.426Z END run=fd4ea72c8bf6 elapsed_ms=2311 output_lines=244 retained=18 omitted=226 ===
+
+=== 2026-12-12T12:27:04.560Z PYTHON run=ec1eb2bec945 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T12:27:05.187Z END run=ec1eb2bec945 elapsed_ms=625 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T12:37:25.327Z PYTHON run=ce4eb9fa5330 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+     [WARN] 7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 30
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 30 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 156      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 30 | text: 1137 | images: 0 | icons: 0
+    Geometry: SVG elements 324 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T12:37:27.885Z END run=ce4eb9fa5330 elapsed_ms=2546 output_lines=255 retained=18 omitted=237 ===
+
+=== 2026-12-12T12:37:41.422Z PYTHON run=1ad76ef6a4e9 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T12:37:42.120Z END run=1ad76ef6a4e9 elapsed_ms=703 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T12:42:44.003Z PYTHON run=900cbbb656d0 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T12:42:44.568Z END run=900cbbb656d0 elapsed_ms=563 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T12:42:58.504Z PYTHON run=7eab08d6bcfb ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "skills\\ppt-master\\scripts\\svg_to_pptx.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes", "-o", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases\\exports\\OS Threat Product & Competitive Analysis v1.pptx"]
+stdout:
+  [Done] Saved: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\OS Threat Product & Competitive Analysis v1.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=30 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=156
+    [PPTX] c:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\OS Threat Product & Competitive Analysis v1.pptx
+    [REPORT] c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\OS Threat Product & Competitive Analysis v1.report.json
+=== 2026-12-12T12:43:02.636Z END run=7eab08d6bcfb elapsed_ms=4141 output_lines=82 retained=5 omitted=77 ===
+
+=== 2026-12-12T13:00:23.435Z PYTHON run=ca6a92474fc4 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "skills\\ppt-master\\scripts\\svg_quality_checker.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_title.svg - Passed (with warnings)
+     [WARN] Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [WARN] Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=72, y=652; text='Source: OS Threat se…'); use supported explicit text positioning when page fit matters
+     [WARN] Top-level visible <g> #6 has no id; object-level animation config cannot reference it
+  [SUMMARY] Check Summary
+  Total files: 30
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 30 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 175      advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 30 | text: 1137 | images: 0 | icons: 0
+    Geometry: SVG elements 324 | native presets 0 | page-frame elements 0 | marker uses 13
+  [REPORT] JSON quality report exported: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\svg_quality_report.json
+=== 2026-12-12T13:00:26.489Z END run=ca6a92474fc4 elapsed_ms=3046 output_lines=274 retained=18 omitted=256 ===
+
+=== 2026-12-12T13:00:40.735Z PYTHON run=5af17f6424d9 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "skills\\ppt-master\\scripts\\finalize_svg.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases"]
+stdout:
+  [OK] Done!
+=== 2026-12-12T13:00:41.716Z END run=5af17f6424d9 elapsed_ms=983 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-12T13:01:56.662Z PYTHON run=cbbcfc181519 ===
+cwd: C:\projects\ppt-master
+argv: ["C:\\projects\\ppt-master\\.venv\\Scripts\\python.exe", "skills\\ppt-master\\scripts\\svg_to_pptx.py", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases", "--no-notes", "-o", "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases\\exports\\OS Threat Product & Competitive Analysis v1.pptx"]
+stdout:
+  [Done] Saved: c:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\OS Threat Product & Competitive Analysis v1.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=30 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=175
+    [PPTX] c:\projects\ppt-master\projects\os_threat_market_&_use_cases\exports\OS Threat Product & Competitive Analysis v1.pptx
+    [REPORT] c:\projects\ppt-master\projects\os_threat_market_&_use_cases\validation\OS Threat Product & Competitive Analysis v1.report.json
+=== 2026-12-12T13:02:00.913Z END run=cbbcfc181519 elapsed_ms=4250 output_lines=82 retained=5 omitted=77 ===

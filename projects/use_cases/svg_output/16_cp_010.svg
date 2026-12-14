@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect id="master-paper" x="0" y="0" width="1280" height="720" fill="#F4F0E6" data-pptx-editable="false"/>
+  <rect id="master-top-rule" x="0" y="0" width="1280" height="6" fill="#B23A2E" data-pptx-editable="false"/>
+  <rect id="master-footer-rule" x="64" y="676" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <text id="master-mark" x="64" y="700" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">OS THREAT</text>
+  <text id="use-kicker" x="64" y="40" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-editable="false">USE CASE</text>
+  <rect id="use-install-panel" x="64" y="116" width="560" height="88" fill="#EFEAE0" stroke="#D9D2C5" stroke-width="1" data-pptx-editable="false"/>
+  <rect id="use-use-panel" x="656" y="116" width="560" height="88" fill="#EFEAE0" stroke="#D9D2C5" stroke-width="1" data-pptx-editable="false"/>
+  <text id="use-install-label" x="84" y="142" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-editable="false">WILL INSTALL</text>
+  <text id="use-use-label" x="676" y="142" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-editable="false">WILL USE</text>
+  <text id="use-who-label" x="64" y="246" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-editable="false">WHO</text>
+  <text id="use-regular-label" x="64" y="330" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-editable="false">REGULAR USE</text>
+  <text id="use-alt-label" x="64" y="414" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-editable="false">ALREADY IN USE</text>
+  <text id="use-problem-label" x="64" y="498" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-editable="false">PROBLEM</text>
+  <text id="use-path-label" x="64" y="582" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-editable="false">OS THREAT PATH</text>
+  <rect id="use-row-rule-1" x="64" y="300" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <rect id="use-row-rule-2" x="64" y="384" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <rect id="use-row-rule-3" x="64" y="468" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <rect id="use-row-rule-4" x="64" y="552" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <rect id="use-row-rule-5" x="64" y="636" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <text x="64" y="86" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="32">CP-010: SOC personnel</text>
+  <text x="344" y="184" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="22">Level 1 -> 20%. Rarely useful</text>
+  <text x="936" y="184" text-anchor="middle" fill="#B23A2E" font-family="Georgia, Times New Roman, serif" font-size="22">Level 3 -> 60%. Pretty useful</text>
+  <text x="220" y="248" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="16">Fights incidents for one enterprise. Commercial systems stay in place.</text>
+  <text x="220" y="316" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="16">Uses it on top of that stack. Starts the next job from an OCSF summary.</text>
+  <text x="220" y="400" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="16">Stays in the commercial software when it already supplies playbooks, posture documents, and the<tspan x="220" dy="20">report.</tspan></text>
+  <text x="220" y="484" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="16">The commercial stack does not start a playbook, a hunt, or a STIX send from an OCSF summary.</text>
+  <text x="220" y="568" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="16">OS-Alert queries the 190 OCSF vendors and adds no private connector.</text>
+  <a id="source-citation" href="https://github.com/os-threat/competitors_and_use_cases/blob/main/use_cases/CP-010-soc-personnel.md">
+    <text x="168" y="700" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="11" text-decoration="underline">CP-010-soc-personnel</text>
+  </a>
+  <text id="page-num" x="1160" y="700" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12">16</text>
+</svg>

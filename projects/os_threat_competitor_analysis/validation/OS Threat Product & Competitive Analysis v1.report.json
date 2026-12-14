@@ -1,0 +1,1069 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed-with-warnings",
+  "output": {
+    "path": "C:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases\\exports\\OS Threat Product & Competitive Analysis v1.pptx",
+    "bytes": 115253
+  },
+  "source": {
+    "svg_slide_count": 30,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "b1fddc157851b01aed5f3595ffc72b1de76ab5e1732026267b56c04d8de4aec5",
+      "file_count": 30,
+      "files": [
+        {
+          "file": "01_title.svg",
+          "sha256": "3392d8bb937af1e2b7af6767bf19299cd980f2ad87ae7e6cec774e128efef70d"
+        },
+        {
+          "file": "02_contents.svg",
+          "sha256": "a42a7e60584bde3dd3c30fb577df94051e15d89a36ed2ea6199b8918b19b8511"
+        },
+        {
+          "file": "03_section_os_threat.svg",
+          "sha256": "b626b5b08ad87c2d7955593b5e2dce561022aa65d81007f643fbf63e3aa93ef4"
+        },
+        {
+          "file": "04_company.svg",
+          "sha256": "10985eaa03981d4b74d0a7fbc82fb87e71d87d5a98b40706412b7cd6c9190763"
+        },
+        {
+          "file": "05_os_triage.svg",
+          "sha256": "0d00ad9866d78763d8246808bee9c2d38082367f41729b4928ccebd8c859685c"
+        },
+        {
+          "file": "06_os_scan.svg",
+          "sha256": "d8eaa95478f958da83a55ac3326c6c9f3752b8cc8be2e844905601eebd64f87b"
+        },
+        {
+          "file": "07_os_alert.svg",
+          "sha256": "a44189bb66dc31accc62d3cc62e0fa215a9fa2caaf9d8b07c9086579a838bea4"
+        },
+        {
+          "file": "08_platform.svg",
+          "sha256": "3de74b249aaf587c31d18a1674e520a8e585ef602e85992f56710c0fd52b52e9"
+        },
+        {
+          "file": "09_section_competitors.svg",
+          "sha256": "e28b3295237314e33f0d182a81cbfcca77d8cc0c49952eee4fd3033479cfd4a5"
+        },
+        {
+          "file": "10_opencti.svg",
+          "sha256": "d7fa7dab5add8d21ab52e8adca7f9a4c68e56cf9e4a1db05e8ec9039347039c8"
+        },
+        {
+          "file": "11_openbas.svg",
+          "sha256": "6e1985e5a2064cbcb883f46cc2ea4b6c532eda29b53daa3dc6d3df267fb8dd9d"
+        },
+        {
+          "file": "12_opener.svg",
+          "sha256": "ee7e9b7fa434831c584b479eb579e07b3551a5a6faa8f02bc09d1d1b2680b26b"
+        },
+        {
+          "file": "13_intel_471_asp.svg",
+          "sha256": "82529ace50ead57fb4d991c3005c33179b2eaec66096771242dcee32f2cd7538"
+        },
+        {
+          "file": "14_maltego.svg",
+          "sha256": "4073ce501dd750d123149d44f41371e80d0383e2b317ddf1b11fa62036c8d901"
+        },
+        {
+          "file": "15_section_comparison.svg",
+          "sha256": "065be9300c405f485060cf8b7b023350c93c54e0758cf1e2af84b09318b217f4"
+        },
+        {
+          "file": "16_os_threat_vs_filigran_nist_categories.svg",
+          "sha256": "c10980378f7a6d003a1a06f4ed49f7953f4aedab3378d7e107b8900fd98d896b"
+        },
+        {
+          "file": "17_os_threat_vs_filigran_features.svg",
+          "sha256": "0f11a08c4d6a3702ee5f36e6ee0bdea6edce15a264ce266f3321cccb3c418dca"
+        },
+        {
+          "file": "18_os_threat_vs_6_competitors.svg",
+          "sha256": "54dd37404990f9e12a923ddcf4421e58fdd21d3368b8a82b28a7eeb849e984c7"
+        },
+        {
+          "file": "19_os_scan_vs_openbas_vs_asp.svg",
+          "sha256": "6043f7d7026cfbaa9d3e0969042724834c51f2d72d63497a8013e74bd761be6c"
+        },
+        {
+          "file": "20_section_summary.svg",
+          "sha256": "0a5431979ec0b00bd564ea14665187313af7cfce767b0bb6107195bbf2741b5b"
+        },
+        {
+          "file": "21_swot.svg",
+          "sha256": "e0c4b83ddb6860802145fc4da17f993a3963cf53666cce42955e6be991caa7a9"
+        },
+        {
+          "file": "22_conclusions.svg",
+          "sha256": "6394a9c5f726b4ae579ff8f441fcbd5e09b58142d94cb76b485df69e68db16cf"
+        },
+        {
+          "file": "23_appendix_huntress.svg",
+          "sha256": "ac1bc8bae125c826df01270437de5d29c0296b3b2936412a2af61d4475ed5a2a"
+        },
+        {
+          "file": "24_huntress.svg",
+          "sha256": "d6b749b5c5de88d3816ec857aa3b0d63211e853b748870c68c521db3370066e3"
+        },
+        {
+          "file": "25_huntress_portal.svg",
+          "sha256": "85db8d53cb05bcd1d2a117ddcc59f6619f4f0a62e07492b810e3f127d37da56e"
+        },
+        {
+          "file": "26_huntress_managed_edr.svg",
+          "sha256": "33f1d7030c09e358c6547d08ade04ce126e54e6a658a700833c62168e7689646"
+        },
+        {
+          "file": "27_huntress_managed_siem.svg",
+          "sha256": "792f97c5c2d37992b76e0293db06f1b071f5af298484b2ae8bff78b7b9b0efd5"
+        },
+        {
+          "file": "28_os_threat_vs_huntress.svg",
+          "sha256": "aa68883be8351eeb31bdf85409aa97042b6992165cea4e326cddc87d6ffaa8e3"
+        },
+        {
+          "file": "29_appendix_nist.svg",
+          "sha256": "a84773abc229ab80899eba81f0e55999baf36bbab347aff67fbcaa9df57b18d2"
+        },
+        {
+          "file": "30_nist_csf_category_reference.svg",
+          "sha256": "30404746464be842a8600bc4e3fe6a0fa3a06c6a365ccdf3663fe0a9ebc7161d"
+        }
+      ]
+    }
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 30,
+    "notes": 0,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "quality_gate": "passed",
+    "quality_warnings": "warning",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "c:\\projects\\ppt-master\\projects\\os_threat_market_&_use_cases\\validation\\svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "b1fddc157851b01aed5f3595ffc72b1de76ab5e1732026267b56c04d8de4aec5",
+      "file_count": 30,
+      "files": [
+        {
+          "file": "01_title.svg",
+          "sha256": "3392d8bb937af1e2b7af6767bf19299cd980f2ad87ae7e6cec774e128efef70d"
+        },
+        {
+          "file": "02_contents.svg",
+          "sha256": "a42a7e60584bde3dd3c30fb577df94051e15d89a36ed2ea6199b8918b19b8511"
+        },
+        {
+          "file": "03_section_os_threat.svg",
+          "sha256": "b626b5b08ad87c2d7955593b5e2dce561022aa65d81007f643fbf63e3aa93ef4"
+        },
+        {
+          "file": "04_company.svg",
+          "sha256": "10985eaa03981d4b74d0a7fbc82fb87e71d87d5a98b40706412b7cd6c9190763"
+        },
+        {
+          "file": "05_os_triage.svg",
+          "sha256": "0d00ad9866d78763d8246808bee9c2d38082367f41729b4928ccebd8c859685c"
+        },
+        {
+          "file": "06_os_scan.svg",
+          "sha256": "d8eaa95478f958da83a55ac3326c6c9f3752b8cc8be2e844905601eebd64f87b"
+        },
+        {
+          "file": "07_os_alert.svg",
+          "sha256": "a44189bb66dc31accc62d3cc62e0fa215a9fa2caaf9d8b07c9086579a838bea4"
+        },
+        {
+          "file": "08_platform.svg",
+          "sha256": "3de74b249aaf587c31d18a1674e520a8e585ef602e85992f56710c0fd52b52e9"
+        },
+        {
+          "file": "09_section_competitors.svg",
+          "sha256": "e28b3295237314e33f0d182a81cbfcca77d8cc0c49952eee4fd3033479cfd4a5"
+        },
+        {
+          "file": "10_opencti.svg",
+          "sha256": "d7fa7dab5add8d21ab52e8adca7f9a4c68e56cf9e4a1db05e8ec9039347039c8"
+        },
+        {
+          "file": "11_openbas.svg",
+          "sha256": "6e1985e5a2064cbcb883f46cc2ea4b6c532eda29b53daa3dc6d3df267fb8dd9d"
+        },
+        {
+          "file": "12_opener.svg",
+          "sha256": "ee7e9b7fa434831c584b479eb579e07b3551a5a6faa8f02bc09d1d1b2680b26b"
+        },
+        {
+          "file": "13_intel_471_asp.svg",
+          "sha256": "82529ace50ead57fb4d991c3005c33179b2eaec66096771242dcee32f2cd7538"
+        },
+        {
+          "file": "14_maltego.svg",
+          "sha256": "4073ce501dd750d123149d44f41371e80d0383e2b317ddf1b11fa62036c8d901"
+        },
+        {
+          "file": "15_section_comparison.svg",
+          "sha256": "065be9300c405f485060cf8b7b023350c93c54e0758cf1e2af84b09318b217f4"
+        },
+        {
+          "file": "16_os_threat_vs_filigran_nist_categories.svg",
+          "sha256": "c10980378f7a6d003a1a06f4ed49f7953f4aedab3378d7e107b8900fd98d896b"
+        },
+        {
+          "file": "17_os_threat_vs_filigran_features.svg",
+          "sha256": "0f11a08c4d6a3702ee5f36e6ee0bdea6edce15a264ce266f3321cccb3c418dca"
+        },
+        {
+          "file": "18_os_threat_vs_6_competitors.svg",
+          "sha256": "54dd37404990f9e12a923ddcf4421e58fdd21d3368b8a82b28a7eeb849e984c7"
+        },
+        {
+          "file": "19_os_scan_vs_openbas_vs_asp.svg",
+          "sha256": "6043f7d7026cfbaa9d3e0969042724834c51f2d72d63497a8013e74bd761be6c"
+        },
+        {
+          "file": "20_section_summary.svg",
+          "sha256": "0a5431979ec0b00bd564ea14665187313af7cfce767b0bb6107195bbf2741b5b"
+        },
+        {
+          "file": "21_swot.svg",
+          "sha256": "e0c4b83ddb6860802145fc4da17f993a3963cf53666cce42955e6be991caa7a9"
+        },
+        {
+          "file": "22_conclusions.svg",
+          "sha256": "6394a9c5f726b4ae579ff8f441fcbd5e09b58142d94cb76b485df69e68db16cf"
+        },
+        {
+          "file": "23_appendix_huntress.svg",
+          "sha256": "ac1bc8bae125c826df01270437de5d29c0296b3b2936412a2af61d4475ed5a2a"
+        },
+        {
+          "file": "24_huntress.svg",
+          "sha256": "d6b749b5c5de88d3816ec857aa3b0d63211e853b748870c68c521db3370066e3"
+        },
+        {
+          "file": "25_huntress_portal.svg",
+          "sha256": "85db8d53cb05bcd1d2a117ddcc59f6619f4f0a62e07492b810e3f127d37da56e"
+        },
+        {
+          "file": "26_huntress_managed_edr.svg",
+          "sha256": "33f1d7030c09e358c6547d08ade04ce126e54e6a658a700833c62168e7689646"
+        },
+        {
+          "file": "27_huntress_managed_siem.svg",
+          "sha256": "792f97c5c2d37992b76e0293db06f1b071f5af298484b2ae8bff78b7b9b0efd5"
+        },
+        {
+          "file": "28_os_threat_vs_huntress.svg",
+          "sha256": "aa68883be8351eeb31bdf85409aa97042b6992165cea4e326cddc87d6ffaa8e3"
+        },
+        {
+          "file": "29_appendix_nist.svg",
+          "sha256": "a84773abc229ab80899eba81f0e55999baf36bbab347aff67fbcaa9df57b18d2"
+        },
+        {
+          "file": "30_nist_csf_category_reference.svg",
+          "sha256": "30404746464be842a8600bc4e3fe6a0fa3a06c6a365ccdf3663fe0a9ebc7161d"
+        }
+      ]
+    },
+    "summary": {
+      "total": 30,
+      "passed": 0,
+      "warnings": 30,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 175,
+        "issues": [
+          {
+            "file": "01_title.svg",
+            "message": "Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "01_title.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=72, y=652; text='Source: OS Threat se…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "01_title.svg",
+            "message": "Top-level visible <g> #6 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "01_title.svg",
+            "message": "7 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "01_title.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "02_contents.svg",
+            "message": "Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "02_contents.svg",
+            "message": "Top-level visible <g> #7 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "02_contents.svg",
+            "message": "6 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "02_contents.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "03_section_os_threat.svg",
+            "message": "5 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "03_section_os_threat.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "04_company.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "04_company.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=834, y=422; text='190 vendors who supp…'), <text> (x=834, y=444; text='or the 188 Tenzir in…'), <text> (x=48, y=696; text='Source: OS Threat co…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "04_company.svg",
+            "message": "Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=282.0..326.0, 3 lines; <g> x=834.0, y=378.0..400.0, 2 lines; <g> x=834.0, y=496.0..540.0, 3 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "04_company.svg",
+            "message": "Top-level visible <g> #7 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "04_company.svg",
+            "message": "Top-level visible <g> #13 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "04_company.svg",
+            "message": "12 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text id=\"_edit_3\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "04_company.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "05_os_triage.svg",
+            "message": "Reference SVG: detected 3 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "05_os_triage.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: OS-Triage pr…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "05_os_triage.svg",
+            "message": "Detected 7 paragraph-like line run(s) split across sibling <text> elements (<g> x=48.0, y=172.0..268.0, 5 lines; <g> x=230.0, y=172.0..244.0, 4 lines; <g> x=834.0, y=186.0..230.0, 3 lines; +4 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "05_os_triage.svg",
+            "message": "Top-level visible <g> #7 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "05_os_triage.svg",
+            "message": "Top-level visible <g> #21 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "05_os_triage.svg",
+            "message": "Top-level visible <g> #26 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "05_os_triage.svg",
+            "message": "24 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text id=\"_edit_5\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "05_os_triage.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "06_os_scan.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "06_os_scan.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=834, y=534; text='memory architecture …'), <text> (x=48, y=696; text='Source: OS-Scan prof…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "06_os_scan.svg",
+            "message": "Detected 5 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=206.0..228.0, 2 lines; <g> x=834.0, y=286.0..330.0, 3 lines; <g> x=834.0, y=388.0..432.0, 3 lines; +2 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "06_os_scan.svg",
+            "message": "Top-level visible <g> #8 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "06_os_scan.svg",
+            "message": "Top-level visible <g> #20 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "06_os_scan.svg",
+            "message": "19 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "06_os_scan.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "07_os_alert.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "07_os_alert.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: OS-Alert pro…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "07_os_alert.svg",
+            "message": "Detected 5 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=186.0..230.0, 3 lines; <g> x=834.0, y=288.0..310.0, 2 lines; <g> x=834.0, y=390.0..434.0, 3 lines; +2 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "07_os_alert.svg",
+            "message": "Top-level visible <g> #14 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "07_os_alert.svg",
+            "message": "Top-level visible <g> #19 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "07_os_alert.svg",
+            "message": "18 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "07_os_alert.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "08_platform.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "08_platform.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: OS Threat pl…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "08_platform.svg",
+            "message": "Detected 6 paragraph-like line run(s) split across sibling <text> elements (<g> x=48.0, y=436.0..532.0, 5 lines; <g> x=400.0, y=436.0..532.0, 5 lines; <g> x=834.0, y=192.0..214.0, 2 lines; +3 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "08_platform.svg",
+            "message": "Top-level visible <g> #19 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "08_platform.svg",
+            "message": "Top-level visible <g> #26 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "08_platform.svg",
+            "message": "25 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "08_platform.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "09_section_competitors.svg",
+            "message": "5 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "09_section_competitors.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "10_opencti.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "10_opencti.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: OpenCTI prod…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "10_opencti.svg",
+            "message": "Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=192.0..236.0, 3 lines; <g> x=834.0, y=306.0..350.0, 3 lines; <g> x=834.0, y=420.0..464.0, 3 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "10_opencti.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "10_opencti.svg",
+            "message": "Top-level visible <g> #14 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "10_opencti.svg",
+            "message": "13 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "10_opencti.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "11_openbas.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "11_openbas.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: OpenBAS prod…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "11_openbas.svg",
+            "message": "Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=192.0..236.0, 3 lines; <g> x=834.0, y=306.0..350.0, 3 lines; <g> x=834.0, y=420.0..464.0, 3 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "11_openbas.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "11_openbas.svg",
+            "message": "Top-level visible <g> #14 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "11_openbas.svg",
+            "message": "13 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "11_openbas.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "12_opener.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "12_opener.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: OpenERM prod…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "12_opener.svg",
+            "message": "Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=48.0, y=228.0..278.0, 3 lines; <g> x=48.0, y=330.0..358.0, 2 lines; <g> x=834.0, y=192.0..236.0, 3 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "12_opener.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "12_opener.svg",
+            "message": "Top-level visible <g> #14 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "12_opener.svg",
+            "message": "13 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "12_opener.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "13_intel_471_asp.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "13_intel_471_asp.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: Attack Surfa…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "13_intel_471_asp.svg",
+            "message": "Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=192.0..236.0, 3 lines; <g> x=834.0, y=306.0..350.0, 3 lines; <g> x=834.0, y=420.0..464.0, 3 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "13_intel_471_asp.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "13_intel_471_asp.svg",
+            "message": "Top-level visible <g> #14 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "13_intel_471_asp.svg",
+            "message": "13 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "13_intel_471_asp.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "14_maltego.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "14_maltego.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: Maltego Grap…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "14_maltego.svg",
+            "message": "Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=192.0..236.0, 3 lines; <g> x=834.0, y=306.0..350.0, 3 lines; <g> x=834.0, y=420.0..464.0, 3 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "14_maltego.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "14_maltego.svg",
+            "message": "Top-level visible <g> #14 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "14_maltego.svg",
+            "message": "13 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "14_maltego.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "15_section_comparison.svg",
+            "message": "5 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "15_section_comparison.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "16_os_threat_vs_filigran_nist_categories.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "16_os_threat_vs_filigran_nist_categories.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: OS Threat vs…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "16_os_threat_vs_filigran_nist_categories.svg",
+            "message": "Top-level visible <g> #7 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "16_os_threat_vs_filigran_nist_categories.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "16_os_threat_vs_filigran_nist_categories.svg",
+            "message": "18 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "16_os_threat_vs_filigran_nist_categories.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "17_os_threat_vs_filigran_features.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "17_os_threat_vs_filigran_features.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: OS Threat vs…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "17_os_threat_vs_filigran_features.svg",
+            "message": "Detected 6 paragraph-like line run(s) split across sibling <text> elements (<g> x=524.0, y=284.0..298.0, 2 lines; <g> x=524.0, y=418.0..432.0, 2 lines; <g> x=48.0, y=456.0..470.0, 2 lines; +3 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "17_os_threat_vs_filigran_features.svg",
+            "message": "Top-level visible <g> #7 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "17_os_threat_vs_filigran_features.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "17_os_threat_vs_filigran_features.svg",
+            "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "17_os_threat_vs_filigran_features.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "18_os_threat_vs_6_competitors.svg",
+            "message": "Reference SVG: detected 4 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>; <g>; +1 more); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "18_os_threat_vs_6_competitors.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: OS Threat vs…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "18_os_threat_vs_6_competitors.svg",
+            "message": "Top-level visible <g> #7 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "18_os_threat_vs_6_competitors.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "18_os_threat_vs_6_competitors.svg",
+            "message": "Top-level visible <g> #11 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "18_os_threat_vs_6_competitors.svg",
+            "message": "Top-level visible <g> #13 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "18_os_threat_vs_6_competitors.svg",
+            "message": "10 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "18_os_threat_vs_6_competitors.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "19_os_scan_vs_openbas_vs_asp.svg",
+            "message": "Reference SVG: detected 3 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "19_os_scan_vs_openbas_vs_asp.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: OS Threat vs…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "19_os_scan_vs_openbas_vs_asp.svg",
+            "message": "Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=186.0..208.0, 2 lines; <g> x=834.0, y=288.0..332.0, 3 lines; <g> x=834.0, y=412.0..456.0, 3 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "19_os_scan_vs_openbas_vs_asp.svg",
+            "message": "Top-level visible <g> #7 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "19_os_scan_vs_openbas_vs_asp.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "19_os_scan_vs_openbas_vs_asp.svg",
+            "message": "Top-level visible <g> #11 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "19_os_scan_vs_openbas_vs_asp.svg",
+            "message": "9 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "19_os_scan_vs_openbas_vs_asp.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "20_section_summary.svg",
+            "message": "5 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "20_section_summary.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "21_swot.svg",
+            "message": "Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "21_swot.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: Filigran, On…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "21_swot.svg",
+            "message": "Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=48.0, y=328.0..352.0, 2 lines; <g> x=48.0, y=472.0..500.0, 2 lines; <g> x=48.0, y=540.0..564.0, 2 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "21_swot.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "21_swot.svg",
+            "message": "9 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "21_swot.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "22_conclusions.svg",
+            "message": "Reference SVG: detected 1 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "22_conclusions.svg",
+            "message": "Top-level visible <g> #7 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "22_conclusions.svg",
+            "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "22_conclusions.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "23_appendix_huntress.svg",
+            "message": "5 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "23_appendix_huntress.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "24_huntress.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "24_huntress.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: Huntress ven…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "24_huntress.svg",
+            "message": "Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=186.0..208.0, 2 lines; <g> x=834.0, y=454.0..476.0, 2 lines; <g> x=834.0, y=588.0..610.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "24_huntress.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "24_huntress.svg",
+            "message": "Top-level visible <g> #14 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "24_huntress.svg",
+            "message": "13 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "24_huntress.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "25_huntress_portal.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "25_huntress_portal.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: Huntress Por…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "25_huntress_portal.svg",
+            "message": "Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=186.0..230.0, 3 lines; <g> x=834.0, y=320.0..364.0, 3 lines; <g> x=834.0, y=454.0..498.0, 3 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "25_huntress_portal.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "25_huntress_portal.svg",
+            "message": "Top-level visible <g> #13 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "25_huntress_portal.svg",
+            "message": "12 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "25_huntress_portal.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "26_huntress_managed_edr.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "26_huntress_managed_edr.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: Huntress Man…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "26_huntress_managed_edr.svg",
+            "message": "Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=186.0..230.0, 3 lines; <g> x=834.0, y=320.0..364.0, 3 lines; <g> x=834.0, y=588.0..632.0, 3 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "26_huntress_managed_edr.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "26_huntress_managed_edr.svg",
+            "message": "Top-level visible <g> #14 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "26_huntress_managed_edr.svg",
+            "message": "13 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "26_huntress_managed_edr.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "27_huntress_managed_siem.svg",
+            "message": "Reference SVG: detected 2 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "27_huntress_managed_siem.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=696; text='Source: Huntress Man…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "27_huntress_managed_siem.svg",
+            "message": "Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=186.0..208.0, 2 lines; <g> x=834.0, y=342.0..364.0, 2 lines; <g> x=834.0, y=476.0..498.0, 2 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "27_huntress_managed_siem.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "27_huntress_managed_siem.svg",
+            "message": "Top-level visible <g> #14 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "27_huntress_managed_siem.svg",
+            "message": "13 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "27_huntress_managed_siem.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "28_os_threat_vs_huntress.svg",
+            "message": "Reference SVG: detected 3 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "28_os_threat_vs_huntress.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=834, y=282; text='190 vendors that sup…'), <text> (x=834, y=304; text='188 data integration…'), <text> (x=834, y=326; text='renowned OCSF integr…'), +1 more; use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "28_os_threat_vs_huntress.svg",
+            "message": "Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g> x=834.0, y=186.0..208.0, 2 lines; <g> x=834.0, y=378.0..400.0, 2 lines; <g> x=834.0, y=452.0..496.0, 3 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "28_os_threat_vs_huntress.svg",
+            "message": "Top-level visible <g> #7 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "28_os_threat_vs_huntress.svg",
+            "message": "Top-level visible <g> #9 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "28_os_threat_vs_huntress.svg",
+            "message": "Top-level visible <g> #11 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "28_os_threat_vs_huntress.svg",
+            "message": "9 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "28_os_threat_vs_huntress.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "29_appendix_nist.svg",
+            "message": "4 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "29_appendix_nist.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "30_nist_csf_category_reference.svg",
+            "message": "Reference SVG: detected 3 visible root-level <g> module(s) without explicit data-pptx-bounds (<g>; <g>; <g>); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates"
+          },
+          {
+            "file": "30_nist_csf_category_reference.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=48, y=680; text='Source: NIST Cyberse…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "30_nist_csf_category_reference.svg",
+            "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g> x=894.0, y=226.0..246.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "30_nist_csf_category_reference.svg",
+            "message": "Top-level visible <g> #13 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "30_nist_csf_category_reference.svg",
+            "message": "Top-level visible <g> #14 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "30_nist_csf_category_reference.svg",
+            "message": "Top-level visible <g> #15 has no id; object-level animation config cannot reference it"
+          },
+          {
+            "file": "30_nist_csf_category_reference.svg",
+            "message": "13 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <line> #3, <text> #4, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "30_nist_csf_category_reference.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          }
+        ]
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Arial, Helvetica, sans-serif",
+        "Georgia, Times New Roman, serif",
+        "Segoe UI, Arial, Helvetica, sans-serif"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 0,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "deck_motion": {
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.5,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": null,
+  "conversion_trace_path": null
+}

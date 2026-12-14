@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">NIST CSF 2.0</text>
+  <line x1="48" y1="54" x2="170" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Category Reference</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">All 22 categories. The two letters are the category code.</text>
+
+  <rect x="48" y="134" width="14" height="14" fill="#2C6E9F"/>
+  <text x="70" y="146" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#1A1A1A">Shared by OS Threat and Filigran</text>
+  <rect x="292" y="134" width="14" height="14" fill="#E8A33D"/>
+  <text x="314" y="146" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#1A1A1A">OS Threat only</text>
+  <rect x="430" y="134" width="14" height="14" fill="#F4A7C0"/>
+  <text x="452" y="146" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#1A1A1A">Filigran only</text>
+
+  <line x1="48" y1="164" x2="1232" y2="164" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#1A1A1A">
+    <text x="48" y="186">GOVERN</text>
+    <text x="448" y="186">IDENTIFY</text>
+    <text x="848" y="186">PROTECT</text>
+    <text x="48" y="502">DETECT</text>
+    <text x="448" y="364">RESPOND</text>
+    <text x="848" y="472">RECOVER</text>
+  </g>
+  <g stroke="#8A8F98" stroke-width="0.6">
+    <line x1="48" y1="194" x2="432" y2="194"/>
+    <line x1="448" y1="194" x2="832" y2="194"/>
+    <line x1="848" y1="194" x2="1232" y2="194"/>
+    <line x1="48" y1="510" x2="432" y2="510"/>
+    <line x1="448" y1="372" x2="832" y2="372"/>
+    <line x1="848" y1="480" x2="1232" y2="480"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15">
+    <rect x="48" y="204" width="384" height="40" fill="#F4F1EA"/>
+    <text x="62" y="230" fill="#1A1A1A">OC</text>
+    <text x="94" y="230" fill="#1A1A1A">Organizational Context</text>
+
+    <rect x="48" y="250" width="384" height="40" fill="#F4F1EA"/>
+    <text x="62" y="276" fill="#1A1A1A">RM</text>
+    <text x="94" y="276" fill="#1A1A1A">Risk Management Strategy</text>
+
+    <rect x="48" y="296" width="384" height="40" fill="#F4F1EA"/>
+    <text x="62" y="322" fill="#1A1A1A">RR</text>
+    <text x="94" y="322" fill="#1A1A1A">Roles, Responsibilities, and Authorities</text>
+
+    <rect x="48" y="342" width="384" height="40" fill="#F4F1EA"/>
+    <text x="62" y="368" fill="#1A1A1A">PO</text>
+    <text x="94" y="368" fill="#1A1A1A">Policy</text>
+
+    <rect x="48" y="388" width="384" height="40" fill="#F4F1EA"/>
+    <text x="62" y="414" fill="#1A1A1A">OV</text>
+    <text x="94" y="414" fill="#1A1A1A">Oversight</text>
+
+    <rect x="48" y="434" width="384" height="40" fill="#F4F1EA"/>
+    <text x="62" y="460" fill="#1A1A1A">SC</text>
+    <text x="94" y="460" fill="#1A1A1A">Cybersecurity Supply Chain Risk Management</text>
+
+    <rect x="48" y="520" width="384" height="40" fill="#2C6E9F"/>
+    <text x="62" y="546" fill="#FFFFFF">CM</text>
+    <text x="94" y="546" fill="#FFFFFF">Continuous Monitoring</text>
+
+    <rect x="48" y="566" width="384" height="40" fill="#2C6E9F"/>
+    <text x="62" y="592" fill="#FFFFFF">AE</text>
+    <text x="94" y="592" fill="#FFFFFF">Adverse Event Analysis</text>
+
+    <rect x="448" y="204" width="384" height="40" fill="#E8A33D"/>
+    <text x="462" y="230" fill="#1A1A1A">AM</text>
+    <text x="494" y="230" fill="#1A1A1A">Asset Management</text>
+
+    <rect x="448" y="250" width="384" height="40" fill="#2C6E9F"/>
+    <text x="462" y="276" fill="#FFFFFF">RA</text>
+    <text x="494" y="276" fill="#FFFFFF">Risk Assessment</text>
+
+    <rect x="448" y="296" width="384" height="40" fill="#F4A7C0"/>
+    <text x="462" y="322" fill="#1A1A1A">IM</text>
+    <text x="494" y="322" fill="#1A1A1A">Improvement</text>
+
+    <rect x="448" y="382" width="384" height="40" fill="#2C6E9F"/>
+    <text x="462" y="408" fill="#FFFFFF">MA</text>
+    <text x="494" y="408" fill="#FFFFFF">Incident Management</text>
+
+    <rect x="448" y="428" width="384" height="40" fill="#2C6E9F"/>
+    <text x="462" y="454" fill="#FFFFFF">AN</text>
+    <text x="494" y="454" fill="#FFFFFF">Incident Analysis</text>
+
+    <rect x="448" y="474" width="384" height="40" fill="#2C6E9F"/>
+    <text x="462" y="500" fill="#FFFFFF">CO</text>
+    <text x="494" y="500" fill="#FFFFFF">Incident Response Reporting and Communication</text>
+
+    <rect x="448" y="520" width="384" height="40" fill="#2C6E9F"/>
+    <text x="462" y="546" fill="#FFFFFF">MI</text>
+    <text x="494" y="546" fill="#FFFFFF">Incident Mitigation</text>
+
+    <rect x="848" y="204" width="384" height="56" fill="#F4F1EA"/>
+    <text x="862" y="226" fill="#1A1A1A">AA</text>
+    <text x="894" y="226" fill="#1A1A1A">Identity Management, Authentication,</text>
+    <text x="894" y="246" fill="#1A1A1A">and Access Control</text>
+
+    <rect x="848" y="266" width="384" height="40" fill="#F4A7C0"/>
+    <text x="862" y="292" fill="#1A1A1A">AT</text>
+    <text x="894" y="292" fill="#1A1A1A">Awareness and Training</text>
+
+    <rect x="848" y="312" width="384" height="40" fill="#F4F1EA"/>
+    <text x="862" y="338" fill="#1A1A1A">DS</text>
+    <text x="894" y="338" fill="#1A1A1A">Data Security</text>
+
+    <rect x="848" y="358" width="384" height="40" fill="#F4F1EA"/>
+    <text x="862" y="384" fill="#1A1A1A">PS</text>
+    <text x="894" y="384" fill="#1A1A1A">Platform Security</text>
+
+    <rect x="848" y="404" width="384" height="40" fill="#F4F1EA"/>
+    <text x="862" y="430" fill="#1A1A1A">IR</text>
+    <text x="894" y="430" fill="#1A1A1A">Technology Infrastructure Resilience</text>
+
+    <rect x="848" y="490" width="384" height="40" fill="#F4F1EA"/>
+    <text x="862" y="516" fill="#1A1A1A">RP</text>
+    <text x="894" y="516" fill="#1A1A1A">Incident Recovery Plan Execution</text>
+
+    <rect x="848" y="536" width="384" height="40" fill="#F4F1EA"/>
+    <text x="862" y="562" fill="#1A1A1A">CO</text>
+    <text x="894" y="562" fill="#1A1A1A">Incident Recovery Communication</text>
+  </g>
+
+  <text x="48" y="680" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20"><tspan fill="#2C6E9F" text-decoration="underline">NIST Cybersecurity Framework 2.0</tspan></a></text>
+  <text x="1232" y="680" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">30</text>
+</svg>

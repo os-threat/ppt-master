@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">INTEL 471 - ATTACK SURFACE PROTECTION</text>
+  <line x1="48" y1="54" x2="416" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Internet-facing assets, prioritized with threat intelligence</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Continuous discovery, OSINT, and CTI-led remediation.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <text x="48" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#8A8F98">FEATURES</text>
+  <line x1="48" y1="180" x2="740" y2="180" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+    <text x="48" y="204" font-size="15" fill="#1A1A1A">Identify internet-facing assets</text>
+    <text x="48" y="220" font-size="12" fill="#8A8F98">On-premises, multiple clouds, and shadow IT</text>
+    <text x="48" y="248" font-size="15" fill="#1A1A1A">Prioritize remediation</text>
+    <text x="48" y="264" font-size="12" fill="#8A8F98">CTI on actively targeted vulnerabilities and malware</text>
+    <text x="48" y="292" font-size="15" fill="#1A1A1A">Vulnerability insights</text>
+    <text x="48" y="308" font-size="12" fill="#8A8F98">NVD CVEs, exploit status, and forum discussion</text>
+    <text x="48" y="336" font-size="15" fill="#1A1A1A">Malware intelligence</text>
+    <text x="48" y="352" font-size="12" fill="#8A8F98">Families, malicious IPs, and C2 on your assets</text>
+    <text x="48" y="380" font-size="15" fill="#1A1A1A">Open source intelligence</text>
+    <text x="48" y="396" font-size="12" fill="#8A8F98">SHODAN, HaveIBeenPwned, and VirusTotal</text>
+    <text x="48" y="424" font-size="15" fill="#1A1A1A">Continuous asset discovery</text>
+    <text x="48" y="440" font-size="12" fill="#8A8F98">Exposed databases, cloud buckets, remote desktops</text>
+    <text x="48" y="468" font-size="15" fill="#1A1A1A">Monitor third-party attack surfaces</text>
+    <text x="48" y="484" font-size="12" fill="#8A8F98">Breach and vulnerability monitoring</text>
+
+    <text x="420" y="204" font-size="15" fill="#1A1A1A">Evaluate vendor security posture</text>
+    <text x="420" y="220" font-size="12" fill="#8A8F98">M&amp;A prospects and asset integration</text>
+    <text x="420" y="248" font-size="15" fill="#1A1A1A">Monitor policy compliance</text>
+    <text x="420" y="264" font-size="12" fill="#8A8F98">Subsidiary assets that expose you to risk</text>
+    <text x="420" y="292" font-size="15" fill="#1A1A1A">Track attacker infrastructure</text>
+    <text x="420" y="308" font-size="12" fill="#8A8F98">Exposed email and compromised credentials</text>
+    <text x="420" y="336" font-size="15" fill="#1A1A1A">Monitor over 200 OSINT sources</text>
+    <text x="420" y="352" font-size="12" fill="#8A8F98">IPs, domains, email addresses, and names</text>
+    <text x="420" y="380" font-size="15" fill="#1A1A1A">Alert for malware</text>
+    <text x="420" y="396" font-size="12" fill="#8A8F98">Domains, and assets hit by weaponized CVEs</text>
+    <text x="420" y="424" font-size="15" fill="#1A1A1A">Secure digital supply chain</text>
+    <text x="420" y="440" font-size="12" fill="#8A8F98">Third-party attack surfaces</text>
+    <text x="420" y="468" font-size="15" fill="#1A1A1A">High-fidelity technical intelligence</text>
+    <text x="420" y="484" font-size="12" fill="#8A8F98">IOCs from malware and C2 infrastructure</text>
+  </g>
+
+  <text x="48" y="520" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#2C6E9F">NIST CSF CATEGORIES ON THIS PRODUCT</text>
+  <text x="48" y="548" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">DE.CM    ID.AM    ID.RA</text>
+  <text x="48" y="576" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">Assets, continuous monitoring, and CTI-led remediation.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="196" r="11" fill="#C8102E"/>
+    <text x="812" y="200" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="192">Identify internet-facing assets</text>
+    <text x="834" y="214">On-premises, multiple clouds,</text>
+    <text x="834" y="236">including shadow IT.</text>
+
+    <circle cx="812" cy="310" r="11" fill="#C8102E"/>
+    <text x="812" y="314" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="306">Continuous asset discovery</text>
+    <text x="834" y="328">Exposed databases, cloud buckets,</text>
+    <text x="834" y="350">and remote desktops.</text>
+
+    <circle cx="812" cy="424" r="11" fill="#C8102E"/>
+    <text x="812" y="428" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="420">Prioritize remediation</text>
+    <text x="834" y="442">CTI on actively targeted</text>
+    <text x="834" y="464">vulnerabilities and malware.</text>
+
+    <circle cx="812" cy="538" r="11" fill="#C8102E"/>
+    <text x="812" y="542" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="534">Open source intelligence</text>
+    <text x="834" y="556">SHODAN, HaveIBeenPwned,</text>
+    <text x="834" y="578">and VirusTotal.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/competitor_profiles/00_Competitor_Product_Attack_Surface_Protection.md"><tspan fill="#2C6E9F" text-decoration="underline">Attack Surface Protection extract</tspan></a>, December 2026</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">13</text>
+</svg>

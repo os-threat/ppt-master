@@ -190,6 +190,14 @@ projects/*
 !projects/os_threat_ppt169_20260821/**
 projects/os_threat_ppt169_20260821/.preview/
 projects/os_threat_ppt169_20260821/.review/
+!projects/use_cases/
+!projects/use_cases/**
+projects/use_cases/.preview/
+projects/use_cases/.review/
+!projects/os_threat_competitor_analysis/
+!projects/os_threat_competitor_analysis/**
+projects/os_threat_competitor_analysis/.preview/
+projects/os_threat_competitor_analysis/.review/
 
 # Derived template review exports (local review only; never template input)
 skills/ppt-master/templates/brands/*/exports/

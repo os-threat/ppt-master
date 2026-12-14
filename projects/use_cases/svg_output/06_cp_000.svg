@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect id="master-paper" x="0" y="0" width="1280" height="720" fill="#F4F0E6" data-pptx-editable="false"/>
+  <rect id="master-top-rule" x="0" y="0" width="1280" height="6" fill="#B23A2E" data-pptx-editable="false"/>
+  <rect id="master-footer-rule" x="64" y="676" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <text id="master-mark" x="64" y="700" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">OS THREAT</text>
+  <text id="intro-kicker" x="64" y="36" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-editable="false">INTRODUCTION</text>
+  <text id="intro-who-head" x="330" y="176" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">WHO</text>
+  <text id="intro-use-head" x="626" y="176" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">REGULAR USE</text>
+  <text id="intro-stay-head" x="922" y="176" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">ALREADY IN USE</text>
+  <rect id="intro-head-rule" x="64" y="186" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+
+  <text x="64" y="74" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="26">Professionals: Introduction and Overview</text>
+  <text x="64" y="108" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Thirteen personas, each on a Mac, Linux, or Windows laptop. Scores sit on the following slides.</text>
+  <text x="64" y="128" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Open source. No license fee. Hosting, implementation, maintenance, and support can still cost money.</text>
+  <text x="64" y="148" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Filigran lists 9 NIST CSF categories and about 290 staff. OS Threat lists 8, has 5 staff, and is pre-funding. An organisation on Filigran can stay.</text>
+  <text x="64" y="208" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CP-001</text>
+  <text x="132" y="208" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Malware analysts</text>
+  <text x="330" y="208" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Company analyst. May use a disassembler.</text>
+  <text x="626" y="208" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Each sample: fingerprint, then the next job.</text>
+  <text x="922" y="208" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">The disassembler, when one view is enough.</text>
+  <rect x="64" y="218" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="242" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CP-002</text>
+  <text x="132" y="242" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Pen testers</text>
+  <text x="330" y="242" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Authorised tester. Can start from a domain.</text>
+  <text x="626" y="242" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Each engagement: one command, or a sequence.</text>
+  <text x="922" y="242" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">One CLI tool, OpenBAS, a product, or Maltego.</text>
+  <rect x="64" y="252" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="276" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CP-003</text>
+  <text x="132" y="276" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Researchers</text>
+  <text x="330" y="276" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">One researcher. Many have a SIEM and EDR.</text>
+  <text x="626" y="276" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">When the week crosses jobs, in one install.</text>
+  <text x="922" y="276" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">The SIEM and EDR, OpenCTI, or OpenBAS.</text>
+  <rect x="64" y="286" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="310" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CP-004</text>
+  <text x="132" y="310" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Threat hunters</text>
+  <text x="330" y="310" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">From intel. Inbound TAXII assumed, if funded.</text>
+  <text x="626" y="310" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Each drop: detection, surface, and the SIEM.</text>
+  <text x="922" y="310" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">The SIEM, a portal, OpenCTI, or OpenBAS.</text>
+  <rect x="64" y="320" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="344" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CP-005</text>
+  <text x="132" y="344" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Forensic analysts</text>
+  <text x="330" y="344" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Own log and disk tools. This app is the report.</text>
+  <text x="626" y="344" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">End of each exam: the narrative and the send.</text>
+  <text x="922" y="344" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">A written report, or OpenCTI for a sighting.</text>
+  <rect x="64" y="354" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="378" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CP-006</text>
+  <text x="132" y="378" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">CSIRT members</text>
+  <text x="330" y="378" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">CSIRT member. Supports more than one company.</text>
+  <text x="626" y="378" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Every incident. The next company stays apart.</text>
+  <text x="922" y="378" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">The ticket tool, or OpenCTI for a sighting.</text>
+  <rect x="64" y="388" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="412" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CP-007</text>
+  <text x="132" y="412" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Incident responders</text>
+  <text x="330" y="412" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">One enterprise. ServiceNow is one example.</text>
+  <text x="626" y="412" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Beside the tracker, for one of four jobs.</text>
+  <text x="922" y="412" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">The tracker, when the ticket is the whole job.</text>
+  <rect x="64" y="422" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="446" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CP-008</text>
+  <text x="132" y="446" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Managed providers</text>
+  <text x="330" y="446" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Second-level. Several customers, one laptop.</text>
+  <text x="626" y="446" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Each escalation. TAXII for a national report.</text>
+  <text x="922" y="446" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">A per-customer ticket tool, or OpenCTI.</text>
+  <rect x="64" y="456" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="480" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CP-009</text>
+  <text x="132" y="480" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Consultants</text>
+  <text x="330" y="480" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Several customers. Opens the part required.</text>
+  <text x="626" y="480" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Next customer and next job, on the laptop.</text>
+  <text x="922" y="480" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">The customer's one product, or Filigran.</text>
+  <rect x="64" y="490" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="514" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CP-010</text>
+  <text x="132" y="514" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">SOC personnel</text>
+  <text x="330" y="514" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">One enterprise. Commercial systems stay.</text>
+  <text x="626" y="514" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">On that stack, from an OCSF summary.</text>
+  <text x="922" y="514" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Commercial tools. No private connector.</text>
+  <rect x="64" y="524" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="548" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CP-011</text>
+  <text x="132" y="548" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Analysts</text>
+  <text x="330" y="548" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">One employer. The week can cross those jobs.</text>
+  <text x="626" y="548" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">As the week changes, from parts on the laptop.</text>
+  <text x="922" y="548" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">One known product, or Filigran.</text>
+  <rect x="64" y="558" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="582" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CP-012</text>
+  <text x="132" y="582" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Sharing members</text>
+  <text x="330" y="582" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Member. Standards often sit in separate tools.</text>
+  <text x="626" y="582" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">When local work must become a shared record.</text>
+  <text x="922" y="582" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">A portal that will not take STIX or TAXII.</text>
+  <rect x="64" y="592" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="616" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CP-013</text>
+  <text x="132" y="616" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">Standards groups</text>
+  <text x="330" y="616" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">At MITRE, OASIS, or on a cyber standard.</text>
+  <text x="626" y="616" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">When the standard must show in a record.</text>
+  <text x="922" y="616" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">One upstream project, OpenBAS, or Filigran.</text>
+  <rect x="64" y="626" width="1152" height="1" fill="#D9D2C5"/>
+  <a id="source-citation" href="https://github.com/os-threat/competitors_and_use_cases/blob/main/use_cases/CP-000-use_case_intro_and_overview_for_cybersecurity_professionals.md">
+    <text x="168" y="700" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="11" text-decoration="underline">CP-000-use_case_intro_and_overview_for_cybersecurity_professionals</text>
+  </a>
+  <text x="1160" y="700" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12">6</text>
+</svg>

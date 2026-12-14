@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">OS THREAT vs 8 COMPETITORS</text>
+  <line x1="48" y1="54" x2="312" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Broader Capability than Most on Launch, But Not Quite Equivalent to OpenCTI</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">The Only Two Open Source Platforms are Both the Best in the Market</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">
+    <text x="48" y="162">Category</text>
+    <text x="513" y="162" text-anchor="middle">OS Threat</text>
+    <text x="643" y="162" text-anchor="middle">Filigran</text>
+    <text x="773" y="162" text-anchor="middle">Intel 471</text>
+    <text x="903" y="162" text-anchor="middle">GateWatcher</text>
+    <text x="1033" y="162" text-anchor="middle">NetWitness</text>
+    <text x="1163" y="162" text-anchor="middle">Ontic</text>
+  </g>
+  <line x1="48" y1="174" x2="1232" y2="174" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1A1A1A">
+    <text x="48" y="196">DE.AE Adverse Event Analysis</text>
+    <text x="513" y="196" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="643" y="196" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="773" y="196" text-anchor="middle">yes</text>
+    <text x="903" y="196" text-anchor="middle">yes</text>
+    <text x="1033" y="196" text-anchor="middle">yes</text>
+    <text x="1163" y="196" text-anchor="middle">yes</text>
+    <line x1="48" y1="208" x2="1232" y2="208" stroke="#8A8F98" stroke-width="0.45"/>
+
+    <text x="48" y="220">DE.CM Continuous Monitoring</text>
+    <text x="513" y="220" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="643" y="220" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="773" y="220" text-anchor="middle">yes</text>
+    <text x="903" y="220" text-anchor="middle">yes</text>
+    <text x="1033" y="220" text-anchor="middle">yes</text>
+    <text x="1163" y="220" text-anchor="middle">yes</text>
+    <line x1="48" y1="232" x2="1232" y2="232" stroke="#8A8F98" stroke-width="0.45"/>
+
+    <text x="48" y="244">ID.AM Asset Management</text>
+    <text x="513" y="244" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="773" y="244" text-anchor="middle">yes</text>
+    <text x="903" y="244" text-anchor="middle">yes</text>
+    <text x="1033" y="244" text-anchor="middle">yes</text>
+    <line x1="48" y1="256" x2="1232" y2="256" stroke="#8A8F98" stroke-width="0.45"/>
+
+    <text x="48" y="268">ID.IM Improvement</text>
+    <text x="643" y="268" text-anchor="middle" fill="#E8A33D">yes</text>
+    <line x1="48" y1="280" x2="1232" y2="280" stroke="#8A8F98" stroke-width="0.45"/>
+
+    <text x="48" y="292">ID.RA Risk Assessment</text>
+    <text x="513" y="292" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="643" y="292" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="773" y="292" text-anchor="middle">yes</text>
+    <text x="903" y="292" text-anchor="middle">yes</text>
+    <text x="1163" y="292" text-anchor="middle">yes</text>
+    <line x1="48" y1="304" x2="1232" y2="304" stroke="#8A8F98" stroke-width="0.45"/>
+
+    <text x="48" y="316">PR.AT Awareness and Training</text>
+    <text x="643" y="316" text-anchor="middle" fill="#E8A33D">yes</text>
+    <line x1="48" y1="328" x2="1232" y2="328" stroke="#8A8F98" stroke-width="0.45"/>
+
+    <text x="48" y="340">PR.IR Technology Infrastructure Resilience</text>
+    <text x="903" y="340" text-anchor="middle">yes</text>
+    <text x="1033" y="340" text-anchor="middle">yes</text>
+    <line x1="48" y1="352" x2="1232" y2="352" stroke="#8A8F98" stroke-width="0.45"/>
+
+    <text x="48" y="364">PR.PS Platform Security</text>
+    <text x="1033" y="364" text-anchor="middle">yes</text>
+    <line x1="48" y1="376" x2="1232" y2="376" stroke="#8A8F98" stroke-width="0.45"/>
+
+    <text x="48" y="388">RS.AN Incident Analysis</text>
+    <text x="513" y="388" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="643" y="388" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="903" y="388" text-anchor="middle">yes</text>
+    <line x1="48" y1="400" x2="1232" y2="400" stroke="#8A8F98" stroke-width="0.45"/>
+
+    <text x="48" y="412">RS.CO Incident Response Reporting and Communication</text>
+    <text x="513" y="412" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="643" y="412" text-anchor="middle" fill="#E8A33D">yes</text>
+    <line x1="48" y1="424" x2="1232" y2="424" stroke="#8A8F98" stroke-width="0.45"/>
+
+    <text x="48" y="436">RS.MA Incident Management</text>
+    <text x="513" y="436" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="643" y="436" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="903" y="436" text-anchor="middle">yes</text>
+    <text x="1033" y="436" text-anchor="middle">yes</text>
+    <line x1="48" y1="448" x2="1232" y2="448" stroke="#8A8F98" stroke-width="0.45"/>
+
+    <text x="48" y="460">RS.MI Incident Mitigation</text>
+    <text x="513" y="460" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="643" y="460" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="1033" y="460" text-anchor="middle">yes</text>
+  </g>
+  <line x1="48" y1="472" x2="1232" y2="472" stroke="#1A1A1A" stroke-width="1.0"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1A1A1A">
+    <text x="48" y="494">Listed categories</text>
+    <text x="513" y="494" text-anchor="middle" fill="#2C6E9F">8</text>
+    <text x="643" y="494" text-anchor="middle" fill="#E8A33D">9</text>
+    <text x="773" y="494" text-anchor="middle">4</text>
+    <text x="903" y="494" text-anchor="middle">7</text>
+    <text x="1033" y="494" text-anchor="middle">7</text>
+    <text x="1163" y="494" text-anchor="middle">3</text>
+  </g>
+  <line x1="48" y1="508" x2="1232" y2="508" stroke="#1A1A1A" stroke-width="1.0"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <text x="48" y="546">Intel 471 lists four names on products. Attack Surface Protection has DE.CM, ID.AM, and ID.RA. TITAN has DE.AE and ID.RA. No fifth category.</text>
+    <text x="48" y="574">GateWatcher and NetWitness list PR.IR at company level. NetWitness also lists PR.PS. Neither product page assigns them.</text>
+    <text x="48" y="602">Filigran alone lists ID.IM and PR.AT. ID.AM is also listed by Intel 471, GateWatcher, and NetWitness. Only OS Threat and Filigran list RS.CO.</text>
+  </g>
+
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/competitive_analysis/OS-Threat-vs-All-Competitors.md"><tspan fill="#2C6E9F" text-decoration="underline">OS Threat vs all competitors, company category table</tspan></a></text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">18</text>
+</svg>

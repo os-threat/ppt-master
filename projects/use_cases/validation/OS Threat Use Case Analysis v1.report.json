@@ -1,0 +1,788 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed-with-warnings",
+  "output": {
+    "path": "C:\\projects\\ppt-master\\projects\\use_cases\\exports\\OS Threat Use Case Analysis v1.pptx",
+    "bytes": 113900
+  },
+  "source": {
+    "svg_slide_count": 38,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "dc12e0c472b16e76fffde6e8240bd5052a9a2345bc022b0b6f3c39a1bab9a6cf",
+      "file_count": 38,
+      "files": [
+        {
+          "file": "01_title.svg",
+          "sha256": "2abe2e8bf3a19a2076420b7028ed51a4804af8455bac7c44734945746c47ba28"
+        },
+        {
+          "file": "02_contents.svg",
+          "sha256": "0cb1abc781b1e10275375d8b550ebbb36ed6fb0ba685cfe77827adb582da9fa5"
+        },
+        {
+          "file": "03_overview.svg",
+          "sha256": "bffc58ccb922eb282390aca01b83507a0e21a6db80906725bbae4d06bc1a6492"
+        },
+        {
+          "file": "04_scoring_levels.svg",
+          "sha256": "2db6fa736c6075d6ab82c6a289789c55a5bf55a8a35ee44dac9b83b3b3c84ef2"
+        },
+        {
+          "file": "05_section_professionals.svg",
+          "sha256": "14e1a8f9b5826c5de4e7c0a1784a3b8786d70d68d1fd2ada0d166cdff779e994"
+        },
+        {
+          "file": "06_cp_000.svg",
+          "sha256": "a2fbfe1b08b02091898ff58ba328b854d03f67b138ac199654dc3b98f0c019f4"
+        },
+        {
+          "file": "07_cp_001.svg",
+          "sha256": "8490e389eebfcb1a489b10e3d81109f0f223784c9c27e0f6ad56f6c7f404ccd1"
+        },
+        {
+          "file": "08_cp_002.svg",
+          "sha256": "db67724f2cc1c0752ff92cd01e55b6a4f75dafb63c900c52a5aa751b8af4406f"
+        },
+        {
+          "file": "09_cp_003.svg",
+          "sha256": "9f6a456bcece24cd9da97cd9b0107c4765a50f1c28eb914b6c5295ad0cb8be25"
+        },
+        {
+          "file": "10_cp_004.svg",
+          "sha256": "241ce411c059d055a556592a3c76d328ec3a0e2eb392b12978858ea10e230925"
+        },
+        {
+          "file": "11_cp_005.svg",
+          "sha256": "b9f2746efd54665dd02c537618424343d25b47d428bf1a534a9f743d6c396a75"
+        },
+        {
+          "file": "12_cp_006.svg",
+          "sha256": "4fceff5d2f688337b091c4b6becfb23a79f696c7b775bafcadc299ba75ff9e7d"
+        },
+        {
+          "file": "13_cp_007.svg",
+          "sha256": "b1de86ab03e458185e3cb4def8786ee46e5b0ccc35c9ca14664e411cff6fcdef"
+        },
+        {
+          "file": "14_cp_008.svg",
+          "sha256": "778a907b779469ffe84b0e95789f37786cd054702241f0e9dfce1be0a659e090"
+        },
+        {
+          "file": "15_cp_009.svg",
+          "sha256": "96a080783f304e8f6acda26325bcff1baa1f588467bf1da6f990051468ef5e9f"
+        },
+        {
+          "file": "16_cp_010.svg",
+          "sha256": "724f6431eb31222817ab918a26dc02d473fd0680fd8481ffd0279b56339fcdaa"
+        },
+        {
+          "file": "17_cp_011.svg",
+          "sha256": "075445c9bb4af1723923afec1c5bee247bf99df281f11333dc3c72ef40801b4a"
+        },
+        {
+          "file": "18_cp_012.svg",
+          "sha256": "348dee6de47f516b22ca877a9fd21e01e8465681551846049d9e85ea14d4bbb3"
+        },
+        {
+          "file": "19_cp_013.svg",
+          "sha256": "31df48ca7b8e9f853952d000310639728a598d2b7265f7d004aa90a9bae667ed"
+        },
+        {
+          "file": "20_section_education.svg",
+          "sha256": "ac0faf84a4972549552d2ecca9eca320d93ba50f184d24e1d8a3bde3f3feb67b"
+        },
+        {
+          "file": "21_ce_000.svg",
+          "sha256": "3d27b78449e02a8ef1ec99ee4f8e2888c19e940495de9da4af7d98915236f787"
+        },
+        {
+          "file": "22_ce_001.svg",
+          "sha256": "f69491cec1d8e713c1ae3767e5a902ab1ec38ef89ab28cbe8bdcdc1145032383"
+        },
+        {
+          "file": "23_ce_002.svg",
+          "sha256": "b30e01c84a559b9b6f9942eb6504ad9f2427eedd9f6f930edfbb8da2e73c40d3"
+        },
+        {
+          "file": "24_ce_003.svg",
+          "sha256": "02d9e97ddf8ac20d16d93a28d951c2e36fc21061385e97868fd266b44208a330"
+        },
+        {
+          "file": "25_ce_004.svg",
+          "sha256": "a310a9b98f8e7d6bc7c1e37afb2af4e670ea8647103e61447ec1e6c1f9231eae"
+        },
+        {
+          "file": "26_section_enterprises.svg",
+          "sha256": "09cc76825ff7c0c7e463e951de5d78690c436dc26530a2faec2e568058fa6d4b"
+        },
+        {
+          "file": "27_ent_000.svg",
+          "sha256": "0d4382b95383334972e691e25a1621ee92d2668c3cad4befb026310838b2d26d"
+        },
+        {
+          "file": "28_ent_001.svg",
+          "sha256": "72b2df19204626061820ab954d7e4497aa488473846caa45add6cb74cd848311"
+        },
+        {
+          "file": "29_ent_002.svg",
+          "sha256": "fc0a0fb3db71a47aa63efeed1c89c5fdb3f3abed0cb368f3cf0698943a998fcf"
+        },
+        {
+          "file": "30_ent_003.svg",
+          "sha256": "3e9a41234cbc79653409c9dfc9960ca1e0fbd200175c5f141e5009a087513f5d"
+        },
+        {
+          "file": "31_ent_004.svg",
+          "sha256": "5fd4fa897cbe7e2164f81176bb411ee18f0fd96307ef4b4d4e94c2fa3a693e36"
+        },
+        {
+          "file": "32_ent_005.svg",
+          "sha256": "bafd8119a49bf94c8a9ae0db1e1ac90f4cfe5c95c621f90afa48150e011c17d8"
+        },
+        {
+          "file": "33_ent_006.svg",
+          "sha256": "a4acad3099b6da46abfe7219ca296d0d077adf1b7b2e579bedda0854fa8abf23"
+        },
+        {
+          "file": "34_section_summary.svg",
+          "sha256": "c1dac048f62fb09a578e0a53ba6b70fd7b48f5395bf6afcbd28a4f833a324cf0"
+        },
+        {
+          "file": "35_summary_professionals.svg",
+          "sha256": "37fee33f1ed08d55ab6773cd7060fb4054edb5035b598da02fbedf68b7327e2b"
+        },
+        {
+          "file": "36_summary_education.svg",
+          "sha256": "6e3d79d246714a45c5cfe948772ee91f9accf7cc6a9e380c914d0e01d7b86b53"
+        },
+        {
+          "file": "37_summary_enterprises.svg",
+          "sha256": "7385ed7124f962c76b4affebedb6e79ebfb0986be8514b9d4f1233dd8e9e48f9"
+        },
+        {
+          "file": "38_summary_all.svg",
+          "sha256": "f135b9fdceeb02094fd37d2db2dec33998837dae100b8170ac4def9af7b2a78d"
+        }
+      ]
+    }
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 38,
+    "notes": 0,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "quality_gate": "passed",
+    "quality_warnings": "warning",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "c:\\projects\\ppt-master\\projects\\use_cases\\validation\\svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "dc12e0c472b16e76fffde6e8240bd5052a9a2345bc022b0b6f3c39a1bab9a6cf",
+      "file_count": 38,
+      "files": [
+        {
+          "file": "01_title.svg",
+          "sha256": "2abe2e8bf3a19a2076420b7028ed51a4804af8455bac7c44734945746c47ba28"
+        },
+        {
+          "file": "02_contents.svg",
+          "sha256": "0cb1abc781b1e10275375d8b550ebbb36ed6fb0ba685cfe77827adb582da9fa5"
+        },
+        {
+          "file": "03_overview.svg",
+          "sha256": "bffc58ccb922eb282390aca01b83507a0e21a6db80906725bbae4d06bc1a6492"
+        },
+        {
+          "file": "04_scoring_levels.svg",
+          "sha256": "2db6fa736c6075d6ab82c6a289789c55a5bf55a8a35ee44dac9b83b3b3c84ef2"
+        },
+        {
+          "file": "05_section_professionals.svg",
+          "sha256": "14e1a8f9b5826c5de4e7c0a1784a3b8786d70d68d1fd2ada0d166cdff779e994"
+        },
+        {
+          "file": "06_cp_000.svg",
+          "sha256": "a2fbfe1b08b02091898ff58ba328b854d03f67b138ac199654dc3b98f0c019f4"
+        },
+        {
+          "file": "07_cp_001.svg",
+          "sha256": "8490e389eebfcb1a489b10e3d81109f0f223784c9c27e0f6ad56f6c7f404ccd1"
+        },
+        {
+          "file": "08_cp_002.svg",
+          "sha256": "db67724f2cc1c0752ff92cd01e55b6a4f75dafb63c900c52a5aa751b8af4406f"
+        },
+        {
+          "file": "09_cp_003.svg",
+          "sha256": "9f6a456bcece24cd9da97cd9b0107c4765a50f1c28eb914b6c5295ad0cb8be25"
+        },
+        {
+          "file": "10_cp_004.svg",
+          "sha256": "241ce411c059d055a556592a3c76d328ec3a0e2eb392b12978858ea10e230925"
+        },
+        {
+          "file": "11_cp_005.svg",
+          "sha256": "b9f2746efd54665dd02c537618424343d25b47d428bf1a534a9f743d6c396a75"
+        },
+        {
+          "file": "12_cp_006.svg",
+          "sha256": "4fceff5d2f688337b091c4b6becfb23a79f696c7b775bafcadc299ba75ff9e7d"
+        },
+        {
+          "file": "13_cp_007.svg",
+          "sha256": "b1de86ab03e458185e3cb4def8786ee46e5b0ccc35c9ca14664e411cff6fcdef"
+        },
+        {
+          "file": "14_cp_008.svg",
+          "sha256": "778a907b779469ffe84b0e95789f37786cd054702241f0e9dfce1be0a659e090"
+        },
+        {
+          "file": "15_cp_009.svg",
+          "sha256": "96a080783f304e8f6acda26325bcff1baa1f588467bf1da6f990051468ef5e9f"
+        },
+        {
+          "file": "16_cp_010.svg",
+          "sha256": "724f6431eb31222817ab918a26dc02d473fd0680fd8481ffd0279b56339fcdaa"
+        },
+        {
+          "file": "17_cp_011.svg",
+          "sha256": "075445c9bb4af1723923afec1c5bee247bf99df281f11333dc3c72ef40801b4a"
+        },
+        {
+          "file": "18_cp_012.svg",
+          "sha256": "348dee6de47f516b22ca877a9fd21e01e8465681551846049d9e85ea14d4bbb3"
+        },
+        {
+          "file": "19_cp_013.svg",
+          "sha256": "31df48ca7b8e9f853952d000310639728a598d2b7265f7d004aa90a9bae667ed"
+        },
+        {
+          "file": "20_section_education.svg",
+          "sha256": "ac0faf84a4972549552d2ecca9eca320d93ba50f184d24e1d8a3bde3f3feb67b"
+        },
+        {
+          "file": "21_ce_000.svg",
+          "sha256": "3d27b78449e02a8ef1ec99ee4f8e2888c19e940495de9da4af7d98915236f787"
+        },
+        {
+          "file": "22_ce_001.svg",
+          "sha256": "f69491cec1d8e713c1ae3767e5a902ab1ec38ef89ab28cbe8bdcdc1145032383"
+        },
+        {
+          "file": "23_ce_002.svg",
+          "sha256": "b30e01c84a559b9b6f9942eb6504ad9f2427eedd9f6f930edfbb8da2e73c40d3"
+        },
+        {
+          "file": "24_ce_003.svg",
+          "sha256": "02d9e97ddf8ac20d16d93a28d951c2e36fc21061385e97868fd266b44208a330"
+        },
+        {
+          "file": "25_ce_004.svg",
+          "sha256": "a310a9b98f8e7d6bc7c1e37afb2af4e670ea8647103e61447ec1e6c1f9231eae"
+        },
+        {
+          "file": "26_section_enterprises.svg",
+          "sha256": "09cc76825ff7c0c7e463e951de5d78690c436dc26530a2faec2e568058fa6d4b"
+        },
+        {
+          "file": "27_ent_000.svg",
+          "sha256": "0d4382b95383334972e691e25a1621ee92d2668c3cad4befb026310838b2d26d"
+        },
+        {
+          "file": "28_ent_001.svg",
+          "sha256": "72b2df19204626061820ab954d7e4497aa488473846caa45add6cb74cd848311"
+        },
+        {
+          "file": "29_ent_002.svg",
+          "sha256": "fc0a0fb3db71a47aa63efeed1c89c5fdb3f3abed0cb368f3cf0698943a998fcf"
+        },
+        {
+          "file": "30_ent_003.svg",
+          "sha256": "3e9a41234cbc79653409c9dfc9960ca1e0fbd200175c5f141e5009a087513f5d"
+        },
+        {
+          "file": "31_ent_004.svg",
+          "sha256": "5fd4fa897cbe7e2164f81176bb411ee18f0fd96307ef4b4d4e94c2fa3a693e36"
+        },
+        {
+          "file": "32_ent_005.svg",
+          "sha256": "bafd8119a49bf94c8a9ae0db1e1ac90f4cfe5c95c621f90afa48150e011c17d8"
+        },
+        {
+          "file": "33_ent_006.svg",
+          "sha256": "a4acad3099b6da46abfe7219ca296d0d077adf1b7b2e579bedda0854fa8abf23"
+        },
+        {
+          "file": "34_section_summary.svg",
+          "sha256": "c1dac048f62fb09a578e0a53ba6b70fd7b48f5395bf6afcbd28a4f833a324cf0"
+        },
+        {
+          "file": "35_summary_professionals.svg",
+          "sha256": "37fee33f1ed08d55ab6773cd7060fb4054edb5035b598da02fbedf68b7327e2b"
+        },
+        {
+          "file": "36_summary_education.svg",
+          "sha256": "6e3d79d246714a45c5cfe948772ee91f9accf7cc6a9e380c914d0e01d7b86b53"
+        },
+        {
+          "file": "37_summary_enterprises.svg",
+          "sha256": "7385ed7124f962c76b4affebedb6e79ebfb0986be8514b9d4f1233dd8e9e48f9"
+        },
+        {
+          "file": "38_summary_all.svg",
+          "sha256": "f135b9fdceeb02094fd37d2db2dec33998837dae100b8170ac4def9af7b2a78d"
+        }
+      ]
+    },
+    "summary": {
+      "total": 38,
+      "passed": 0,
+      "warnings": 38,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 89,
+        "issues": [
+          {
+            "file": "01_title.svg",
+            "message": "9 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "01_title.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "02_contents.svg",
+            "message": "17 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "02_contents.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "03_overview.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=88, y=392; text='The share who downlo…'), <text> (x=680, y=392; text='The share who use it…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "03_overview.svg",
+            "message": "25 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "03_overview.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "04_scoring_levels.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=64, y=630; text='Level 0 stays out of…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "04_scoring_levels.svg",
+            "message": "46 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "04_scoring_levels.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "05_section_professionals.svg",
+            "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "05_section_professionals.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "06_cp_000.svg",
+            "message": "92 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "06_cp_000.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "07_cp_001.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "07_cp_001.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "08_cp_002.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "08_cp_002.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "09_cp_003.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "09_cp_003.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "10_cp_004.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=220, y=568; text='Scans for exposure, …'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "10_cp_004.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "10_cp_004.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "11_cp_005.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "11_cp_005.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "12_cp_006.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "12_cp_006.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "13_cp_007.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "13_cp_007.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "14_cp_008.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "14_cp_008.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "15_cp_009.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=220, y=484; text='An engagement can re…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "15_cp_009.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "15_cp_009.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "16_cp_010.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=220, y=400; text='Stays in the commerc…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "16_cp_010.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "16_cp_010.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "17_cp_011.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "17_cp_011.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "18_cp_012.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "18_cp_012.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "19_cp_013.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=220, y=568; text='Selects the objects,…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "19_cp_013.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "19_cp_013.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "20_section_education.svg",
+            "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "20_section_education.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "21_ce_000.svg",
+            "message": "38 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "21_ce_000.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "22_ce_001.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "22_ce_001.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "23_ce_002.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "23_ce_002.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "24_ce_003.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "24_ce_003.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "25_ce_004.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=220, y=568; text='Builds an incident o…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "25_ce_004.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "25_ce_004.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "26_section_enterprises.svg",
+            "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "26_section_enterprises.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "27_ent_000.svg",
+            "message": "51 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "27_ent_000.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "28_ent_001.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=220, y=316; text='Uses it as the cours…'), <text> (x=220, y=568; text='Academic staff teach…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "28_ent_001.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "28_ent_001.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "29_ent_002.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=220, y=400; text='Stays with an existi…'), <text> (x=220, y=568; text='A candidate can prod…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "29_ent_002.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "29_ent_002.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "30_ent_003.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=220, y=316; text='Uses it on the enter…'), <text> (x=220, y=568; text='Copies iframe object…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "30_ent_003.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "30_ent_003.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "31_ent_004.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=220, y=568; text='Runs CSET for IT and…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "31_ent_004.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "31_ent_004.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "32_ent_005.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=220, y=484; text='No other tool suppor…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "32_ent_005.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "32_ent_005.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "33_ent_006.svg",
+            "message": "Cannot verify root viewBox bounds for visible text with unsupported or unresolved geometry: <text> (x=220, y=316; text=\"Uses it on OASIS's m…\"), <text> (x=220, y=484; text='The user said one ap…'); use supported explicit text positioning when page fit matters"
+          },
+          {
+            "file": "33_ent_006.svg",
+            "message": "28 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "33_ent_006.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "34_section_summary.svg",
+            "message": "8 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "34_section_summary.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "35_summary_professionals.svg",
+            "message": "106 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "35_summary_professionals.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "36_summary_education.svg",
+            "message": "70 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "36_summary_education.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "37_summary_enterprises.svg",
+            "message": "78 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "37_summary_enterprises.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          },
+          {
+            "file": "38_summary_all.svg",
+            "message": "146 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"master-top-rule\">, <rect id=\"master-footer-rule\">, <text id=\"master-mark\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "38_summary_all.svg",
+            "message": "page SVG is missing root data-pptx-page-role"
+          }
+        ]
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Calibri, Arial, sans-serif",
+        "Georgia, Times New Roman, serif"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 0,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "deck_motion": {
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.5,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": null,
+  "conversion_trace_path": null
+}

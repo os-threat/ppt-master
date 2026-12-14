@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect id="master-paper" x="0" y="0" width="1280" height="720" fill="#F4F0E6" data-pptx-editable="false"/>
+  <rect id="master-top-rule" x="0" y="0" width="1280" height="6" fill="#B23A2E" data-pptx-editable="false"/>
+  <rect id="master-footer-rule" x="64" y="676" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <text id="master-mark" x="64" y="700" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">OS THREAT</text>
+  <text x="64" y="36" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-editable="false">SUMMARY</text>
+  <rect x="860" y="28" width="160" height="64" fill="#EFEAE0" stroke="#D9D2C5" stroke-width="1" data-pptx-editable="false"/>
+  <rect x="1036" y="28" width="180" height="64" fill="#EFEAE0" stroke="#D9D2C5" stroke-width="1" data-pptx-editable="false"/>
+  <text x="872" y="48" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">WILL INSTALL</text>
+  <text x="1048" y="48" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">WILL USE</text>
+  <text x="64" y="156" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">WILL INSTALL</text>
+  <text x="64" y="298" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">WILL USE</text>
+  <text x="64" y="72" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="28">Enterprises</text>
+  <text x="940" y="76" text-anchor="middle" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="20">76.7%</text>
+  <text x="1126" y="76" text-anchor="middle" fill="#B23A2E" font-family="Georgia, Times New Roman, serif" font-size="20">70%</text>
+  <text x="64" y="112" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="16">OASIS leads both axes at 100%. Universities and the standards backers are level at 80%. MITRE is level at 60%.</text>
+      <line x1="220" y1="168" x2="220" y2="262" stroke="#D9D2C5" stroke-width="1"/>
+      <line x1="384" y1="168" x2="384" y2="262" stroke="#E7E1D6" stroke-width="1"/>
+      <line x1="548" y1="168" x2="548" y2="262" stroke="#E7E1D6" stroke-width="1"/>
+      <line x1="712" y1="168" x2="712" y2="262" stroke="#E7E1D6" stroke-width="1"/>
+      <line x1="876" y1="168" x2="876" y2="262" stroke="#E7E1D6" stroke-width="1"/>
+      <line x1="1040" y1="168" x2="1040" y2="262" stroke="#E7E1D6" stroke-width="1"/>
+      <text x="72" y="179" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">ENT-001</text>
+      <rect x="220" y="168" width="656" height="11" fill="#1C1C1C"/>
+      <text x="72" y="194" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">ENT-002</text>
+      <rect x="220" y="183" width="656" height="11" fill="#1C1C1C"/>
+      <text x="72" y="209" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">ENT-003</text>
+      <rect x="220" y="198" width="656" height="11" fill="#1C1C1C"/>
+      <text x="72" y="224" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">ENT-004</text>
+      <rect x="220" y="213" width="492" height="11" fill="#1C1C1C"/>
+      <text x="72" y="239" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">ENT-005</text>
+      <rect x="220" y="228" width="492" height="11" fill="#1C1C1C"/>
+      <text x="72" y="254" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">ENT-006</text>
+      <rect x="220" y="243" width="820" height="11" fill="#1C1C1C"/>
+
+      <line x1="220" y1="262" x2="1040" y2="262" stroke="#D9D2C5" stroke-width="1"/>
+      <line x1="220" y1="262" x2="220" y2="266" stroke="#D9D2C5" stroke-width="1"/>
+      <text x="220" y="276" text-anchor="middle" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">0%</text>
+      <line x1="384" y1="262" x2="384" y2="266" stroke="#D9D2C5" stroke-width="1"/>
+      <text x="384" y="276" text-anchor="middle" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">20%</text>
+      <line x1="548" y1="262" x2="548" y2="266" stroke="#D9D2C5" stroke-width="1"/>
+      <text x="548" y="276" text-anchor="middle" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">40%</text>
+      <line x1="712" y1="262" x2="712" y2="266" stroke="#D9D2C5" stroke-width="1"/>
+      <text x="712" y="276" text-anchor="middle" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">60%</text>
+      <line x1="876" y1="262" x2="876" y2="266" stroke="#D9D2C5" stroke-width="1"/>
+      <text x="876" y="276" text-anchor="middle" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">80%</text>
+      <line x1="1040" y1="262" x2="1040" y2="266" stroke="#D9D2C5" stroke-width="1"/>
+      <text x="1040" y="276" text-anchor="middle" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">100%</text>
+      <line x1="220" y1="310" x2="220" y2="404" stroke="#D9D2C5" stroke-width="1"/>
+      <line x1="384" y1="310" x2="384" y2="404" stroke="#E7E1D6" stroke-width="1"/>
+      <line x1="548" y1="310" x2="548" y2="404" stroke="#E7E1D6" stroke-width="1"/>
+      <line x1="712" y1="310" x2="712" y2="404" stroke="#E7E1D6" stroke-width="1"/>
+      <line x1="876" y1="310" x2="876" y2="404" stroke="#E7E1D6" stroke-width="1"/>
+      <line x1="1040" y1="310" x2="1040" y2="404" stroke="#E7E1D6" stroke-width="1"/>
+      <text x="72" y="321" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">ENT-001</text>
+      <rect x="220" y="310" width="656" height="11" fill="#B23A2E"/>
+      <text x="72" y="336" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">ENT-002</text>
+      <rect x="220" y="325" width="492" height="11" fill="#B23A2E"/>
+      <text x="72" y="351" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">ENT-003</text>
+      <rect x="220" y="340" width="656" height="11" fill="#B23A2E"/>
+      <text x="72" y="366" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">ENT-004</text>
+      <rect x="220" y="355" width="328" height="11" fill="#B23A2E"/>
+      <text x="72" y="381" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">ENT-005</text>
+      <rect x="220" y="370" width="492" height="11" fill="#B23A2E"/>
+      <text x="72" y="396" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">ENT-006</text>
+      <rect x="220" y="385" width="820" height="11" fill="#B23A2E"/>
+      <line x1="220" y1="404" x2="1040" y2="404" stroke="#D9D2C5" stroke-width="1"/>
+      <line x1="220" y1="404" x2="220" y2="408" stroke="#D9D2C5" stroke-width="1"/>
+      <text x="220" y="418" text-anchor="middle" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">0%</text>
+      <line x1="384" y1="404" x2="384" y2="408" stroke="#D9D2C5" stroke-width="1"/>
+      <text x="384" y="418" text-anchor="middle" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">20%</text>
+      <line x1="548" y1="404" x2="548" y2="408" stroke="#D9D2C5" stroke-width="1"/>
+      <text x="548" y="418" text-anchor="middle" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">40%</text>
+      <line x1="712" y1="404" x2="712" y2="408" stroke="#D9D2C5" stroke-width="1"/>
+      <text x="712" y="418" text-anchor="middle" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">60%</text>
+      <line x1="876" y1="404" x2="876" y2="408" stroke="#D9D2C5" stroke-width="1"/>
+      <text x="876" y="418" text-anchor="middle" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">80%</text>
+      <line x1="1040" y1="404" x2="1040" y2="408" stroke="#D9D2C5" stroke-width="1"/>
+      <text x="1040" y="418" text-anchor="middle" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="11">100%</text>
+  <a id="source-citation" href="https://github.com/os-threat/competitors_and_use_cases/blob/main/use_cases/use_case_summary_and_conclusions.md">
+    <text x="168" y="700" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="11" text-decoration="underline">use_case_summary_and_conclusions</text>
+  </a>
+  <text id="page-num" x="1160" y="700" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12">37</text>
+</svg>

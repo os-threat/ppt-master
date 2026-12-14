@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="72" y="72" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.6" fill="#C8102E">CONTENTS</text>
+  <line x1="72" y1="84" x2="188" y2="84" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="72" y="140" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Contents</text>
+  <text x="72" y="176" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Four sections and two appendices.</text>
+  <line x1="72" y1="204" x2="1208" y2="204" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <text x="108" y="260" text-anchor="end" font-family="Georgia, Times New Roman, serif" font-size="16" fill="#C8102E">1</text>
+    <text x="136" y="260">OS Threat Profile</text>
+    <text x="1208" y="260" text-anchor="end" fill="#8A8F98">03</text>
+    <line x1="136" y1="278" x2="1208" y2="278" stroke="#8A8F98" stroke-width="0.6"/>
+
+    <text x="108" y="332" text-anchor="end" font-family="Georgia, Times New Roman, serif" font-size="16" fill="#C8102E">2</text>
+    <text x="136" y="332">Profiles of Main Competitor, OpenCTI, its add-ons plus additional Niche Competitors</text>
+    <text x="1208" y="332" text-anchor="end" fill="#8A8F98">09</text>
+    <line x1="136" y1="350" x2="1208" y2="350" stroke="#8A8F98" stroke-width="0.6"/>
+
+    <text x="108" y="404" text-anchor="end" font-family="Georgia, Times New Roman, serif" font-size="16" fill="#C8102E">3</text>
+    <text x="136" y="404">Comparison against main Rival Filigran, Niche Competitors and OpenCTI Competitors</text>
+    <text x="1208" y="404" text-anchor="end" fill="#8A8F98">15</text>
+    <line x1="136" y1="422" x2="1208" y2="422" stroke="#8A8F98" stroke-width="0.6"/>
+
+    <text x="108" y="476" text-anchor="end" font-family="Georgia, Times New Roman, serif" font-size="16" fill="#C8102E">4</text>
+    <text x="136" y="476">Summary and Conclusions</text>
+    <text x="1208" y="476" text-anchor="end" fill="#8A8F98">20</text>
+    <line x1="136" y1="494" x2="1208" y2="494" stroke="#8A8F98" stroke-width="0.6"/>
+
+    <text x="108" y="548" text-anchor="end" font-family="Georgia, Times New Roman, serif" font-size="16" fill="#C8102E">A</text>
+    <text x="136" y="548">OS Threat vs Huntress</text>
+    <text x="1208" y="548" text-anchor="end" fill="#8A8F98">23</text>
+    <line x1="136" y1="566" x2="1208" y2="566" stroke="#8A8F98" stroke-width="0.6"/>
+
+    <text x="108" y="620" text-anchor="end" font-family="Georgia, Times New Roman, serif" font-size="16" fill="#C8102E">B</text>
+    <text x="136" y="620">NIST Category Reference</text>
+    <text x="1208" y="620" text-anchor="end" fill="#8A8F98">29</text>
+    <line x1="136" y1="638" x2="1208" y2="638" stroke="#8A8F98" stroke-width="0.6"/>
+  </g>
+
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">02</text>
+</svg>

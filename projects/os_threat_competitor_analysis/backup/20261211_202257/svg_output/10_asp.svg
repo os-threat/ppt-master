@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">ATTACK SURFACE PROTECTION</text>
+  <line x1="48" y1="54" x2="268" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Same three scan categories, no CLI catalogue</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Three scan categories, and no CLI catalogue in the extract.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <rect x="48" y="190" width="140" height="56" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.4"/>
+    <text x="118" y="224" text-anchor="middle">ID.AM</text>
+    <rect x="208" y="190" width="140" height="56" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.4"/>
+    <text x="278" y="224" text-anchor="middle">DE.CM</text>
+    <rect x="368" y="190" width="140" height="56" fill="#FFFFFF" stroke="#2C6E9F" stroke-width="1.4"/>
+    <text x="438" y="224" text-anchor="middle">ID.RA</text>
+  </g>
+  <text x="48" y="280" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">The same three names OS-Scan lists for discovery and monitoring.</text>
+
+  <text x="48" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#1A1A1A">WHAT THE EXTRACT DESCRIBES</text>
+  <text x="48" y="372" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">Intel 471 discovery, CTI-prioritized remediation,</text>
+  <text x="48" y="396" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">and a fixed set of enrichment APIs.</text>
+  <text x="48" y="436" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">The extract does not name MDM.</text>
+  <text x="48" y="468" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#E8A33D">OS-Scan still has no software-update protection.</text>
+  <text x="48" y="492" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">That absence is a user brief, not a scored ASP feature.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="196" r="11" fill="#C8102E"/>
+    <text x="812" y="200" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="192">Closest category</text>
+    <text x="834" y="214">match outside Filigran.</text>
+    <text x="834" y="236">The workflow differs.</text>
+
+    <circle cx="812" cy="310" r="11" fill="#C8102E"/>
+    <text x="812" y="314" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="306">OS-Scan runs CLI apps</text>
+    <text x="834" y="328">and OSINT APIs, with</text>
+    <text x="834" y="350">their options.</text>
+
+    <circle cx="812" cy="424" r="11" fill="#C8102E"/>
+    <text x="812" y="428" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="420">Results land in one</text>
+    <text x="834" y="442">ontology. ASP describes</text>
+    <text x="834" y="464">its own discovery.</text>
+
+    <circle cx="812" cy="538" r="11" fill="#C8102E"/>
+    <text x="812" y="542" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="534">Do not draw ASP as a</text>
+    <text x="834" y="556">patch manager. This</text>
+    <text x="834" y="578">extract does not.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: Attack Surface Protection extract, December 2026</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">10</text>
+</svg>

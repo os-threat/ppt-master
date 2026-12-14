@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">SWOT</text>
+  <line x1="48" y1="54" x2="88" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Free, integrated, and earlier in its life</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">Open source is the judgment. The grid stays the evidence.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <line x1="640" y1="168" x2="640" y2="650" stroke="#8A8F98" stroke-width="0.6"/>
+  <line x1="48" y1="400" x2="1232" y2="400" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <text x="48" y="196" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.8" fill="#C8102E">STRENGTHS</text>
+    <text x="48" y="232">Completely open source, and free.</text>
+    <text x="48" y="260">Four homes, so claims are not triple-counted.</text>
+    <text x="48" y="288">It hosts tools that already have users.</text>
+    <text x="48" y="328" fill="#8A8F98">In this set, only Filigran also</text>
+    <text x="48" y="352" fill="#8A8F98">describes open-source products.</text>
+
+    <text x="668" y="196" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.8" fill="#C8102E">WEAKNESSES</text>
+    <text x="668" y="232">Five staff. Sydney. Pre-funding.</text>
+    <text x="668" y="260">The scored object is month-12.</text>
+    <text x="668" y="288">No ID.IM, no PR.AT.</text>
+    <text x="668" y="328" fill="#8A8F98">No software-update protection.</text>
+    <text x="668" y="352" fill="#8A8F98">Less developed than the incumbents.</text>
+
+    <text x="48" y="436" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.8" fill="#C8102E">OPPORTUNITY</text>
+    <text x="48" y="472">Buyers who already run Caldera,</text>
+    <text x="48" y="500">Kestrel, or Ghidra can keep them.</text>
+    <text x="48" y="540" fill="#8A8F98">Less written from scratch means</text>
+    <text x="48" y="564" fill="#8A8F98">the platform can move faster.</text>
+
+    <text x="668" y="436" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.8" fill="#C8102E">THREAT</text>
+    <text x="668" y="472">Filigran: $114.6M, about 290 staff.</text>
+    <text x="668" y="500">Ontic: $286.7M. Maltego licenses</text>
+    <text x="668" y="528">a graph the market already knows.</text>
+    <text x="668" y="568" fill="#8A8F98">Open source there includes a hosted enterprise.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: vendor extracts for funding and staff; OS Threat company profile for the five</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">15</text>
+</svg>

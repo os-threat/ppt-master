@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">HUNTRESS MANAGED EDR</text>
+  <line x1="48" y1="54" x2="268" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Detect and respond on the endpoint</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">A 24/7 SOC, an agent, and incident response for SMB and MSP teams.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <text x="48" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#8A8F98">FEATURES</text>
+  <line x1="48" y1="180" x2="740" y2="180" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+    <text x="48" y="204" font-size="15" fill="#1A1A1A">Real-time Threat Detection and Response</text>
+    <text x="48" y="220" font-size="12" fill="#8A8F98">Monitors endpoint activity and responds as threats occur</text>
+    <text x="48" y="240" font-size="15" fill="#1A1A1A">False Positive Reduction</text>
+    <text x="48" y="256" font-size="12" fill="#8A8F98">Algorithms and experts cut non-critical alerts</text>
+    <text x="48" y="276" font-size="15" fill="#1A1A1A">Predictable Pricing Model</text>
+    <text x="48" y="292" font-size="12" fill="#8A8F98">Transparent pricing, without hidden costs</text>
+    <text x="48" y="312" font-size="15" fill="#1A1A1A">Incident Response</text>
+    <text x="48" y="328" font-size="12" fill="#8A8F98">Procedures to contain and remediate incidents</text>
+    <text x="48" y="348" font-size="15" fill="#1A1A1A">Threat Hunting</text>
+    <text x="48" y="364" font-size="12" fill="#8A8F98">Search for threats that bypass defenses</text>
+    <text x="48" y="384" font-size="15" fill="#1A1A1A">Integration with Microsoft Defender</text>
+    <text x="48" y="400" font-size="12" fill="#8A8F98">Uses Defender telemetry for detection</text>
+    <text x="48" y="420" font-size="15" fill="#1A1A1A">Multi-Platform Support</text>
+    <text x="48" y="436" font-size="12" fill="#8A8F98">Windows, including ARM, and macOS Monterey 12+</text>
+    <text x="48" y="456" font-size="15" fill="#1A1A1A">Low System Resource Usage</text>
+    <text x="48" y="472" font-size="12" fill="#8A8F98">Agent built for low CPU and RAM use</text>
+    <text x="48" y="492" font-size="15" fill="#1A1A1A">Server Role Compatibility</text>
+    <text x="48" y="508" font-size="12" fill="#8A8F98">Hyper-V, SQL Server, and Exchange</text>
+    <text x="48" y="528" font-size="15" fill="#1A1A1A">Microsoft 365 Monitoring</text>
+    <text x="48" y="544" font-size="12" fill="#8A8F98">Detection and response for Microsoft 365</text>
+    <text x="48" y="564" font-size="15" fill="#1A1A1A">Persistent Footholds Detection</text>
+    <text x="48" y="580" font-size="12" fill="#8A8F98">Malware that persists beyond a reboot</text>
+
+    <text x="400" y="204" font-size="15" fill="#1A1A1A">24/7 Security Operations Center (SOC) Monitoring</text>
+    <text x="400" y="220" font-size="12" fill="#8A8F98">Security experts monitor and address threats</text>
+    <text x="400" y="240" font-size="15" fill="#1A1A1A">Managed Identity Threat Detection &amp; Response (ITDR)</text>
+    <text x="400" y="256" font-size="12" fill="#8A8F98">Identity threat detection on users and logs</text>
+    <text x="400" y="276" font-size="15" fill="#1A1A1A">Ransomware Canaries</text>
+    <text x="400" y="292" font-size="12" fill="#8A8F98">Early warning so response can start sooner</text>
+    <text x="400" y="312" font-size="15" fill="#1A1A1A">Host Isolation</text>
+    <text x="400" y="328" font-size="12" fill="#8A8F98">Blocks network activity on an infected host</text>
+    <text x="400" y="348" font-size="15" fill="#1A1A1A">Process Insights</text>
+    <text x="400" y="364" font-size="12" fill="#8A8F98">Analyzes process events for malicious behavior</text>
+    <text x="400" y="384" font-size="15" fill="#1A1A1A">Managed Antivirus</text>
+    <text x="400" y="400" font-size="12" fill="#8A8F98">Antivirus built into endpoint protection</text>
+    <text x="400" y="420" font-size="15" fill="#1A1A1A">Compromise Detection</text>
+    <text x="400" y="436" font-size="12" fill="#8A8F98">Finds compromised systems and accounts</text>
+    <text x="400" y="456" font-size="15" fill="#1A1A1A">Assisted Remediations</text>
+    <text x="400" y="472" font-size="12" fill="#8A8F98">Guided steps to resolve an incident</text>
+    <text x="400" y="492" font-size="15" fill="#1A1A1A">Behavioral Analysis</text>
+    <text x="400" y="508" font-size="12" fill="#8A8F98">Reads endpoint behavior for threats</text>
+    <text x="400" y="528" font-size="15" fill="#1A1A1A">Granular Endpoint Activity Monitoring</text>
+    <text x="400" y="544" font-size="12" fill="#8A8F98">Records detailed endpoint activity</text>
+    <text x="400" y="564" font-size="15" fill="#1A1A1A">Alerting Mechanisms</text>
+    <text x="400" y="580" font-size="12" fill="#8A8F98">Alerts for threats and suspicious activity</text>
+  </g>
+
+  <text x="48" y="612" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#2C6E9F">NIST CSF CATEGORIES ON THIS PRODUCT</text>
+  <text x="48" y="636" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">DE.AE    DE.CM    ID.RA    PR.IR    PR.PS    RS.MA    RS.MI</text>
+  <text x="48" y="660" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Endpoint detection, SOC monitoring, and incident response.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="190" r="11" fill="#C8102E"/>
+    <text x="812" y="194" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="186">Real-time detection</text>
+    <text x="834" y="208">with a 24/7 SOC. Windows</text>
+    <text x="834" y="230">and macOS.</text>
+
+    <circle cx="812" cy="324" r="11" fill="#C8102E"/>
+    <text x="812" y="328" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="320">Host isolation, ransomware</text>
+    <text x="834" y="342">canaries, and persistent</text>
+    <text x="834" y="364">foothold detection.</text>
+
+    <circle cx="812" cy="458" r="11" fill="#C8102E"/>
+    <text x="812" y="462" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="454">$75 per endpoint per year.</text>
+    <text x="834" y="476">Minimum 50 endpoints.</text>
+    <text x="834" y="498">12-month commitment.</text>
+
+    <circle cx="812" cy="592" r="11" fill="#C8102E"/>
+    <text x="812" y="596" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="588">Seven NIST categories,</text>
+    <text x="834" y="610">the same set as the</text>
+    <text x="834" y="632">company page. SOC 2.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/huntress/03_Huntress_Managed_EDR.md"><tspan fill="#2C6E9F" text-decoration="underline">Huntress Managed EDR extract</tspan></a>, December 2026</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">26</text>
+</svg>

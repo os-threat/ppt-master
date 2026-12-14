@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">HUNTRESS</text>
+  <line x1="48" y1="54" x2="148" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">A managed security platform</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">24/7 SOC-backed EDR, ITDR, SIEM, and security awareness training.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <text x="48" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#8A8F98">OFFERINGS NAMED ON THE VENDOR PAGE</text>
+  <line x1="48" y1="180" x2="740" y2="180" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+    <text x="48" y="204" font-size="15" fill="#1A1A1A">Managed EDR</text>
+    <text x="48" y="220" font-size="12" fill="#8A8F98">Endpoint detection and response with a 24/7 SOC</text>
+    <text x="48" y="252" font-size="15" fill="#1A1A1A">Managed ITDR</text>
+    <text x="48" y="268" font-size="12" fill="#8A8F98">Identity detection, described in the Managed EDR extract</text>
+    <text x="48" y="300" font-size="15" fill="#1A1A1A">Managed SIEM</text>
+    <text x="48" y="316" font-size="12" fill="#8A8F98">Log collection, storage, and SOC monitoring</text>
+    <text x="48" y="348" font-size="15" fill="#1A1A1A">Security awareness training</text>
+    <text x="48" y="364" font-size="12" fill="#8A8F98">Named here. This extract does not tag it PR.AT</text>
+
+    <text x="48" y="420" font-size="15" fill="#1A1A1A">Columbia, Maryland. About 1,100 staff. Headcount growth +29.1%.</text>
+    <text x="48" y="448" font-size="15" fill="#1A1A1A">$309.8M raised. Series D of $150M in June 2024. Estimated revenue $18.0M.</text>
+  </g>
+
+  <text x="48" y="508" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#2C6E9F">NIST CSF CATEGORIES AGGREGATED IN THIS COMPANY</text>
+  <text x="48" y="536" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">DE.AE    DE.CM    ID.RA    PR.IR    PR.PS    RS.MA    RS.MI</text>
+  <text x="48" y="564" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A8F98">EDR carries all seven. Managed SIEM carries three of them.</text>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="190" r="11" fill="#C8102E"/>
+    <text x="812" y="194" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="186">Managed EDR, ITDR, SIEM,</text>
+    <text x="834" y="208">and security awareness training.</text>
+    <text x="834" y="230">A 24/7 SOC runs the monitoring.</text>
+
+    <circle cx="812" cy="324" r="11" fill="#C8102E"/>
+    <text x="812" y="328" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="320">About 1,100 staff.</text>
+    <text x="834" y="342">Columbia, Maryland.</text>
+    <text x="834" y="364">$309.8M raised through 2024.</text>
+
+    <circle cx="812" cy="458" r="11" fill="#C8102E"/>
+    <text x="812" y="462" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="454">Estimated revenue on the</text>
+    <text x="834" y="476">vendor extract is $18.0M.</text>
+    <text x="834" y="498">Series D was $150M in June 2024.</text>
+
+    <circle cx="812" cy="592" r="11" fill="#C8102E"/>
+    <text x="812" y="596" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="588">Seven NIST categories,</text>
+    <text x="834" y="610">including PR.IR and PR.PS.</text>
+    <text x="834" y="632">The product extracts follow.</text>
+  </g>
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/huntress/03_Huntress.md"><tspan fill="#2C6E9F" text-decoration="underline">Huntress vendor extract</tspan></a>, December 2026</text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">24</text>
+</svg>

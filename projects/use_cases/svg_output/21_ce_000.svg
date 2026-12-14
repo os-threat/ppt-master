@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect id="master-paper" x="0" y="0" width="1280" height="720" fill="#F4F0E6" data-pptx-editable="false"/>
+  <rect id="master-top-rule" x="0" y="0" width="1280" height="6" fill="#B23A2E" data-pptx-editable="false"/>
+  <rect id="master-footer-rule" x="64" y="676" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+  <text id="master-mark" x="64" y="700" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">OS THREAT</text>
+  <text id="intro-kicker" x="64" y="36" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="13" data-pptx-editable="false">INTRODUCTION</text>
+  <text id="intro-who-head" x="330" y="176" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">WHO</text>
+  <text id="intro-use-head" x="626" y="176" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">REGULAR USE</text>
+  <text id="intro-stay-head" x="922" y="176" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-editable="false">ALREADY IN USE</text>
+  <rect id="intro-head-rule" x="64" y="186" width="1152" height="1" fill="#D9D2C5" data-pptx-editable="false"/>
+
+  <text x="64" y="74" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="26">Education: Introduction and Overview</text>
+  <text x="64" y="108" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">Four personas. Lecturers and students are people. The organisations are ENT-001 and ENT-002. Each works on a Mac, Linux, or Windows laptop.</text>
+  <text x="64" y="128" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">The user confirmed one open-source app holds the 22, and no other open-source tool integrates them. The named set does not list the 22 together. Iframe copy is manual.</text>
+  <text x="64" y="148" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="14">OSCAL is item 22. The profile NIST app is CISA CSET, scored ID.RA. No license fee. OpenCTI lists a STIX store. OpenBAS lists the training loop, a future opportunity here.</text>
+  <text x="64" y="208" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CE-001</text>
+  <text x="132" y="208" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">University lecturers</text>
+  <text x="330" y="208" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Lecturer. Students can open the same install.</text>
+  <text x="626" y="208" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Each class that crosses those standards.</text>
+  <text x="922" y="208" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">One project, OpenCTI, OpenBAS, or Filigran.</text>
+  <rect x="64" y="218" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="242" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CE-002</text>
+  <text x="132" y="242" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">University students</text>
+  <text x="330" y="242" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Student. No money, and mimics the experts.</text>
+  <text x="626" y="242" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">In class and after. Copies iframe objects.</text>
+  <text x="922" y="242" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">A free project, or a faculty-lab machine.</text>
+  <rect x="64" y="252" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="276" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CE-003</text>
+  <text x="132" y="276" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">SANS lecturers</text>
+  <text x="330" y="276" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Teaches practitioners. A cert is not on offer.</text>
+  <text x="626" y="276" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Each class. The room opens the same app.</text>
+  <text x="922" y="276" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">The SANS lab, or OpenBAS. No exam engine.</text>
+  <rect x="64" y="286" width="1152" height="1" fill="#D9D2C5"/>
+  <text x="64" y="310" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="12">CE-004</text>
+  <text x="132" y="310" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="12">SANS students</text>
+  <text x="330" y="310" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">Professional training. Aims at a certificate.</text>
+  <text x="626" y="310" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">In class and after, on their own laptop.</text>
+  <text x="922" y="310" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12">The official lab, when only that lab is marked.</text>
+  <rect x="64" y="320" width="1152" height="1" fill="#D9D2C5"/>
+  <a id="source-citation" href="https://github.com/os-threat/competitors_and_use_cases/blob/main/use_cases/CE-000-use_case_intro_and_overview_for_cybersecurity_education.md">
+    <text x="168" y="700" fill="#B23A2E" font-family="Calibri, Arial, sans-serif" font-size="11" text-decoration="underline">CE-000-use_case_intro_and_overview_for_cybersecurity_education</text>
+  </a>
+  <text x="1160" y="700" fill="#5C5852" font-family="Calibri, Arial, sans-serif" font-size="12">21</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="48" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4" fill="#C8102E">OS-SCAN VS OPENBAS VS ASP</text>
+  <line x1="48" y1="54" x2="304" y2="54" stroke="#C8102E" stroke-width="1.6"/>
+  <text x="48" y="90" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1A1A1A">Same Three Scan Categories, a Different Workflow</text>
+  <text x="48" y="118" font-family="Georgia, Times New Roman, serif" font-size="16" font-style="italic" fill="#8A8F98">OS-Scan, OpenBAS, and Intel 471 Attack Surface Protection.</text>
+  <line x1="48" y1="136" x2="1232" y2="136" stroke="#8A8F98" stroke-width="0.6"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">
+    <text x="48" y="186">Feature</text>
+    <text x="420" y="186" text-anchor="middle">OS-Scan</text>
+    <text x="560" y="186" text-anchor="middle">OpenBAS</text>
+    <text x="700" y="186" text-anchor="middle">Intel 471 ASP</text>
+  </g>
+  <line x1="48" y1="198" x2="760" y2="198" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#1A1A1A">
+    <text x="48" y="236">Discover Internal Assets</text>
+    <text x="420" y="236" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="560" y="236" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="700" y="236" text-anchor="middle" fill="#8A8F98">no</text>
+    <line x1="48" y1="250" x2="760" y2="250" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="302">Discover internet-facing assets</text>
+    <text x="420" y="302" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="560" y="302" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <text x="700" y="302" text-anchor="middle" fill="#2C6E9F">yes</text>
+    <line x1="48" y1="316" x2="760" y2="316" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="368">Continuous discovery</text>
+    <text x="420" y="368" text-anchor="middle" fill="#E8A33D">yes, scan sequences</text>
+    <text x="560" y="368" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="700" y="368" text-anchor="middle" fill="#E8A33D">yes</text>
+    <line x1="48" y1="382" x2="760" y2="382" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="434">Automated Pen-Testing</text>
+    <text x="420" y="434" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="560" y="434" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="700" y="434" text-anchor="middle" fill="#8A8F98">no</text>
+    <line x1="48" y1="448" x2="760" y2="448" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="500">Prioritize exposures with threat intelligence</text>
+    <text x="420" y="500" text-anchor="middle" fill="#E8A33D">yes, context graph</text>
+    <text x="560" y="500" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="700" y="500" text-anchor="middle" fill="#E8A33D">yes</text>
+    <line x1="48" y1="514" x2="760" y2="514" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="566">Software-update or MDM protection</text>
+    <text x="560" y="566" text-anchor="middle" fill="#8A8F98">no</text>
+    <text x="700" y="566" text-anchor="middle" fill="#E8A33D">yes</text>
+    <text x="420" y="566" text-anchor="middle" fill="#8A8F98">no</text>
+    <line x1="48" y1="580" x2="760" y2="580" stroke="#8A8F98" stroke-width="0.5"/>
+
+    <text x="48" y="632">NIST categories for this job</text>
+    <text x="420" y="632" text-anchor="middle">ID.AM, DE.CM, ID.RA</text>
+    <text x="700" y="632" text-anchor="middle">ID.AM, DE.CM, ID.RA</text>
+    <line x1="48" y1="646" x2="760" y2="646" stroke="#1A1A1A" stroke-width="0.8"/>
+  </g>
+
+  <line x1="784" y1="164" x2="784" y2="660" stroke="#8A8F98" stroke-width="0.6"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1A1A1A">
+    <circle cx="812" cy="190" r="11" fill="#C8102E"/>
+    <text x="812" y="194" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">1</text>
+    <text x="834" y="186">The category overlap with Attack Surface</text>
+    <text x="834" y="208">Protection is exact: the same three.</text>
+
+    <circle cx="812" cy="292" r="11" fill="#C8102E"/>
+    <text x="812" y="296" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">2</text>
+    <text x="834" y="288">The difference is the workflow. OS-Scan</text>
+    <text x="834" y="310">runs arbitrary CLI apps and OSINT APIs,</text>
+    <text x="834" y="332">and writes every result into one ontology.</text>
+
+    <circle cx="812" cy="416" r="11" fill="#C8102E"/>
+    <text x="812" y="420" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">3</text>
+    <text x="834" y="412">Attack Surface Protection describes Intel</text>
+    <text x="834" y="434">471's own discovery, CTI, and a fixed set</text>
+    <text x="834" y="456">of enrichment APIs.</text>
+
+    <circle cx="812" cy="540" r="11" fill="#C8102E"/>
+    <text x="812" y="544" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">4</text>
+    <text x="834" y="536">OpenBAS lists none of that workflow,</text>
+    <text x="834" y="558">so ID.AM is empty on its row.</text>
+
+    <circle cx="812" cy="642" r="11" fill="#C8102E"/>
+    <text x="812" y="646" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="12" fill="#FFFFFF">5</text>
+    <text x="834" y="638">Software-update protection is out of scope.</text>
+  </g>
+
+  <text x="48" y="696" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">Source: <a href="https://github.com/os-threat/competitors_and_use_cases/blob/main/competitive_analysis/OS-Threat-vs-All-Competitors.md"><tspan fill="#2C6E9F" text-decoration="underline">OS Threat vs all competitors, attack-surface scanning</tspan></a></text>
+  <text x="1232" y="696" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#8A8F98">19</text>
+</svg>

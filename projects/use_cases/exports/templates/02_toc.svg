@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  data-pptx-master="editorial_master" data-pptx-master-name="Editorial Paper"
+  data-pptx-layout="toc" data-pptx-layout-name="Contents">
+  <rect id="master-paper" x="0" y="0" width="1280" height="720" fill="#F4F0E6" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="master-top-rule" x="0" y="0" width="1280" height="6" fill="#B23A2E" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="master-footer-rule" x="64" y="676" width="1152" height="1" fill="#D9D2C5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <text id="master-mark" x="64" y="700" fill="#1C1C1C" font-family="Calibri, Arial, sans-serif" font-size="12" data-pptx-layer="master" data-pptx-editable="false">OS THREAT</text>
+  <text id="toc-heading" x="64" y="96" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="40" data-pptx-layer="layout" data-pptx-editable="false">Contents</text>
+  <text id="toc-num-1" x="64" y="210" fill="#B23A2E" font-family="Georgia, Times New Roman, serif" font-size="22" data-pptx-layer="layout" data-pptx-editable="false">01</text>
+  <text id="toc-num-2" x="64" y="310" fill="#B23A2E" font-family="Georgia, Times New Roman, serif" font-size="22" data-pptx-layer="layout" data-pptx-editable="false">02</text>
+  <text id="toc-num-3" x="64" y="410" fill="#B23A2E" font-family="Georgia, Times New Roman, serif" font-size="22" data-pptx-layer="layout" data-pptx-editable="false">03</text>
+  <text id="toc-num-4" x="64" y="510" fill="#B23A2E" font-family="Georgia, Times New Roman, serif" font-size="22" data-pptx-layer="layout" data-pptx-editable="false">04</text>
+  <rect id="toc-rule-1" x="120" y="228" width="1096" height="1" fill="#D9D2C5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-rule-2" x="120" y="328" width="1096" height="1" fill="#D9D2C5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-rule-3" x="120" y="428" width="1096" height="1" fill="#D9D2C5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-rule-4" x="120" y="528" width="1096" height="1" fill="#D9D2C5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="toc-item-1-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="120 176 1000 40">
+    <text id="toc-item-1-carrier" data-pptx-carrier="true" x="120" y="206" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="26">{{TOC_ITEM_1_TITLE}}</text>
+  </g>
+  <g id="toc-item-2-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="120 276 1000 40">
+    <text id="toc-item-2-carrier" data-pptx-carrier="true" x="120" y="306" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="26">{{TOC_ITEM_2_TITLE}}</text>
+  </g>
+  <g id="toc-item-3-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="120 376 1000 40">
+    <text id="toc-item-3-carrier" data-pptx-carrier="true" x="120" y="406" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="26">{{TOC_ITEM_3_TITLE}}</text>
+  </g>
+  <g id="toc-item-4-slot" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="120 476 1000 40">
+    <text id="toc-item-4-carrier" data-pptx-carrier="true" x="120" y="506" fill="#1C1C1C" font-family="Georgia, Times New Roman, serif" font-size="26">{{TOC_ITEM_4_TITLE}}</text>
+  </g>
+</svg>
